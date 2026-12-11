@@ -31,15 +31,15 @@ return function(Window)
 		Character, RootPart, Humanoid = nil, nil, nil
 	end)
 
-	local Tab = Window:AddTab("Void Addon", "star")
+	local Tab = Window:AddTab("Void 附加组件", "star")
 
 	-- Spin
 
-	local GroupSpin = Tab:AddLeftGroupbox("Spin")
-	GroupSpin:AddToggle("VoidAddon_SpinToggle", {Text = "Spin", Default = false, Tooltip = "Continuously spins your character around the Y axis."})
-	GroupSpin:AddSlider("VoidAddon_SpinSpeed", {Text = "Spin Speed", Min = 0, Max = 50, Default = 10, Rounding = 1, Compact = true})
-	GroupSpin:AddToggle("VoidAddon_SpinReverse", {Text = "Reverse Spin", Default = false, Tooltip = "Reverses the direction of the spin."})
-	GroupSpin:AddButton({Text = "Stop Spinning", Func = function() Toggles.VoidAddon_SpinToggle:SetValue(false) end})
+	local GroupSpin = Tab:AddLeftGroupbox("旋转")
+	GroupSpin:AddToggle("VoidAddon_SpinToggle", {Text = "旋转", Default = false, Tooltip = "让角色持续绕 Y 轴旋转。"})
+	GroupSpin:AddSlider("VoidAddon_SpinSpeed", {Text = "旋转速度", Min = 0, Max = 50, Default = 10, Rounding = 1, Compact = true})
+	GroupSpin:AddToggle("VoidAddon_SpinReverse", {Text = "反向旋转", Default = false, Tooltip = "反转旋转方向。"})
+	GroupSpin:AddButton({Text = "停止旋转", Func = function() Toggles.VoidAddon_SpinToggle:SetValue(false) end})
 
 	local SpinConnection
 	Toggles.VoidAddon_SpinToggle:OnChanged(function(Value)
@@ -55,14 +55,14 @@ return function(Window)
 
 	-- Velocity
 
-	local GroupVelocity = Tab:AddLeftGroupbox("Velocity")
-	GroupVelocity:AddToggle("VoidAddon_VelocityBoostToggle", {Text = "Velocity Boost", Default = false, Tooltip = "Adds controlled horizontal velocity while moving."})
-	GroupVelocity:AddSlider("VoidAddon_VelocityMultiplier", {Text = "Velocity Multiplier", Min = 1, Max = 5, Default = 1.5, Rounding = 1, Compact = true})
-	GroupVelocity:AddToggle("VoidAddon_AirControlToggle", {Text = "Air Control", Default = false, Tooltip = "Keeps horizontal movement responsive while airborne."})
-	GroupVelocity:AddSlider("VoidAddon_AirControlStrength", {Text = "Air Control", Min = 0, Max = 100, Default = 35, Rounding = 0, Compact = true})
-	GroupVelocity:AddToggle("VoidAddon_MomentumLockToggle", {Text = "Momentum Lock", Default = false, Tooltip = "Maintains a minimum horizontal velocity while moving."})
-	GroupVelocity:AddSlider("VoidAddon_MomentumSpeed", {Text = "Momentum Speed", Min = 0, Max = 100, Default = 20, Rounding = 0, Compact = true})
-	GroupVelocity:AddButton({Text = "Stop Momentum", Func = function()
+	local GroupVelocity = Tab:AddLeftGroupbox("速度")
+	GroupVelocity:AddToggle("VoidAddon_VelocityBoostToggle", {Text = "速度增强", Default = false, Tooltip = "移动时增加可控的水平速度。"})
+	GroupVelocity:AddSlider("VoidAddon_VelocityMultiplier", {Text = "速度倍率", Min = 1, Max = 5, Default = 1.5, Rounding = 1, Compact = true})
+	GroupVelocity:AddToggle("VoidAddon_AirControlToggle", {Text = "空中控制", Default = false, Tooltip = "在空中保持水平移动响应。"})
+	GroupVelocity:AddSlider("VoidAddon_AirControlStrength", {Text = "空中控制强度", Min = 0, Max = 100, Default = 35, Rounding = 0, Compact = true})
+	GroupVelocity:AddToggle("VoidAddon_MomentumLockToggle", {Text = "动量锁定", Default = false, Tooltip = "移动时保持最低水平速度。"})
+	GroupVelocity:AddSlider("VoidAddon_MomentumSpeed", {Text = "动量速度", Min = 0, Max = 100, Default = 20, Rounding = 0, Compact = true})
+	GroupVelocity:AddButton({Text = "停止动量", Func = function()
 		if RootPart then RootPart.AssemblyLinearVelocity = Vector3.new(0, RootPart.AssemblyLinearVelocity.Y, 0) end
 	end})
 
@@ -90,17 +90,17 @@ return function(Window)
 
 	-- Chaos
 
-	local GroupChaos = Tab:AddRightGroupbox("Chaos")
-	GroupChaos:AddToggle("VoidAddon_LaunchSelfToggle", {Text = "Launch Yourself", Default = false, Tooltip = "Launches your character upward and forward."})
-	GroupChaos:AddSlider("VoidAddon_LaunchPower", {Text = "Launch Power", Min = 25, Max = 250, Default = 100, Rounding = 0, Compact = true})
-	GroupChaos:AddToggle("VoidAddon_ScreenShakeToggle", {Text = "Screen Shake", Default = false, Tooltip = "Adds a camera shake effect."})
-	GroupChaos:AddSlider("VoidAddon_ScreenShakeStrength", {Text = "Shake Strength", Min = 1, Max = 20, Default = 5, Rounding = 0, Compact = true})
-	GroupChaos:AddToggle("VoidAddon_RainbowCharacterToggle", {Text = "Rainbow Character", Default = false, Tooltip = "Cycles your character colors through the rainbow."})
-	GroupChaos:AddToggle("VoidAddon_CharacterTiltToggle", {Text = "Character Tilt", Default = false, Tooltip = "Continuously tilts your character side to side."})
-	GroupChaos:AddSlider("VoidAddon_CharacterTiltAmount", {Text = "Tilt Amount", Min = 0, Max = 45, Default = 15, Rounding = 0, Compact = true})
-	GroupChaos:AddToggle("VoidAddon_RagdollToggle", {Text = "Ragdoll", Default = false, Tooltip = "Temporarily puts your character into a physics state."})
-	GroupChaos:AddButton({Text = "Force Sit", Func = function() if Humanoid then Humanoid.Sit = true end end})
-	GroupChaos:AddToggle("VoidAddon_ChaosModeToggle", {Text = "Chaos Mode", Default = false, Tooltip = "Combines the fun effects."})
+	local GroupChaos = Tab:AddRightGroupbox("混乱")
+	GroupChaos:AddToggle("VoidAddon_LaunchSelfToggle", {Text = "发射自己", Default = false, Tooltip = "将角色向上并向前发射。"})
+	GroupChaos:AddSlider("VoidAddon_LaunchPower", {Text = "发射力度", Min = 25, Max = 250, Default = 100, Rounding = 0, Compact = true})
+	GroupChaos:AddToggle("VoidAddon_ScreenShakeToggle", {Text = "屏幕震动", Default = false, Tooltip = "添加摄像机震动效果。"})
+	GroupChaos:AddSlider("VoidAddon_ScreenShakeStrength", {Text = "震动强度", Min = 1, Max = 20, Default = 5, Rounding = 0, Compact = true})
+	GroupChaos:AddToggle("VoidAddon_RainbowCharacterToggle", {Text = "彩虹角色", Default = false, Tooltip = "让角色颜色循环变换。"})
+	GroupChaos:AddToggle("VoidAddon_CharacterTiltToggle", {Text = "角色倾斜", Default = false, Tooltip = "让角色持续左右倾斜。"})
+	GroupChaos:AddSlider("VoidAddon_CharacterTiltAmount", {Text = "倾斜幅度", Min = 0, Max = 45, Default = 15, Rounding = 0, Compact = true})
+	GroupChaos:AddToggle("VoidAddon_RagdollToggle", {Text = "布娃娃", Default = false, Tooltip = "暂时将角色置于物理状态。"})
+	GroupChaos:AddButton({Text = "强制坐下", Func = function() if Humanoid then Humanoid.Sit = true end end})
+	GroupChaos:AddToggle("VoidAddon_ChaosModeToggle", {Text = "混乱模式", Default = false, Tooltip = "组合多个趣味效果。"})
 
 	local OriginalColors, ChaosTime = {}, 0
 
@@ -148,11 +148,11 @@ return function(Window)
 
 	-- Guns
 
-	local GroupGuns = Tab:AddRightGroupbox("Guns")
+	local GroupGuns = Tab:AddRightGroupbox("武器")
 	GroupGuns:AddButton({
-		Text = "Seek Gun",
+		Text = "Seek 枪",
 		DoubleClick = false,
-		Tooltip = "Click to run the seek gun script.",
+		Tooltip = "点击运行 Seek 枪脚本。",
 		Func = function()
 			loadstring(game:HttpGet("https://raw.githubusercontent.com/persopoiu/scripts/main/seekgun.lua"))()
 		end,
@@ -160,27 +160,27 @@ return function(Window)
 
 	-- Glitch Fragment Farm
 
-	local GroupGlitch = Tab:AddLeftGroupbox("Glitch Fragment Farm")
+	local GroupGlitch = Tab:AddLeftGroupbox("故障碎片刷取")
 
 	GroupGlitch:AddToggle("VoidAddon_GlitchFragmentVoid", {
-		Text = "Void Debug",
+		Text = "Void 调试",
 		Default = false,
-		Tooltip = "Teleports you 1000 studs down every 0.01 seconds while enabled.",
+		Tooltip = "启用后每 0.01 秒将你向下传送 1000 格。",
 	})
 
 	GroupGlitch:AddToggle("VoidAddon_GlitchFragmentVelocity", {
-		Text = "Velocity Debug",
+		Text = "速度调试",
 		Default = false,
-		Tooltip = "Teleports you 1000 studs forward every 0.01 seconds while enabled.",
+		Tooltip = "启用后每 0.01 秒将你向前传送 1000 格。",
 	})
 
 	GroupGlitch:AddToggle("VoidAddon_GlitchFarmSafeMode", {
-		Text = "Safe Mode",
+		Text = "安全模式",
 		Default = false,
-		Tooltip = "Records your teleport positions so Go Back can return you.",
+		Tooltip = "记录传送位置，以便使用“返回”功能。",
 	})
 
-	GroupGlitch:AddSlider("VoidAddon_GlitchFarmSafeBack", {Text = "Teleports Back", Min = 1, Max = 100, Default = 1, Rounding = 0, Compact = true})
+	GroupGlitch:AddSlider("VoidAddon_GlitchFarmSafeBack", {Text = "返回传送次数", Min = 1, Max = 100, Default = 1, Rounding = 0, Compact = true})
 
 	local function IsFiniteVector3(Value)
 		return typeof(Value) == "Vector3"
@@ -252,10 +252,10 @@ return function(Window)
 	end)
 
 	GroupGlitch:AddButton({
-		Text = "Go Back",
+		Text = "返回",
 		Func = function()
 			if #GlitchFarmHistory == 0 then
-				Library:Notify("Void Addon", "Safe Mode: No teleport history yet.")
+				Library:Notify("Void 附加组件", "安全模式：还没有传送记录。")
 				return
 			end
 
@@ -271,7 +271,7 @@ return function(Window)
 			local Root = FarmCharacter and FarmCharacter:FindFirstChild("HumanoidRootPart")
 			local FarmHumanoid = FarmCharacter and FarmCharacter:FindFirstChildOfClass("Humanoid")
 			if not Root or not Root.Parent or not FarmHumanoid or FarmHumanoid.Health <= 0 then
-				Library:Notify("Void Addon", "Safe Mode: Character not ready.")
+				Library:Notify("Void 附加组件", "安全模式：角色尚未准备好。")
 				return
 			end
 
@@ -280,7 +280,7 @@ return function(Window)
 			local Target = GlitchFarmHistory[#GlitchFarmHistory - Steps + 1]
 
 			if not Target or not IsFiniteVector3(Target) then
-				Library:Notify("Void Addon", "Safe Mode: Stored position was invalid.")
+				Library:Notify("Void 附加组件", "安全模式：保存的位置无效。")
 				return
 			end
 
@@ -292,20 +292,20 @@ return function(Window)
 				table.remove(GlitchFarmHistory)
 			end
 
-			Library:Notify("Void Addon", "Safe Mode: Went back " .. tostring(Steps) .. " teleport(s).")
+			Library:Notify("Void 附加组件", "安全模式：已返回 " .. tostring(Steps) .. " 次传送。")
 		end,
 	})
 
 	-- Gold Changer
 
-	local GroupGold = Tab:AddLeftGroupbox("Gold Changer")
+	local GroupGold = Tab:AddLeftGroupbox("金币修改")
 	GroupGold:AddInput("VoidAddon_GoldChangerAmount", {
-		Text = "Gold Amount",
+		Text = "金币数量",
 		Default = "",
 		Numeric = true,
 		MaxLength = 9,
 		Placeholder = "1 - 999999999",
-		Tooltip = "Sets your gold to the typed amount (1 - 999999999)."
+		Tooltip = "将金币设置为输入的数量（1 - 999999999）。"
 	})
 
 	local function GoldChangerApply(RawValue)
@@ -397,11 +397,11 @@ return function(Window)
 
 	-- Crucifix
 
-	local GroupCrucifix = Tab:AddRightGroupbox("Crucifix")
+	local GroupCrucifix = Tab:AddRightGroupbox("十字架")
 	GroupCrucifix:AddToggle("VoidAddon_FixedCrucifix", {
-		Text = "Infinite Crucifix (Fixed)",
+		Text = "无限十字架（已修复）",
 		Default = false,
-		Tooltip = "Risky! You can die or lose the Crucifix. Recommended to have low ping and stable fps. Do not enable together with the main script's Infinite Crucifix.",
+		Tooltip = "有风险！你可能死亡或丢失十字架。建议保持低延迟和稳定帧率。不要与主脚本的无限十字架同时启用。",
 		Risky = Floor ~= "Ballz",
 	})
 
@@ -533,7 +533,7 @@ return function(Window)
 				task.spawn(function()
 					local DropItem = FindDropItemRemote()
 					if not DropItem then
-						Library:Notify("Void Addon", "Infinite Crucifix: The 'DropItem' remote was not found.")
+						Library:Notify("Void 附加组件", "无限十字架：未找到“DropItem”远程事件。")
 						InfCrucifixBusy = false
 						return
 					end
@@ -543,7 +543,7 @@ return function(Window)
 
 					local InfCrucifixDrops = Workspace:FindFirstChild("Drops")
 					if not InfCrucifixDrops then
-						Library:Notify("Void Addon", "Infinite Crucifix: The Crucifix dropped - pick it back up manually.")
+						Library:Notify("Void 附加组件", "无限十字架：十字架已掉落，请手动捡回。")
 						InfCrucifixBusy = false
 						return
 					end
@@ -571,7 +571,7 @@ return function(Window)
 					end
 
 					if not InfCrucifixPrompt then
-						Library:Notify("Void Addon", "Infinite Crucifix: Couldn't find the dropped Crucifix - pick it back up manually.")
+					Library:Notify("Void 附加组件", "无限十字架：找不到掉落的十字架，请手动捡回。")
 						InfCrucifixBusy = false
 						return
 					end
@@ -587,7 +587,7 @@ return function(Window)
 					end
 
 					if not InfCrucifixHasCrucifix() then
-						Library:Notify("Void Addon", "Infinite Crucifix: The Crucifix is on the ground - pick it back up manually.")
+				Library:Notify("Void 附加组件", "无限十字架：十字架在地上，请手动捡回。")
 					end
 
 					task.wait(0.6)
@@ -599,26 +599,26 @@ return function(Window)
 
 	-- Stairwell ESP
 
-	local GroupESP = Tab:AddRightGroupbox("Stairwell ESP")
+	local GroupESP = Tab:AddRightGroupbox("楼梯井 ESP")
 
 	GroupESP:AddToggle("VoidAddon_GrinderDepotESP", {
-		Text = "Stairwell Scrappers",
+		Text = "楼梯井粉碎机",
 		Default = false,
-		Tooltip = "ESP every StairwellScrapper model found anywhere inside Workspace.CurrentRooms."
+		Tooltip = "标记 Workspace.CurrentRooms 中的所有楼梯井粉碎机。"
 	})
 	Toggles.VoidAddon_GrinderDepotESP:AddColorPicker("VoidAddon_GrinderDepotESPColor", {
-		Text = "Stairwell Scrappers",
+		Text = "楼梯井粉碎机",
 		Default = Color3.fromRGB(255, 170, 0),
 		Transparency = 0
 	})
 
 	GroupESP:AddToggle("VoidAddon_FireAlarmESP", {
-		Text = "Fire Alarms",
+		Text = "火警器",
 		Default = false,
-		Tooltip = "ESP every StairwellFireAlarm found anywhere inside Workspace.CurrentRooms."
+		Tooltip = "标记 Workspace.CurrentRooms 中的所有火警器。"
 	})
 	Toggles.VoidAddon_FireAlarmESP:AddColorPicker("VoidAddon_FireAlarmESPColor", {
-		Text = "Fire Alarms",
+		Text = "火警器",
 		Default = Color3.fromRGB(255, 0, 0),
 		Transparency = 0
 	})
@@ -626,7 +626,7 @@ return function(Window)
 	GroupESP:AddToggle("VoidAddon_CreakESP", {
 		Text = "Creak",
 		Default = false,
-		Tooltip = "ESP 'Creak' whenever it is inside Workspace.LiveEntities."
+		Tooltip = "在 Workspace.LiveEntities 中标记 Creak。"
 	})
 	Toggles.VoidAddon_CreakESP:AddColorPicker("VoidAddon_CreakESPColor", {
 		Text = "Creak",
@@ -635,56 +635,56 @@ return function(Window)
 	})
 
 	GroupESP:AddToggle("VoidAddon_SpikeWallESP", {
-		Text = "Spike Wall",
+		Text = "尖刺墙",
 		Default = false,
-		Tooltip = "ESP 'Crush' / 'Crusher' meshes anywhere inside Workspace.CurrentRooms (e.g. room 29 Assets)."
+		Tooltip = "标记 Workspace.CurrentRooms 中的 Crush / Crusher 网格，例如 29 号房间的 Assets。"
 	})
 	Toggles.VoidAddon_SpikeWallESP:AddColorPicker("VoidAddon_SpikeWallESPColor", {
-		Text = "Spike Wall",
+		Text = "尖刺墙",
 		Default = Color3.fromRGB(255, 80, 0),
 		Transparency = 0
 	})
 
 	GroupESP:AddToggle("VoidAddon_TVStandESP", {
-		Text = "TV Stand",
+		Text = "电视柜",
 		Default = false,
-		Tooltip = "ESP every 'TV_Stand' model found anywhere inside Workspace."
+		Tooltip = "标记 Workspace 中的所有 TV_Stand 模型。"
 	})
 	Toggles.VoidAddon_TVStandESP:AddColorPicker("VoidAddon_TVStandESPColor", {
-		Text = "TV Stand",
+		Text = "电视柜",
 		Default = Color3.fromRGB(0, 255, 170),
 		Transparency = 0
 	})
 
 	GroupESP:AddToggle("VoidAddon_StairwellTerminalESP", {
-		Text = "Stairwell Terminal",
+		Text = "楼梯井终端",
 		Default = false,
-		Tooltip = "ESP every 'StairwellTerminal' model found inside Workspace.CurrentRooms."
+		Tooltip = "标记 Workspace.CurrentRooms 中的所有 StairwellTerminal 模型。"
 	})
 	Toggles.VoidAddon_StairwellTerminalESP:AddColorPicker("VoidAddon_StairwellTerminalESPColor", {
-		Text = "Stairwell Terminal",
+		Text = "楼梯井终端",
 		Default = Color3.fromRGB(0, 170, 255),
 		Transparency = 0
 	})
 
 	GroupESP:AddToggle("VoidAddon_ExitSignESP", {
-		Text = "Exit Sign",
+		Text = "出口标志",
 		Default = false,
-		Tooltip = "ESP every 'ExitSignStairwell' model found inside Workspace.CurrentRooms."
+		Tooltip = "标记 Workspace.CurrentRooms 中的所有 ExitSignStairwell 模型。"
 	})
 	Toggles.VoidAddon_ExitSignESP:AddColorPicker("VoidAddon_ExitSignESPColor", {
-		Text = "Exit Sign",
+		Text = "出口标志",
 		Default = Color3.fromRGB(0, 255, 0),
 		Transparency = 0
 	})
 
 	GroupESP:AddToggle("VoidAddon_CubbyESP", {
-		Text = "Cubby",
+		Text = "储物格",
 		Default = false,
-		Tooltip = "ESP every 'Cubby_Large' model found inside Workspace.CurrentRooms."
+		Tooltip = "标记 Workspace.CurrentRooms 中的所有 Cubby_Large 模型。"
 	})
 	Toggles.VoidAddon_CubbyESP:AddColorPicker("VoidAddon_CubbyESPColor", {
-		Text = "Cubby",
+		Text = "储物格",
 		Default = Color3.fromRGB(255, 170, 255),
 		Transparency = 0
 	})
@@ -704,7 +704,7 @@ return function(Window)
 		GrinderDepotESPObjects[object] = true
 		ESPLibrary:AddESP({
 			Object = object,
-			Text = "Stairwell Scrapper",
+			Text = "楼梯井粉碎机",
 			Color = Options.VoidAddon_GrinderDepotESPColor.Value
 		})
 		object.Destroying:Once(function()
@@ -772,7 +772,7 @@ return function(Window)
 		FireAlarmESPObjects[object] = true
 		ESPLibrary:AddESP({
 			Object = object,
-			Text = "Fire Alarm",
+			Text = "火警器",
 			Color = Options.VoidAddon_FireAlarmESPColor.Value
 		})
 		object.Destroying:Once(function()

@@ -1,5 +1,5 @@
 
---	Functions.Notify({Title = "Used For Notifications."})
+--	Functions.Notify({Title = "用于通知。"})
 -- 	Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage
 -- 	Risky = Floor ~= "Mines" (Means it only works on mines)
 
@@ -113,7 +113,7 @@ local Services = setmetatable({}, {
 
 
 
--- archives and stairwell locals
+-- 档案馆和楼梯井局部变量
 local TimeShowerSourceLabel
 local TimeShowerToken = 0
 local TimeShowerConnection
@@ -175,7 +175,7 @@ local Objects = {
 	PathLights = {}
 }
 
-Globals.IncompatibleMessage = "Your executor doesn't support this feature."
+Globals.IncompatibleMessage = "当前执行器不支持此功能。"
 
 Functions.CheckCompatability = function(Array)
 	for _, Name in Array do
@@ -187,7 +187,7 @@ Functions.CheckCompatability = function(Array)
 end
 
 
--- DontGroup
+-- 不要分组
 local LocalPlayer = Services.Players.LocalPlayer
 
 
@@ -197,115 +197,115 @@ local PortraitName = "MirrorRig_Portrait_" .. LocalPlayer.Name
 local Entities = {
 	["Weaveling"] = {
 		Alias = "Weaveling",
-		NotifyMessage = { Title = "Weaveling has spawned", Body = "Try to grab it" }
+		NotifyMessage = { Title = "Weaveling 已生成", Body = "试着抓住它。" }
 	},
 	["Creak-HALLOWEEN26"] = {
 		Alias = "CreakHalloween",
-		NotifyMessage = { Title = "Sir Abraham Creakstopher II spawned", Body = "He scary"}
+		NotifyMessage = { Title = "Sir Abraham Creakstopher II 已生成", Body = "它很吓人。"}
 	},
 	["TV_Stand"] = {
 		Alias = "Noise_TV",
-		NotifyMessage = { Title = "Noise tv spawned.", Body = "Dont get near it" }
+		NotifyMessage = { Title = "Noise 电视已生成。", Body = "不要靠近它。" }
 	},
 	[PortraitName] = {
 		Alias = "Portrait",
-		NotifyMessage = { Title = "Portrait' has spawned.", Body = "Use him to duplicate items." }
+		NotifyMessage = { Title = "Portrait 已生成。", Body = "利用它复制物品。" }
 	},
 	["StemsEntity"] = {
 	    Alias = 'Balls',
-		NotifyMessage = { Title = "Balls", Body = "Balls."}
+		NotifyMessage = { Title = "Balls", Body = "Balls。"}
 	},
 	["NoiseModel"] = {
 		Alias = 'Noise',
-		NotifyMessage = { Title = "Entity 'Noise' has spawned.", Body = "Dont let it touch you." }
+		NotifyMessage = { Title = "实体 'Noise' 已生成。", Body = "不要让它碰到你。" }
 	},
 	["Creak"] = {
 		Alias = "Creak",
-		NotifyMessage = { Title = "Entity 'Creak' has spawned.", Body = "Dont touch him." }
+		NotifyMessage = { Title = "实体 'Creak' 已生成。", Body = "不要碰它。" }
 	},
 	["DronesStampede"] = {
 		Alias = "DronesStampede",
-		NotifyMessage = { Title = "Entity 'Drones Stampede' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'Drones Stampede' 已生成。", Body = "寻找藏身处。" }
 	},
 	["TellerRig"] = {
 		Alias = "Teller",
-		NotifyMessage = { Title = "Entity 'Teller' has spawned.", Body = "Dont worry, hes only annoying." }
+		NotifyMessage = { Title = "实体 'Teller' 已生成。", Body = "不用担心，它只是很烦人。" }
 	},
 	["Scribbles"] = {
 		Alias = "Scribbles",
-		NotifyMessage = { Title = "Entity 'Scribbles' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'Scribbles' 已生成。", Body = "寻找藏身处。" }
 	},
 	["BashMoving"] = {
 		Alias = "Bash",
-		NotifyMessage = { Title = "Entity 'Bash' has spawned.", Body = "Find a hiding spot."}
+		NotifyMessage = { Title = "实体 'Bash' 已生成。", Body = "寻找藏身处。"}
 	},
 	["RushMoving"] = {
 		Alias = "Rush",
-		NotifyMessage = { Title = "Entity 'Rush' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'Rush' 已生成。", Body = "寻找藏身处。" }
 	},
 	["AmbushMoving"] = {
 		Alias = "Ambush",
-		NotifyMessage = { Title = "Entity 'Ambush' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'Ambush' 已生成。", Body = "寻找藏身处。" }
 	},
 	["Eyes"] = {
 		Alias = "Eyes",
-		NotifyMessage = { Title = "Entity 'Eyes' has spawned.", Body = "Avoid looking at it." }
+		NotifyMessage = { Title = "实体 'Eyes' 已生成。", Body = "避免直视它。" }
 	},
 	["Lookman"] = {
 		Alias = "Eyes",
-		NotifyMessage = { Title = "Entity 'Eyes' has spawned.", Body = "Avoid looking at it." }
+		NotifyMessage = { Title = "实体 'Eyes' 已生成。", Body = "避免直视它。" }
 	},
 	["BackdoorRush"] = {
 		Alias = "Blitz",
-		NotifyMessage = { Title = "Entity 'Blitz' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'Blitz' 已生成。", Body = "寻找藏身处。" }
 	},
 	["BackdoorLookman"] = {
 		Alias = "Lookman",
-		NotifyMessage = { Title = "Entity 'Lookman' has spawned.", Body = "Avoid looking at its eyes." }
+		NotifyMessage = { Title = "实体 'Lookman' 已生成。", Body = "避免直视它的眼睛。" }
 	},
 	["Groundskeeper"] = {
 		Alias = "Groundskeeper",
-		NotifyMessage = { Title = "Entity 'Groundskeeper' has spawned.", Body = "Avoid stepping on the grass." }
+		NotifyMessage = { Title = "实体 'Groundskeeper' 已生成。", Body = "避免踩到草地。" }
 	},
 	["A60"] = {
 		Alias = "A-60",
-		NotifyMessage = { Title = "Entity 'A-60' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'A-60' 已生成。", Body = "寻找藏身处。" }
 	},
 	["A120"] = {
 		Alias = "A-120",
-		NotifyMessage = { Title = "Entity 'A-120' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'A-120' 已生成。", Body = "寻找藏身处。" }
 	},
 	["GloombatSwarm"] = {
 		Alias = "Gloombat Swarm",
-		NotifyMessage = { Title = "Entity 'Gloombat Swarm' has spawned.", Body = "Keep all light sources turned off." }
+		NotifyMessage = { Title = "实体 'Gloombat Swarm' 已生成。", Body = "关闭所有光源。" }
 	},
 	["GlitchRush"] = {
 		Alias = "RNIUSHCG==",
-		NotifyMessage = { Title = "Entity 'RNIUSHCG==' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'RNIUSHCG==' 已生成。", Body = "寻找藏身处。" }
 	},
 	["GlitchAmbush"] = {
 		Alias = "AR0xMBUSH",
-		NotifyMessage = { Title = "Entity 'AR0xMBUSH' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'AR0xMBUSH' 已生成。", Body = "寻找藏身处。" }
 	},
 	["MonumentEntity"] = {
 		Alias = "Monument",
-		NotifyMessage = { Title = "Entity 'Monument' has spawned.", Body = "It can't move while you are looking at it." }
+		NotifyMessage = { Title = "实体 'Monument' 已生成。", Body = "你注视它时它无法移动。" }
 	},
 	["JeffTheKiller"] = {
 		Alias = "Jeff the Killer",
-		NotifyMessage = { Title = "Entity 'Jeff the Killer' has spawned.", Body = "Avoid touching him." }
+		NotifyMessage = { Title = "实体 'Jeff the Killer' 已生成。", Body = "避免碰到它。" }
 	},
 	["CustomEntity"] = {
 		Alias = "Custom Entity",
-		NotifyMessage = { Title = "Entity 'Custom Entity' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'Custom Entity' 已生成。", Body = "寻找藏身处。" }
 	},
 	["FrozenAmbush"] = {
 		Alias = "Frozen Ambush",
-		NotifyMessage = { Title = "Entity 'Frozen Ambush' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "实体 'Frozen Ambush' 已生成。", Body = "寻找藏身处。" }
 	},
 	["SallyMoving"] = {
 		Alias = "Sally",
-		NotifyMessage = { Title = "Entity 'Sally' has spawned.", Body = "Find her horse and rop it." }
+		NotifyMessage = { Title = "实体 'Sally' 已生成。", Body = "找到她的马并套住它。" }
 	}
 }
 
@@ -329,90 +329,90 @@ local EntityIcons = {
 }
 
 local ItemNames = {
-    ["AbrahamHat"]       = "Hat",
-    ["LargeScrew"]       = "Screw",
-    ["KeyJewelry"]       = "Jewerly Key",
-    ["Leftovers"]        = "Lunch Box",
-    ["Haybale"]          = "Haybale",
-    ["WizardHat"]        = "Wizard Hat",
-    ["CandyBasket"]      = "Candy Basket",
-    ["BrokenHeadstone"]  = "Broken Headstone",
-    ["GiantGummyworm"]   = "Giant Gummyworm",
-    ["ChocolateCrate"]   = "Crate of Chocolate",
-    ["CandyBucket"]      = "Candy Bucket",
-    ["LargeCandyBag"]    = "Large Candy Bag",
-    ["SmallCauldron"]    = "Small Cauldron",
-    ["ObjectScanner"]    = "Scanner",
-    ["Drive"]            = "Drive",
-	["DinkyLamp"]         = "Lamp",
-	["BottleCrate"]       = "18+ Bottles",
-	["GweenSodaPack"]     = "Gween Soda Pack",
-	["BrokenMonitor"]     = "Broken Monitor",
-	["JerryCan"]          = "Jerry Can",
- 	["SallyToyObtain"]    = "Sally Toy",
-	["Leftovers"]         = "Lunch Box",
-	["HoneyPot"]          = "Honey Pot",
-	["FihFlakes"]         = "Fih Food",
-	["SecretCD"]          = "CD Disc",
-	["Pizza"]             = "Pizza",
-	["PaperPlanePickup"]  = "Paper Plane",
-	["Lighter"]           = "Lighter",
-	["Flashlight"]        = "Flashlight",
-	["Lockpick"]          = "Lockpicks",
-	["Vitamins"]          = "Vitamins",
-	["Bandage"]           = "Bandage",
-	["StarVial"]          = "Starlight Vial",
-	["StarBottle"]        = "Starlight Bottle",
-	["StarJug"]           = "Starlight Barrel",
-	["Shakelight"]        = "Gummy Flashlight",
-	["Straplight"]        = "Straplight",
-	["Bulklight"]         = "Spotlight",
-	["Battery"]           = "Battery",
-	["Candle"]            = "Candle",
-	["Crucifix"]          = "Crucifix",
-	["CrucifixWall"]      = "Crucifix",
-	["Glowsticks"]        = "Glowstick",
-	["SkeletonKey"]       = "Skeleton Key",
-	["Candy"]             = "Candy",
-	["ShieldMini"]        = "Mini Shield Potion",
-	["ShieldBig"]         = "Big Shield Potion",
-	["BandagePack"]       = "Bandage Pack",
-	["BatteryPack"]       = "Battery Pack",
-	["RiftCandle"]        = "Moonlight Candle",
-	["LaserPointer"]      = "Laser Pointer",
-	["HolyGrenade"]       = "Holy Hand Grenade",
-	["Shears"]            = "Shears",
-	["Smoothie"]          = "Smoothie",
-	["Cheese"]            = "Cheese",
-	["Bread"]             = "Bread",
-	["AlarmClock"]        = "Alarm Clock",
-	["RiftSmoothie"]      = "Moonlight Smoothie",
-	["GweenSoda"]         = "Gween Soda",
-	["GlitchCube"]        = "Glitch Fragment",
-	["Scanner"]           = "Tablet",
-	["Bomb"]              = "Bomb",
-	["Knockbomb"]         = "Knockbomb",
-	["Nanner"]            = "Nanner",
-	["BigBomb"]           = "Big Bomb",
-	["SnakeBox"]          = "Hiding Box",
-	["GoldGun"]           = "Golden Gun",
-	["StopSign"]          = "Stop Sign",
-	["TipJar"]            = "Tip Jar",
-	["Lantern"]           = "Lantern",
-	["IronKey"]           = "Iron Key",
-	["LotusPetal"]        = "Lotus Petal",
-	["Compass"]           = "Compass",
-	["LotusPetalPickup"]  = "Lotus Petal",
-	["LanternLitItem"]    = "Lantern",
-	["KeyIron"]           = "Iron Key",
-	["IronKeyForCrypt"]   = "Iron Key",
-	["LotusHolder"]       = "Lotus Petal",
-	["Multitool"]         = "Multitool",
-	["RiftJar"]           = "Rift Jar",
-	["AloeVera"]          = "Aloe Vera",
-	["Donut"]             = "Donut",
-	["Lotus"]             = "Lotus",
-	["BoxingGloves"]      = "Boxing Gloves"
+    ["AbrahamHat"]       = "帽子",
+    ["LargeScrew"]       = "螺丝",
+    ["KeyJewelry"]       = "珠宝钥匙",
+    ["Leftovers"]        = "午餐盒",
+    ["Haybale"]          = "干草捆",
+    ["WizardHat"]        = "巫师帽",
+    ["CandyBasket"]      = "糖果篮",
+    ["BrokenHeadstone"]  = "破碎墓碑",
+    ["GiantGummyworm"]   = "巨型软糖虫",
+    ["ChocolateCrate"]   = "巧克力箱",
+    ["CandyBucket"]      = "糖果桶",
+    ["LargeCandyBag"]    = "大糖果袋",
+    ["SmallCauldron"]    = "小坩埚",
+    ["ObjectScanner"]    = "扫描仪",
+    ["Drive"]            = "驱动器",
+	["DinkyLamp"]         = "灯",
+	["BottleCrate"]       = "18+ 瓶子",
+	["GweenSodaPack"]     = "Gween 汽水包",
+	["BrokenMonitor"]     = "损坏的显示器",
+	["JerryCan"]          = "油桶",
+	["SallyToyObtain"]    = "Sally 玩偶",
+	["Leftovers"]         = "午餐盒",
+	["HoneyPot"]          = "蜂蜜罐",
+	["FihFlakes"]         = "Fih 食物",
+	["SecretCD"]          = "CD 光盘",
+	["Pizza"]             = "披萨",
+	["PaperPlanePickup"]  = "纸飞机",
+	["Lighter"]           = "打火机",
+	["Flashlight"]        = "手电筒",
+	["Lockpick"]          = "撬锁器",
+	["Vitamins"]          = "维生素",
+	["Bandage"]           = "绷带",
+	["StarVial"]          = "星光药瓶",
+	["StarBottle"]        = "星光瓶",
+	["StarJug"]           = "星光木桶",
+	["Shakelight"]        = "软糖手电筒",
+	["Straplight"]        = "背带灯",
+	["Bulklight"]         = "聚光灯",
+	["Battery"]           = "电池",
+	["Candle"]            = "蜡烛",
+	["Crucifix"]          = "十字架",
+	["CrucifixWall"]      = "十字架",
+	["Glowsticks"]        = "荧光棒",
+	["SkeletonKey"]       = "骷髅钥匙",
+	["Candy"]             = "糖果",
+	["ShieldMini"]        = "小型护盾药水",
+	["ShieldBig"]         = "大型护盾药水",
+	["BandagePack"]       = "绷带包",
+	["BatteryPack"]       = "电池包",
+	["RiftCandle"]        = "月光蜡烛",
+	["LaserPointer"]      = "激光笔",
+	["HolyGrenade"]       = "神圣手雷",
+	["Shears"]            = "剪刀",
+	["Smoothie"]          = "奶昔",
+	["Cheese"]            = "奶酪",
+	["Bread"]             = "面包",
+	["AlarmClock"]        = "闹钟",
+	["RiftSmoothie"]      = "月光奶昔",
+	["GweenSoda"]         = "Gween 汽水",
+	["GlitchCube"]        = "故障碎片",
+	["Scanner"]           = "平板",
+	["Bomb"]              = "炸弹",
+	["Knockbomb"]         = "撞击炸弹",
+	["Nanner"]            = "香蕉",
+	["BigBomb"]           = "大炸弹",
+	["SnakeBox"]          = "藏身箱",
+	["GoldGun"]           = "黄金枪",
+	["StopSign"]          = "停止标志",
+	["TipJar"]            = "小费罐",
+	["Lantern"]           = "提灯",
+	["IronKey"]           = "铁钥匙",
+	["LotusPetal"]        = "莲花花瓣",
+	["Compass"]           = "指南针",
+	["LotusPetalPickup"]  = "莲花花瓣",
+	["LanternLitItem"]    = "提灯",
+	["KeyIron"]           = "铁钥匙",
+	["IronKeyForCrypt"]   = "铁钥匙",
+	["LotusHolder"]       = "莲花花瓣",
+	["Multitool"]         = "多功能工具",
+	["RiftJar"]           = "裂隙罐",
+	["AloeVera"]          = "芦荟",
+	["Donut"]             = "甜甜圈",
+	["Lotus"]             = "莲花",
+	["BoxingGloves"]      = "拳击手套"
 }
 
 local CutsceneNames = {
@@ -634,9 +634,9 @@ Globals.DoorsNotify = function(NotifyOptions)
 	Achievement.Name = "LiveAchievement"
 	Achievement.Visible = true
 
-	Achievement.Frame.TextLabel.Text = NotifyOptions.Style or "NOTIFICATION"
-	Achievement.Frame.Details.Title.Text = NotifyOptions.Title or "Sem Título"
-	Achievement.Frame.Details.Desc.Text = NotifyOptions.Description or "Sem Descrição"
+	Achievement.Frame.TextLabel.Text = NotifyOptions.Style or "通知"
+	Achievement.Frame.Details.Title.Text = NotifyOptions.Title or "无标题"
+	Achievement.Frame.Details.Desc.Text = NotifyOptions.Description or "无描述"
 	Achievement.Frame.Details.Reason.Text = NotifyOptions.Reason or ""
 	Achievement.Frame.ImageLabel.Image = (NotifyOptions.Image ~= "" and NotifyOptions.Image) or "rbxassetid://6023426923"
 
@@ -672,7 +672,7 @@ Globals.DoorsNotify = function(NotifyOptions)
 	end)
 end
 
-Globals.STX = loadstring(game:HttpGet("https://raw.githubusercontent.com/bocaj111004/Abysall/refs/heads/main/Components/STX.luau"))()
+Globals.STX = loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Components/STX.luau"))()
 Functions.Notify = function(Settings)
 	local HiddenContainer = GetHiddenContainer()
 
@@ -700,7 +700,7 @@ Functions.Notify = function(Settings)
 			Title = "Abysall Hub",
 			Description = Settings.Title,
 			Reason = Settings.Body,
-			Style = IsEntity and "WARNING" or "NOTIFICATION",
+			Style = IsEntity and "警告" or "通知",
 			Color = IsEntity and Color3.fromRGB(255, 0, 0) or Color3.fromRGB(255, 222, 189),
 			Image = Settings.Image,
 			Time = Settings.Time
@@ -790,7 +790,7 @@ Library.Notify = function(Data, Body, Time)
 end
 
 if not LocalPlayer.Character or not CurrentRooms:FindFirstChildOfClass("Model") then
-	Functions.Notify({ Title = "Waiting for the game to load..." })
+	Functions.Notify({ Title = "等待游戏加载……" })
 	while not LocalPlayer.Character or not CurrentRooms:FindFirstChildOfClass("Model") do
 		task.wait()
 	end
@@ -924,7 +924,7 @@ Functions.GetMousePosition = function()
 end
 
 Functions.FormatOxygen = function(Oxygen)
-	return "Oxygen: " .. (math.floor(Oxygen * 10) / 10) .. "%"
+	return "氧气：" .. (math.floor(Oxygen * 10) / 10) .. "%"
 end
 
 Functions.IsHidePersistent = function()
@@ -1274,41 +1274,41 @@ local Window = Library:CreateWindow({
 Abysall.Interface.ApplyInfoTab(Window)
 
 local Tabs = {
-	General = Window:AddTab("General", "house"),
-	Exploits = Window:AddTab("Exploits", "shield"),
-	Visuals = Window:AddTab("Visuals", "eye"),
-	Floors = Window:AddTab("Floors", "earth"),
-	Archives = Window:AddTab("Archives", "rbxassetid://104508835882225"),
-	Stairwell = Window:AddTab("Stairwell", "rbxassetid://80017304328364"),
-	Halloween = Window:AddTab("New - Halloween", "rbxassetid://101034055693026"),
+	General = Window:AddTab("常规", "house"),
+	Exploits = Window:AddTab("增强功能", "shield"),
+	Visuals = Window:AddTab("视觉", "eye"),
+	Floors = Window:AddTab("楼层", "earth"),
+	Archives = Window:AddTab("档案馆", "rbxassetid://104508835882225"),
+	Stairwell = Window:AddTab("楼梯井", "rbxassetid://80017304328364"),
+	Halloween = Window:AddTab("新内容 - 万圣节", "rbxassetid://101034055693026"),
 }
 
-Groupboxes.General_Character = Tabs.General:AddLeftGroupbox("Character")
+Groupboxes.General_Character = Tabs.General:AddLeftGroupbox("角色")
 Groupboxes.General_Character:AddSlider("SpeedBoostSlider", {
-	Text = "Speed Boost", Min = 0, Max = 100, Default = 0, Rounding = 0, Compact = true
+	Text = "速度增强", Min = 0, Max = 100, Default = 0, Rounding = 0, Compact = true
 })
 Groupboxes.General_Character:AddToggle("SpeedBoostToggle", {
-	Text = "Enable Speed Boost", Default = false, Tooltip = "Increases your walkspeed by the specified amount."
+	Text = "启用速度增强", Default = false, Tooltip = "按指定数值提高移动速度。"
 })
 Groupboxes.General_Character:AddToggle("FlyToggle", {
-	Text = "Fly", Default = false, Tooltip = "Allows you to freely fly around the map."
+	Text = "飞行", Default = false, Tooltip = "允许你在地图中自由飞行。"
 })
 Toggles.FlyToggle:AddKeyPicker("FlyKeybind", {
-	Text = "Fly", Default = "F", Mode = "Toggle", SyncToggleState = true
+	Text = "飞行", Default = "F", Mode = "Toggle", SyncToggleState = true
 })
 Groupboxes.General_Character:AddSlider("FlySpeed", {
-	Text = "Fly Speed", Min = 0, Max = 115, Default = 20, Rounding = 0, Compact = true
+	Text = "飞行速度", Min = 0, Max = 115, Default = 20, Rounding = 0, Compact = true
 })
 Groupboxes.General_Character:AddDivider()
 Groupboxes.General_Character:AddToggle("NoclipToggle", {
-	Text = "Noclip", Default = false, Tooltip = "Allows your character to pass through solid objects."
+	Text = "穿墙", Default = false, Tooltip = "允许角色穿过实体物体。"
 })
 Groupboxes.General_Character:AddToggle("RemoveClosetDelay", {
-	Text = "Remove Closet Delay", Default = false,
-	Tooltip = "Removes the short window where you can't exit out of a closet after the animation finishes."
+	Text = "移除藏身处延迟", Default = false,
+	Tooltip = "移除动画结束后暂时无法离开藏身处的短暂时间。"
 })
 Groupboxes.General_Character:AddToggle("RemoveAcceleration", {
-	Text = "Remove Acceleration", Default = false, Tooltip = "Prevents your character from sliding while moving."
+	Text = "移除加速度", Default = false, Tooltip = "防止角色移动时滑行。"
 })
 
 local CustomPhysics
@@ -1320,7 +1320,7 @@ Options.SpeedBoostSlider:OnChanged(function(Value)
 end)
 
 Toggles.NoclipToggle:AddKeyPicker("NoclipKeybind", {
-	Text = "Noclip", Default = "N", Mode = "Toggle", SyncToggleState = true
+	Text = "穿墙", Default = "N", Mode = "Toggle", SyncToggleState = true
 })
 Toggles.RemoveAcceleration:OnChanged(function(Value)
 	for Index, Old in PartProperties do
@@ -1330,13 +1330,13 @@ end)
 
 Groupboxes.General_Character:AddDivider()
 Groupboxes.General_Character:AddToggle("EnableCharacterJump", {
-	Text = "Enable Jumping", Default = false, Tooltip = "Allows your character to jump."
+	Text = "启用跳跃", Default = false, Tooltip = "允许角色跳跃。"
 })
 Groupboxes.General_Character:AddToggle("EnableCharacterSlide", {
-	Text = "Enable Sliding", Default = false, Tooltip = "Allows your character to slide."
+	Text = "启用滑行", Default = false, Tooltip = "允许角色滑行。"
 })
 Groupboxes.General_Character:AddToggle("InfiniteJumps", {
-	Text = "Infinite Jumps", Default = false, Tooltip = "Allows you to jump while in the air."
+	Text = "无限跳跃", Default = false, Tooltip = "允许在空中再次跳跃。"
 })
 
 local OldJump = false
@@ -1358,12 +1358,12 @@ Toggles.EnableCharacterSlide:OnChanged(function(Value)
 	end
 end)
 
-Groupboxes.General_Self = Tabs.General:AddLeftGroupbox("Self")
+Groupboxes.General_Self = Tabs.General:AddLeftGroupbox("自身")
 Groupboxes.General_Self:AddToggle("DoorReachToggle", {
-	Text = "Door Reach", Default = false, Tooltip = "Allows you to open doors from further away."
+	Text = "房门距离", Default = false, Tooltip = "允许从更远距离开门。"
 })
 Groupboxes.General_Self:AddToggle("DisableIdleKick", {
-	Text = "Disable Idle Kick", Default = false, Tooltip = "Prevents the kick from being idle for 20 minutes."
+	Text = "禁用挂机踢出", Default = false, Tooltip = "防止挂机 20 分钟后被踢出。"
 })
 Toggles.DisableIdleKick:OnChanged(function(Value)
 	if Functions.CheckCompatability({"getconnections"}) then
@@ -1381,13 +1381,13 @@ end)
 
 Groupboxes.General_Self:AddDivider()
 Groupboxes.General_Self:AddSlider("PromptReachSlider", {
-	Text = "Prompt Reach Multiplier", Min = 1, Max = 2, Default = 1, Rounding = 1, Compact = true
+	Text = "交互提示距离倍率", Min = 1, Max = 2, Default = 1, Rounding = 1, Compact = true
 })
 Groupboxes.General_Self:AddToggle("InstantPrompts", {
-	Text = "Instant Prompts", Default = false, Tooltip = "Allows you to trigger all prompts instantly."
+	Text = "即时交互提示", Default = false, Tooltip = "允许立即触发所有交互提示。"
 })
 Groupboxes.General_Self:AddToggle("PromptClip", {
-	Text = "Prompt Clip", Default = false, Tooltip = "Allows you to interact with prompts through walls."
+	Text = "提示穿透", Default = false, Tooltip = "允许隔墙交互。"
 })
 
 Options.PromptReachSlider:OnChanged(function(Value)
@@ -1406,19 +1406,19 @@ Toggles.PromptClip:OnChanged(function(Value)
 	end
 end)
 
-Groupboxes.Self_Automation = Tabs.General:AddRightGroupbox("Automation")
+Groupboxes.Self_Automation = Tabs.General:AddRightGroupbox("自动化")
 Groupboxes.Self_Automation:AddToggle("AutoBreakerBox", {
-	Text = "Auto Breaker Box", Default = false, Tooltip = "Automatically solves the breaker box."
+	Text = "自动解断路器", Default = false, Tooltip = "自动解开断路器。"
 })
 Groupboxes.Self_Automation:AddToggle("AutoSolveAnchors", {
-	Text = "Auto Solve Anchors", Default = false,
-	Tooltip = "Automatically enters the correct code into anchors when you are near them."
+	Text = "自动解锚点", Default = false,
+	Tooltip = "靠近锚点时自动输入正确密码。"
 })
 Toggles.AutoBreakerBox:OnChanged(function(Value)
 	if Value and CurrentRooms:FindFirstChild("ElevatorBreaker", true) then
 		if not Globals.BreakerBoxInteracted then
 			if not Globals.BreakerBoxNotified then
-				Functions.Notify({ Title = "Interact with the breaker box.", Body = "It will be automatically solved." })
+				Functions.Notify({ Title = "请与断路器交互。", Body = "它会被自动解开。" })
 				Globals.BreakerBoxInteracted = true
 			end
 		else
@@ -1427,103 +1427,103 @@ Toggles.AutoBreakerBox:OnChanged(function(Value)
 	end
 end)
 
-Groupboxes.Self_Automation:AddToggle("AutoHeartbeatMinigame", { Text = "Auto Heartbeat Minigame", Default = false, Tooltip = "Prevents the 'Figure' minigame from ever failing.", Disabled = not Functions.CheckCompatability({"hookmetamethod", "newcclosure", "getnamecallmethod"}), DisabledTooltip = Globals.IncompatibleMessage })
+Groupboxes.Self_Automation:AddToggle("AutoHeartbeatMinigame", { Text = "自动心跳小游戏", Default = false, Tooltip = "防止 Figure 小游戏失败。", Disabled = not Functions.CheckCompatability({"hookmetamethod", "newcclosure", "getnamecallmethod"}), DisabledTooltip = Globals.IncompatibleMessage })
 Groupboxes.Self_Automation:AddDivider()
 Groupboxes.Self_Automation:AddToggle("AutoUnlockPadlockToggle", {
-	Text = "Auto Unlock Padlock", Default = false, Tooltip = "Automatically enters the code into the library padlock."
+	Text = "自动解锁密码锁", Default = false, Tooltip = "自动将密码输入图书馆密码锁。"
 })
 Groupboxes.Self_Automation:AddSlider("AutoUnlockPadlockSlider", {
-	Text = "Unlock Distance", Min = 1, Max = 50, Default = 10, Rounding = 0, Compact = true
+	Text = "解锁距离", Min = 1, Max = 50, Default = 10, Rounding = 0, Compact = true
 })
 Groupboxes.Self_Automation:AddToggle("AutoLibraryGuessCode", {
-	Text = "Guess Library Code", Default = false,
-	Tooltip = "Attempts to guess the library code, but collecting some books is also necessary."
+	Text = "猜测图书馆密码", Default = false,
+	Tooltip = "尝试猜出图书馆密码，但仍需收集部分书籍。"
 })
 Groupboxes.Self_Automation:AddDivider()
 Groupboxes.Self_Automation:AddToggle("AutoLibrary", {
-	Text = "Auto Library", Default = false,
-	Tooltip = "Automatically gets books and paper."
+	Text = "自动图书馆", Default = false,
+	Tooltip = "自动获取书籍和纸张。"
 })
 Groupboxes.Self_Automation:AddToggle("SkipSeekHotel", {
-	Text = "Skip Seek (Hotel)",
+	Text = "跳过 Seek（酒店）",
 	Default = false,
-	Tooltip = "Skips the entire Seek sections.",
+	Tooltip = "跳过全部 Seek 区段。",
 })
 Groupboxes.Self_Automation:AddToggle("AutoBreakerRoom", {
-	Text = "Auto Breaker Room",
+	Text = "自动断路器房",
 	Default = false,
-	Tooltip = "Automatically completes the breaker sequence in Hotel Room 100.",
+	Tooltip = "自动完成酒店 100 号房的断路器序列。",
 })
 Groupboxes.Self_Automation:AddDivider()
 Toggles.AutoHotel = Groupboxes.Self_Automation:AddToggle("AutoHotel", {
-	Text = "Auto Hotel",
-	Tooltip = "Automatically progresses through the hotel floor.",
+	Text = "自动酒店",
+	Tooltip = "自动推进酒店楼层。",
 	Risky = Floor ~= "Ballz",
 	Default = false
 })
 Toggles.AutoHotelIgnoreEntities = Groupboxes.Self_Automation:AddToggle("AutoHotelIgnoreEntities", {
-	Text = "Ignore Entities",
-	Tooltip = "Skip all entity waits and pauses.",
+	Text = "忽略实体",
+	Tooltip = "跳过所有实体等待和停顿。",
 	Default = false
 })
 Groupboxes.Self_Automation:AddDivider()
 Groupboxes.Self_Automation:AddToggle("AutoInteractToggle", {
-	Text = "Auto Interact", Default = false, Tooltip = "Automatically triggers nearby prompts."
+	Text = "自动交互", Default = false, Tooltip = "自动触发附近的交互提示。"
 })
 Toggles.AutoInteractToggle:AddKeyPicker("AutoInteractKeybind", {
-    Text = "Auto Interact",
+    Text = "自动交互",
     Default = "R",
     Mode = "Toggle",
     SyncToggleState = true
 })
 Groupboxes.Self_Automation:AddDropdown("AutoInteractIgnoreList", {
-	Text = "Ignore List",
-	Values = { "Glitch Fragments", "Jeff Items", "Dropped Items", "Currency", "Minecarts", "Locks" },
-	Default = { "Glitch Fragments", "Jeff Items", "Dropped Items" },
+	Text = "忽略列表",
+	Values = { "故障碎片", "Jeff 物品", "掉落物品", "货币", "矿车", "锁" },
+	Default = { "故障碎片", "Jeff 物品", "掉落物品" },
 	Multi = true, AllowNull = true
 })
 Groupboxes.Self_Automation:AddDivider()
 Groupboxes.Self_Automation:AddToggle("AutoClosetToggle", {
-	Text = "Auto Closet", Default = false,
-	Tooltip = "Automatically hides in a nearby closet when an entity is near."
+	Text = "自动藏身处", Default = false,
+	Tooltip = "实体靠近时自动躲进附近的藏身处。"
 })
 Toggles.AutoClosetToggle:AddKeyPicker("AutoClosetKeybind", {
-	Text = "Auto Closet", Default = "Q", Mode = "Toggle", SyncToggleState = true
+	Text = "自动藏身处", Default = "Q", Mode = "Toggle", SyncToggleState = true
 })
 Groupboxes.Self_Automation:AddDropdown("AutoClosetEntityList", {
-	Text = "Ignore List",
+	Text = "忽略列表",
 	Values = { "Rush", "Ambush", "Blitz", "DronesStampede", "Scribbles", "A-60", "A-120", "AR0xMBUSH", "RNIUSHCG==" },
 	Multi = true, AllowNull = true
 })
 Groupboxes.Self_Automation:AddToggle("SpectateEntityToggle", {
-	Text = "Spectate Entity",
+	Text = "观战实体",
 	Default = false,
-	Tooltip = "Spectates the entity while auto hiding."
+	Tooltip = "自动躲藏时观战实体。"
 })
 Groupboxes.Self_Automation:AddDropdown("SpecateEntityMode", {
-	Values = {"Player to Entity", "Entity to Player"},
+	Values = {"玩家跟随实体", "实体跟随玩家"},
 	Default = 1,
 	AllowNull = true
 })
 
-Groupboxes.Self_Misc = Tabs.General:AddRightGroupbox("Miscellaneous")
+Groupboxes.Self_Misc = Tabs.General:AddRightGroupbox("杂项")
 Groupboxes.Self_Misc:AddButton({
-	Text = "Play Again", Tooltip = "Makes you join a new run, click again to cancel.", DoubleClick = true,
+	Text = "再次游玩", Tooltip = "加入新一局，再次点击可取消。", DoubleClick = true,
 	Func = function() RemotesFolder.PlayAgain:FireServer() end
 })
 Groupboxes.Self_Misc:AddButton({
-	Text = "Return to Lobby", Tooltip = "Makes you teleport back to the lobby.", DoubleClick = true,
+	Text = "返回大厅", Tooltip = "将你传送回大厅。", DoubleClick = true,
 	Func = function() RemotesFolder.Lobby:FireServer() end
 })
 Groupboxes.Self_Misc:AddButton({
-	Text = "Revive",
-	Tooltip = "Makes you revive, if you have a revive and haven't already revived in this run.",
+	Text = "复活",
+	Tooltip = "拥有复活机会且本局尚未复活时进行复活。",
 	DoubleClick = true,
 	Func = function() RemotesFolder.Revive:FireServer() end
 })
 Groupboxes.Self_Misc:AddButton({
-	Text = "Reset Character",
-	Tooltip = "Kills your character on the server. (takes around 20 seconds if replicatesignal isn't supported)",
+	Text = "重置角色",
+	Tooltip = "在服务器上击杀角色。（不支持 replicatesignal 时约需 20 秒）",
 	DoubleClick = true,
 	Func = function()
 		Globals.SelfKilled = true
@@ -1542,8 +1542,8 @@ Groupboxes.Self_Misc:AddButton({
 
 Tabs.General:UpdateWarningBox({
 	Visible = true,
-	Title = "Risk Warning",
-	Text = "Features highlighted in red are risky.",
+	Title = "风险提示",
+	Text = "红色标注的功能存在风险。",
 })
 
 
@@ -1564,14 +1564,14 @@ Toggles.SkipSeekHotel:OnChanged(function(Value)
 			task.wait()
 		until currentRooms
 
-		print("got currentrooms")
+		print("已获取房间列表")
 
 		local lastTriggerRoom = nil
 
 		while Toggles.SkipSeekHotel.Value and Floor == "Hotel" do
 			local triggerRoom = nil
 
-			print("waiting for trigger")
+			print("正在等待触发器")
 
 			repeat
 				if not Toggles.SkipSeekHotel.Value or Floor ~= "Hotel" then
@@ -1587,7 +1587,7 @@ Toggles.SkipSeekHotel:OnChanged(function(Value)
 						local trigger = room:WaitForChild("TriggerEventCollision", 0.5)
 						if trigger then
 							triggerRoom = currentRoomNum
-							print("found trigger in", triggerRoom)
+							print("已在房间中找到触发器", triggerRoom)
 						end
 					end
 				end
@@ -1601,7 +1601,7 @@ Toggles.SkipSeekHotel:OnChanged(function(Value)
 
 			while Toggles.SkipSeekHotel.Value and Floor == "Hotel" do
 				roomNum += 1
-				print("looking for room", roomNum)
+				print("正在寻找房间", roomNum)
 
 				local room
 				repeat
@@ -1613,7 +1613,7 @@ Toggles.SkipSeekHotel:OnChanged(function(Value)
 					task.wait()
 				until room
 
-				print("found room", roomNum)
+				print("已找到房间", roomNum)
 
 				local hasSeekArm = false
 				local assets = room:FindFirstChild("Assets")
@@ -1621,7 +1621,7 @@ Toggles.SkipSeekHotel:OnChanged(function(Value)
 					for _, child in ipairs(assets:GetChildren()) do
 						if child.Name == "Seek_Arm" then
 							hasSeekArm = true
-							print("found seek arm")
+						print("已找到 Seek 手臂")
 							break
 						end
 					end
@@ -1636,7 +1636,7 @@ Toggles.SkipSeekHotel:OnChanged(function(Value)
 					task.wait()
 				until door
 
-				print("found door, teleporting")
+				print("已找到房门，正在传送")
 
 				repeat
 					if not Toggles.SkipSeekHotel.Value or Floor ~= "Hotel" then
@@ -1648,7 +1648,7 @@ Toggles.SkipSeekHotel:OnChanged(function(Value)
 					task.wait()
 				until door:GetAttribute("Opened") == true
 
-				print("door opened")
+				print("房门已打开")
 
 				if hasSeekArm then
 					if not Character then
@@ -1680,7 +1680,7 @@ Toggles.SkipSeekHotel:OnChanged(function(Value)
 						task.wait()
 					end
 
-					print("done voiding")
+					print("虚空传送完成")
 					break
 				end
 			end
@@ -2638,35 +2638,35 @@ Toggles.AutoHotel:OnChanged(function(AutoHotelEnabled)
 end)
 
 
-Groupboxes.Debug = Tabs.General:AddRightGroupbox("Debug")
+Groupboxes.Debug = Tabs.General:AddRightGroupbox("调试")
 Groupboxes.Debug:AddButton({
-	Text = "Ladder Softlock Fix",
-	Tooltip = "Ladder Softlock Fix.",
+	Text = "修复梯子软锁",
+	Tooltip = "修复梯子软锁问题。",
 	Func = function()
    		LocalPlayer:SetAttribute("Climbing", false)
 	end
 })
 Groupboxes.Debug:AddButton({
-	Text = "Get Current Floor",
-	Tooltip = "Prints the current floor to the console.",
+	Text = "获取当前楼层",
+	Tooltip = "将当前楼层打印到控制台。",
 	Func = function()
-		print("Current Floor:", GameData:WaitForChild("Floor").Value)
+		print("当前楼层：", GameData:WaitForChild("Floor").Value)
 	end
 })
 Groupboxes.Debug:AddButton({
-	Text = "Get Current Room",
-	Tooltip = "Prints the current room number to the console.",
+	Text = "获取当前房间",
+	Tooltip = "将当前房间号打印到控制台。",
 	Func = function()
-		print("Current Room:", LocalPlayer:GetAttribute("CurrentRoom"))
+		print("当前房间：", LocalPlayer:GetAttribute("CurrentRoom"))
 	end
 })
 Groupboxes.Debug:AddButton({
-	Text = "Void",
-	Tooltip = "Teleports your character to Y -120.",
+	Text = "虚空",
+	Tooltip = "将角色传送到 Y -120。",
 	Func = function()
 		if not Character then return end
 		local Pivot = Character:GetPivot()
-		-- Too lazy to loop this
+		-- 懒得在这里循环处理
 		Character:PivotTo(Pivot + Vector3.new(0, -120 - Pivot.Position.Y, 0))
 		Character:PivotTo(Pivot + Vector3.new(0, -120 - Pivot.Position.Y, 0))
 		Character:PivotTo(Pivot + Vector3.new(0, -120 - Pivot.Position.Y, 0))
@@ -2692,16 +2692,16 @@ Groupboxes.Debug:AddButton({
 	end
 })
 Groupboxes.Debug:AddButton({
-	Text = "Death",
-	Tooltip = "Death",
+	Text = "死亡",
+	Tooltip = "让角色死亡。",
 	Func = function()
 		Globals.Deathing = true
 		LocalPlayer.Character.Humanoid.Health = 0
 	end
 })
 Groupboxes.Debug:AddButton({
-	Text = "Exit Closet",
-	Tooltip = "Exits the current closet.",
+	Text = "离开藏身处",
+	Tooltip = "离开当前藏身处。",
 	Func = function()
 		if RemotesFolder and RemotesFolder:FindFirstChild("CamLock") then
 			RemotesFolder.CamLock:FireServer()
@@ -2742,8 +2742,8 @@ local function getNextClosedDoor()
 end
 
 Groupboxes.Debug:AddButton({
-	Text = "Tp Next Door",
-	Tooltip = "Teleports you to the next sequential unopened door.",
+	Text = "传送到下一扇门",
+	Tooltip = "传送到下一扇尚未打开的连续房门。",
 	Func = function()
 		local door = getNextClosedDoor()
 		if door then
@@ -2753,8 +2753,8 @@ Groupboxes.Debug:AddButton({
 })
 
 Toggles.TpNextDoor = Groupboxes.Debug:AddToggle("TpNextDoor", {
-	Text = "Auto Tp Next Door",
-	Tooltip = "Continuously teleports you to the next sequential unopened door.",
+	Text = "自动传送到下一扇门",
+	Tooltip = "持续传送到下一扇尚未打开的连续房门。",
 	Default = false
 })
 
@@ -2781,20 +2781,20 @@ Toggles.TpNextDoor:OnChanged(function(TpNextDoorEnabled)
 end)
 
 
-Groupboxes.Exploits_Bypass = Tabs.Exploits:AddLeftGroupbox("Bypass / Solve")
+Groupboxes.Exploits_Bypass = Tabs.Exploits:AddLeftGroupbox("绕过 / 解题")
 
-Groupboxes.Exploits_Bypass:AddToggle("BypassGiggle",         { Text = "Bypass Giggle",           Default = false, Tooltip = "Prevents 'Giggle' from attacking you." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassDupe",           { Text = "Bypass Dupe",             Default = false, Tooltip = "Prevents you from open 'Dupe' fake doors." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassEyes",           { Text = "Bypass Eyes",             Default = false, Tooltip = "Prevents 'Eyes' from hurting you." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassLookman",        { Text = "Bypass Lookman",          Default = false, Tooltip = "Prevents 'Lookman' from hurting you." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassGloombatEggs",   { Text = "Bypass Gloombat Eggs",    Default = false, Tooltip = "Prevents taking damage from stepping on 'Gloombat' eggs." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassSeekObstructions", { Text = "Bypass Seek Obstructions", Default = false, Tooltip = "Prevents obstacles in the 'Seek' chase from harming you." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassVacuum",         { Text = "Bypass Vacuum",           Default = false, Tooltip = "Prevents you from falling into 'Vacuum' fake doors." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassKillbricks",     { Text = "Bypass Killbricks",       Default = false, Tooltip = "Prevents 'Lava' from hurting you." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassSeekingWall",    { Text = "Bypass Seeking Wall",     Default = false, Tooltip = "Prevents 'ScaryWall' from hurting you." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassSnare",          { Text = "Bypass Snare",            Default = false, Tooltip = "Prevents 'Snare' from trapping you." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassBanana",         { Text = "Bypass Banana",           Default = false, Tooltip = "Prevents 'Banana Peel' from slipping you up (sometimes doesn't work)." })
-Groupboxes.Exploits_Bypass:AddToggle("BypassJeff",           { Text = "Bypass Jeff",             Default = false, Tooltip = "Prevents 'Jeff the Killer' from stabbing you (sometimes doesn't work)." })
+Groupboxes.Exploits_Bypass:AddToggle("BypassGiggle",         { Text = "绕过 Giggle",           Default = false, Tooltip = "防止 Giggle 攻击你。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassDupe",           { Text = "绕过 Dupe",             Default = false, Tooltip = "防止你打开 Dupe 的假门。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassEyes",           { Text = "绕过 Eyes",             Default = false, Tooltip = "防止 Eyes 伤害你。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassLookman",        { Text = "绕过 Lookman",          Default = false, Tooltip = "防止 Lookman 伤害你。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassGloombatEggs",   { Text = "绕过 Gloombat 蛋",    Default = false, Tooltip = "防止踩到 Gloombat 蛋时受到伤害。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassSeekObstructions", { Text = "绕过 Seek 障碍", Default = false, Tooltip = "防止 Seek 追逐中的障碍物伤害你。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassVacuum",         { Text = "绕过 Vacuum",           Default = false, Tooltip = "防止你掉入 Vacuum 假门。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassKillbricks",     { Text = "绕过熔岩伤害",       Default = false, Tooltip = "防止熔岩伤害你。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassSeekingWall",    { Text = "绕过 Seek 墙",     Default = false, Tooltip = "防止 ScaryWall 伤害你。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassSnare",          { Text = "绕过 Snare",            Default = false, Tooltip = "防止 Snare 困住你。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassBanana",         { Text = "绕过香蕉皮",           Default = false, Tooltip = "防止香蕉皮让你滑倒（有时无效）。" })
+Groupboxes.Exploits_Bypass:AddToggle("BypassJeff",           { Text = "绕过 Jeff",             Default = false, Tooltip = "防止杀手 Jeff 刺伤你（有时无效）。" })
 
 
 Toggles.BypassGiggle:OnChanged(function(Value)
@@ -2914,13 +2914,13 @@ end)
 
 -- Archives
 
-Groupboxes.Archives_Misc = Tabs.Archives:AddRightGroupbox("Exploits / Anti")
-Groupboxes.Archives_Misc:AddToggle("AntiRansom", { Text = "Anti Ransom", Default = false, Tooltip = "Prevents 'Ransom' from attacking you." })
-Groupboxes.Archives_Misc:AddToggle("AntiClosetTrash", { Text = "Anti Closet Trash", Default = false, Tooltip = "Prevents 'Closet Trash' from spawning." })
-Groupboxes.Archives_Misc:AddToggle("ForgetMeNotSolver", { Text = "Forget Me Not Skipper", Default = false, Tooltip = "Automatically Skippes Forget Me Not doors." })
-Groupboxes.Archives_Misc:AddToggle("TimeShower", { Text = "Time Shower", Default = false, Tooltip = "Shows the Archives clock time." })
-Groupboxes.Archives_Misc:AddToggle("BypassDronesStampede", { Text = "Stop Time/Anti Stampede", Default = false, Tooltip = "Prevents 'The Drones Stampede' from attacking you." })
-Groupboxes.Archives_Misc:AddToggle("HonchoCorrectBoxESP", { Text = "Correct Box ESP/Auto Interact", Default = false, Tooltip = "ESP correct Archives boxes in the Honcho sequence and automatically interact with the correct deposit." })
+Groupboxes.Archives_Misc = Tabs.Archives:AddRightGroupbox("功能 / 反制")
+Groupboxes.Archives_Misc:AddToggle("AntiRansom", { Text = "反制 Ransom", Default = false, Tooltip = "防止 Ransom 攻击你。" })
+Groupboxes.Archives_Misc:AddToggle("AntiClosetTrash", { Text = "反制藏身处垃圾", Default = false, Tooltip = "防止藏身处垃圾生成。" })
+Groupboxes.Archives_Misc:AddToggle("ForgetMeNotSolver", { Text = "跳过 Forget Me Not", Default = false, Tooltip = "自动跳过 Forget Me Not 房门。" })
+Groupboxes.Archives_Misc:AddToggle("TimeShower", { Text = "时间显示", Default = false, Tooltip = "显示档案馆时钟时间。" })
+Groupboxes.Archives_Misc:AddToggle("BypassDronesStampede", { Text = "停止时间 / 反制 Stampede", Default = false, Tooltip = "防止 Drones Stampede 攻击你。" })
+Groupboxes.Archives_Misc:AddToggle("HonchoCorrectBoxESP", { Text = "正确箱子 ESP / 自动交互", Default = false, Tooltip = "在 Honcho 流程中标记正确的档案馆箱子，并自动与正确投递处交互。" })
 
 TimeShowerLabel = Instance.new("TextLabel")
 TimeShowerLabel.Name = "TimeShower"
@@ -2934,7 +2934,7 @@ TimeShowerLabel.TextStrokeTransparency = 0.35
 TimeShowerLabel.Font = Enum.Font.GothamBold
 TimeShowerLabel.TextSize = 18
 TimeShowerLabel.TextXAlignment = Enum.TextXAlignment.Left
-TimeShowerLabel.Text = "Time: --:--"
+TimeShowerLabel.Text = "时间：--:--"
 TimeShowerLabel.Visible = false
 TimeShowerLabel.Parent = Container
 
@@ -3009,7 +3009,7 @@ local function StopTimeShower()
 	end
 	if TimeShowerLabel then
 		TimeShowerLabel.Visible = false
-		TimeShowerLabel.Text = "Time: --:--"
+		TimeShowerLabel.Text = "时间：--:--"
 	end
 end
 
@@ -3021,7 +3021,7 @@ Toggles.TimeShower:OnChanged(function(Value)
 	TimeShowerConnection = Services.RunService.Heartbeat:Connect(function()
 		if Token ~= TimeShowerToken then return end
 		local TextLabel = ResolveClockLabel()
-		TimeShowerLabel.Text = TextLabel and ("Time: " .. TextLabel.Text) or "Time: --:--"
+		TimeShowerLabel.Text = TextLabel and ("时间：" .. TextLabel.Text) or "时间：--:--"
 	end)
 end)
 
@@ -3066,7 +3066,7 @@ end
 Toggles.HonchoCorrectBoxESP:OnChanged(function(Value)
 	ClearHonchoESP()
 	if not Value then return end
-	-- DontGroup
+	-- 不要分组
 	local CurrentRooms = workspace:FindFirstChild("CurrentRooms")
 	if not CurrentRooms then return end
 
@@ -3107,7 +3107,7 @@ Toggles.HonchoCorrectBoxESP:OnChanged(function(Value)
 					local idStr = tostring(id)
 					BoxIDs[idStr] = true
 					HonchoDepositCache[idStr] = Desc
-					AddHonchoESP(Desc, "Deposit (" .. idStr .. ")")
+					AddHonchoESP(Desc, "投递处（" .. idStr .. "）")
 					Desc.Destroying:Once(function()
 						if HonchoDepositCache[idStr] == Desc then
 							HonchoDepositCache[idStr] = nil
@@ -3128,7 +3128,7 @@ Toggles.HonchoCorrectBoxESP:OnChanged(function(Value)
 						Child:SetAttribute("ParentRoom", RoomNumber)
 					end
 					Child.Name = "ArchivesStorageBoxCorrect"
-					AddHonchoESP(Child, "Correct Box (" .. tostring(ToolBoxID) .. ")")
+					AddHonchoESP(Child, "正确箱子（" .. tostring(ToolBoxID) .. "）")
 				end
 			end
 		end
@@ -3173,7 +3173,7 @@ Toggles.HonchoCorrectBoxESP:OnChanged(function(Value)
 			if not Deposit or not Deposit.Parent then continue end
 			if Box.Parent == Drops and not Box:GetAttribute("HonchoCorrectESP") then
 				Box:SetAttribute("HonchoCorrectESP", true)
-				AddHonchoESP(Box, "Correct Box (" .. tostring(BoxID) .. ")")
+				AddHonchoESP(Box, "正确箱子（" .. tostring(BoxID) .. "）")
 			end
 			if Box.Parent == Character then
 				local DepositPart = Deposit:IsA("BasePart") and Deposit or Deposit:FindFirstChildWhichIsA("BasePart", true)
@@ -3189,13 +3189,13 @@ Toggles.HonchoCorrectBoxESP:OnChanged(function(Value)
 end)
 
 
-Groupboxes.Archives_Bypasses = Tabs.Archives:AddLeftGroupbox("Bypasses")
-Groupboxes.Archives_Bypasses:AddToggle("BypassWater", { Text = "Bypass Electric Water", Default = false, Tooltip = "Prevents electric water from hurting you." })
-Groupboxes.Archives_Bypasses:AddToggle("BypassAlma", { Text = "Bypass Alma", Default = false, Tooltip = "Prevents 'Alma' from spawning." })
-Groupboxes.Archives_Bypasses:AddToggle("BypassDrones", { Text = "Bypass Drones", Default = false, Tooltip = "Prevents 'Drones' from attacking you." })
-Groupboxes.Archives_Bypasses:AddToggle("AntiScribbles", { Text = "Bypass Scribbles", Default = false, Tooltip = "Prevents 'Scribbles' from attacking you." })
+Groupboxes.Archives_Bypasses = Tabs.Archives:AddLeftGroupbox("绕过")
+Groupboxes.Archives_Bypasses:AddToggle("BypassWater", { Text = "绕过带电水域", Default = false, Tooltip = "防止带电水域伤害你。" })
+Groupboxes.Archives_Bypasses:AddToggle("BypassAlma", { Text = "绕过 Alma", Default = false, Tooltip = "防止 Alma 生成。" })
+Groupboxes.Archives_Bypasses:AddToggle("BypassDrones", { Text = "绕过 Drones", Default = false, Tooltip = "防止 Drones 攻击你。" })
+Groupboxes.Archives_Bypasses:AddToggle("AntiScribbles", { Text = "绕过 Scribbles", Default = false, Tooltip = "防止 Scribbles 攻击你。" })
 
-Groupboxes.Archives_Experimental = Tabs.Archives:AddLeftGroupbox("Experimental")
+Groupboxes.Archives_Experimental = Tabs.Archives:AddLeftGroupbox("实验性")
 
 Toggles.AntiClosetTrash:OnChanged(function(Value)
 	if AntiClosetTrash_Connection then
@@ -3221,7 +3221,7 @@ Toggles.AntiRansom:OnChanged(function(Value)
 	AntiRansom_Connection = workspace.ChildAdded:Connect(function(Child)
 		if Child.Name == "Ransom" and Toggles.AntiRansom.Value then
 			Child:Destroy()
-			print("Ransom gone hehehehehehehehe")
+			print("Ransom 已消失，嘿嘿嘿嘿嘿")
 		end
 	end)
 end)
@@ -3380,7 +3380,7 @@ Toggles.ForgetMeNotSolver:OnChanged(function(Value)
 end)
 
 Toggles.BypassWater:OnChanged(function(Value)
-	Functions.Notify({ Title = "PositionSpoof Will Break This!." })
+	Functions.Notify({ Title = "位置伪装会导致此功能失效！" })
 
 	if WaterBypassConnection then
 		WaterBypassConnection:Disconnect()
@@ -3396,7 +3396,7 @@ Toggles.BypassWater:OnChanged(function(Value)
 		table.clear(WaterParts)
 		return
 	end
-	-- DontGroup
+	-- 不要分组
 	local CurrentRooms = workspace.CurrentRooms
 
 	local function ProcessWaterBypassRoom(WaterBypassRoom)
@@ -3433,7 +3433,7 @@ Toggles.BypassWater:OnChanged(function(Value)
 
 		if WaterBypassPart.Size.Y > 3 then
 			WaterBypassPart:Destroy()
-			Functions.Notify({ Title = "Water Bypass removed: Softlock." })
+			Functions.Notify({ Title = "已移除电水绕过：会导致软锁。" })
 			return
 		end
 
@@ -3514,30 +3514,30 @@ Toggles.BypassDrones:OnChanged(function(Value)
 	end
 end)
 
-Groupboxes.Stairwell_Misc = Tabs.Stairwell:AddLeftGroupbox("Exploits / Anti / Misc")
+Groupboxes.Stairwell_Misc = Tabs.Stairwell:AddLeftGroupbox("增强 / 反制 / 杂项")
 
 
 
 Groupboxes.Stairwell_Misc:AddDivider()
-Groupboxes.Stairwell_Misc:AddToggle("BypassNoise", { Text = "Noise Tv Breaker", Default = false, Tooltip = "Breaks the tv of noise while holding it." })
-Groupboxes.Stairwell_Misc:AddToggle("AntiNoise", { Text = "Anti Noise", Default = false, Tooltip = "Prevents the game from making noise when moving (Visual studio auto ai lmfao ✌)." })
+Groupboxes.Stairwell_Misc:AddToggle("BypassNoise", { Text = "Noise 电视破坏", Default = false, Tooltip = "手持 Noise 电视时将其破坏。" })
+Groupboxes.Stairwell_Misc:AddToggle("AntiNoise", { Text = "反制 Noise", Default = false, Tooltip = "移动时防止游戏产生声音。" })
 
 
-Groupboxes.Stairwell_Misc:AddToggle("DroppedItemValue", { Text = "Item Number", Default = false, Tooltip = "Shows the number of dropped items." })
+Groupboxes.Stairwell_Misc:AddToggle("DroppedItemValue", { Text = "物品数量", Default = false, Tooltip = "显示掉落物品数量。" })
 
 Groupboxes.Stairwell_Misc:AddToggle("KillAllWithCart", {
-	Text = "Kill All (Requires ≥1 Cart)",
+	Text = "消灭全部（需要至少 1 辆矿车）",
 	Default = false,
 })
 Groupboxes.Stairwell_Misc:AddToggle("FlingCreak", {
-	Text = "Bug Out Creak (Requires ≥5 Cart)",
+	Text = "甩飞 Creak（需要至少 5 辆矿车）",
 	Default = false,
-	ToolTip = "DONT TOUCH THE CARTS URSELF, U WILL DIE"
+	ToolTip = "不要手动触碰矿车，否则你会死亡。"
 })
 Groupboxes.Stairwell_Misc:AddToggle("CreakAggressionMeter", {
-    Text = "Creak Aggression Meter",
+    Text = "Creak 仇恨计",
     Default = false,
-    Tooltip = "Shows Creak's aggression above its head."
+    Tooltip = "在 Creak 头顶显示仇恨度。"
 })
 
 local CreakAggressionMetersTable = {}
@@ -3590,7 +3590,7 @@ local function CreateCreakAggressionDrawings()
     end
 
     local CreakTitleText = CreateCreakDrawing("Text")
-    CreakTitleText.Text = "Aggression --%"
+    CreakTitleText.Text = "仇恨度 --%"
     CreakTitleText.Size = 16
     CreakTitleText.Font = Drawing.Fonts.Plex
     CreakTitleText.Color = Color3.fromRGB(255, 255, 255)
@@ -3655,7 +3655,7 @@ local function AddCreakAggressionMeter(CreakModel)
         local CreakAggressionValue = GetCreakAggressionValue(CreakModel)
 
         if not CreakAggressionValue then
-            CreakMeterData.TitleText.Text = "Aggression --%"
+            CreakMeterData.TitleText.Text = "仇恨度 --%"
             CreakMeterData.TitleText.Color = Color3.fromRGB(200, 200, 200)
             CreakMeterData.BarFill.Size = Vector2.new(0, 6)
             CreakMeterData.TitleText.Visible = true
@@ -3664,7 +3664,7 @@ local function AddCreakAggressionMeter(CreakModel)
             return
         end
 
-        CreakMeterData.TitleText.Text = "Aggression " .. math.floor(CreakAggressionValue * 100 + 0.5) .. "%"
+        CreakMeterData.TitleText.Text = "仇恨度 " .. math.floor(CreakAggressionValue * 100 + 0.5) .. "%"
         CreakMeterData.TitleText.Color = Color3.fromRGB(255, 255, 255)
         CreakMeterData.BarFill.Size = Vector2.new(112 * CreakAggressionValue, 6)
         CreakMeterData.BarFill.Color = Color3.fromRGB(70, 220, 100):Lerp(Color3.fromRGB(255, 55, 55), CreakAggressionValue)
@@ -3786,21 +3786,21 @@ Groupboxes.Stairwell_Misc:AddDivider()
 
 
 Groupboxes.Stairwell_Misc:AddToggle("DisableStairwellCrusherCollision", {
-	Text = "Disable Crushers",
+	Text = "禁用粉碎机",
 	Default = false,
 })
 Groupboxes.Stairwell_Misc:AddToggle("DeleteStairwellCrusherExceptBasicWall", {
-	Text = "Delete Crushers",
+	Text = "删除粉碎机",
 	Default = false,
 })
 Groupboxes.Stairwell_Misc:AddToggle("MeldRemover", {
-	Text = "Remove Meld",
+	Text = "移除 Meld",
 	Default = false,
 })
 
 Groupboxes.Stairwell_Misc:AddToggle("StairwellLandingSpam", {
-	Text = "TP to trash and drop trash.",
-	Tooltip = "Combine with orbit, or bring all dropped items.",
+	Text = "传送到垃圾处并丢下垃圾",
+	Tooltip = "可与绕身旋转或带回全部掉落物品配合使用。",
 	Default = false,
 })
 
@@ -3899,7 +3899,7 @@ Toggles.MeldRemover:OnChanged(function(State)
 					if folder then
 						for _, child in ipairs(folder:GetChildren()) do
 							if child.Name == "MeldWall"
-								or child.Name == "Boleahghth29tdgfhy2thuy2htuu259uhh3u" -- no qeustions asked
+								or child.Name == "Boleahghth29tdgfhy2thuy2htuu259uhh3u" -- 别问
 							then
 								child:Destroy()
 							end
@@ -3933,7 +3933,7 @@ Toggles.StairwellLandingSpam:OnChanged(function(Value)
 	local CurrentToken = StairwellLandingToken
 
 	task.spawn(function()
-		-- DontGroup
+		-- 不要分组
 		local CurrentRooms = workspace.CurrentRooms
 		local LocalPlayer = Services.Players.LocalPlayer
 
@@ -4026,7 +4026,7 @@ end)
 
 Groupboxes.Stairwell_Misc:AddDivider()
 
-Groupboxes.Stairwell_Misc:AddButton("TP Shopping Carts To Player", function()
+Groupboxes.Stairwell_Misc:AddButton("将购物车传送到玩家身边", function()
 	local ShoppingCartTargetName = Options.ShoppingCartTarget.Value
 	local ShoppingCartTargetPlayer = game.Players:FindFirstChild(ShoppingCartTargetName)
 	if not ShoppingCartTargetPlayer or not ShoppingCartTargetPlayer.Character then return end
@@ -4039,7 +4039,7 @@ Groupboxes.Stairwell_Misc:AddButton("TP Shopping Carts To Player", function()
 end)
 
 Groupboxes.Stairwell_Misc:AddDropdown("ShoppingCartTarget", {
-	Text = "Shopping Cart Target",
+	Text = "购物车目标",
 	Values = (function()
 		local ShoppingCartPlayerNames = {}
 		for _, ShoppingCartPlayer in ipairs(game.Players:GetPlayers()) do
@@ -4050,7 +4050,7 @@ Groupboxes.Stairwell_Misc:AddDropdown("ShoppingCartTarget", {
 	Default = game.Players.LocalPlayer.Name,
 })
 
-Groupboxes.Stairwell_Misc:AddButton("Refresh Players", function()
+Groupboxes.Stairwell_Misc:AddButton("刷新玩家", function()
 	local ShoppingCartPlayerNames = {}
 	for _, ShoppingCartPlayer in ipairs(game.Players:GetPlayers()) do
 		ShoppingCartPlayerNames[#ShoppingCartPlayerNames + 1] = ShoppingCartPlayer.Name
@@ -4058,7 +4058,7 @@ Groupboxes.Stairwell_Misc:AddButton("Refresh Players", function()
 	Options.ShoppingCartTarget:SetValues(ShoppingCartPlayerNames)
 end)
 
-Groupboxes.Stairwell_Experimental = Tabs.Stairwell:AddRightGroupbox("Experimental")
+Groupboxes.Stairwell_Experimental = Tabs.Stairwell:AddRightGroupbox("实验性")
 
 
 local function TPDropsToNearestGrinder()
@@ -4143,10 +4143,10 @@ local function TPDropsToNearestGrinder()
 end
 
 Groupboxes.Stairwell_Experimental:AddButton({
-    Text = "TP All Drops to Nearest Grinder",
+    Text = "将所有掉落物传送到最近的粉碎机",
     Func = TPDropsToNearestGrinder,
     DoubleClick = false,
-    Tooltip = "Teleports every dropped item to the grinder closest to you",
+    Tooltip = "将每件掉落物品传送到离你最近的粉碎机。",
 })
 
 local function BringDroppedItems()
@@ -4166,26 +4166,26 @@ local function BringDroppedItems()
 end
 
 Groupboxes.Stairwell_Experimental:AddButton({
-	Text = "Bring Dropped Items",
+	Text = "带回掉落物品",
 	Func = function() BringDroppedItems() end,
 	DoubleClick = false,
-	Tooltip = "Brings all dropped items."
+	Tooltip = "带回所有掉落物品。"
 })
 
 Groupboxes.Stairwell_Experimental:AddToggle("EnableDroppedItemsInterval", {
-	Text = "Enable Interval",
+	Text = "启用定时带回",
 	Default = false,
-	Tooltip = "Automatically brings dropped items at the selected interval."
+	Tooltip = "按所选间隔自动带回掉落物品。"
 })
 
 Groupboxes.Stairwell_Experimental:AddSlider("DroppedItemsInterval", {
-	Text = "Interval",
+	Text = "间隔",
 	Default = 1,
 	Min = 0,
 	Max = 60,
 	Rounding = 1,
 	Compact = false,
-	Tooltip = "How often dropped items are brought."
+	Tooltip = "带回掉落物品的频率。"
 })
 
 Toggles.EnableDroppedItemsInterval:OnChanged(function(enabled)
@@ -4210,39 +4210,39 @@ end)
 Groupboxes.Stairwell_Experimental:AddDivider()
 
 Groupboxes.Stairwell_Experimental:AddToggle("OrbitDroppedItems", {
-	Text = "Orbit Dropped Items",
+	Text = "让掉落物绕身旋转",
 	Default = false,
-	Tooltip = "Orbits dropped items around you. Teleports them to you every 10s to prevent despawn."
+	Tooltip = "让掉落物品绕你旋转，每 10 秒传送到你身边以防消失。"
 })
 
 Groupboxes.Stairwell_Experimental:AddSlider("OrbitDroppedItemsHeight", {
-	Text = "Height",
+	Text = "高度",
 	Default = 2,
 	Min = -20,
 	Max = 20,
 	Rounding = 1,
 	Compact = false,
-	Tooltip = "The height of the orbit."
+	Tooltip = "绕身旋转的高度。"
 })
 
 Groupboxes.Stairwell_Experimental:AddSlider("OrbitDroppedItemsDistance", {
-	Text = "Distance",
+	Text = "距离",
 	Default = 5,
 	Min = 0,
 	Max = 50,
 	Rounding = 1,
 	Compact = false,
-	Tooltip = "The distance of the orbit."
+	Tooltip = "绕身旋转的距离。"
 })
 
 Groupboxes.Stairwell_Experimental:AddSlider("OrbitDroppedItemsSpeed", {
-	Text = "Speed",
+	Text = "速度",
 	Default = 2,
 	Min = 0,
 	Max = 20,
 	Rounding = 1,
 	Compact = false,
-	Tooltip = "The speed of the orbit."
+	Tooltip = "绕身旋转的速度。"
 })
 
 Toggles.OrbitDroppedItems:OnChanged(function(OrbitDroppedItemsEnabled)
@@ -4413,7 +4413,7 @@ Toggles.DroppedItemValue:OnChanged(function(DroppedItemValue)
 	DroppedItemValueCoinText.Position = UDim2.new(0.5, 0, 0.02, 0)
 	DroppedItemValueCoinText.Size = UDim2.new(0, 250, 0, 40)
 	DroppedItemValueCoinText.BackgroundTransparency = 1
-	DroppedItemValueCoinText.Text = "Items: 0"
+	DroppedItemValueCoinText.Text = "物品数：0"
 	DroppedItemValueCoinText.TextSize = 24
 	DroppedItemValueCoinText.Font = Enum.Font.GothamBold
 	DroppedItemValueCoinText.TextColor3 = Color3.fromRGB(255, 255, 255)
@@ -4439,7 +4439,7 @@ Toggles.DroppedItemValue:OnChanged(function(DroppedItemValue)
 					DroppedItemValueTotalItems += 1
 				end
 			end
-			DroppedItemValueCoinText.Text = "Items: " .. DroppedItemValueTotalItems
+	DroppedItemValueCoinText.Text = "物品数：" .. DroppedItemValueTotalItems
 			task.wait(1)
 		end
 		if DroppedItemValueScreenGui and DroppedItemValueScreenGui.Parent then
@@ -4448,46 +4448,46 @@ Toggles.DroppedItemValue:OnChanged(function(DroppedItemValue)
 	end)
 end)
 
--- Halloween
-Groupboxes.Halloween_Misc = Tabs.Halloween:AddLeftGroupbox("Exploits / Anti")
+-- 万圣节
+Groupboxes.Halloween_Misc = Tabs.Halloween:AddLeftGroupbox("功能 / 反制")
 --[[
  Groupboxes.Halloween_Misc:AddButton({
-	Text = "Candy Farm",
-	Func = function() loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/refs/heads/main/Games/Doors/verity's%20auto%20farm.txt")) end,
+	Text = "刷取糖果",
+	Func = function() loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Games/Doors/verity's%20auto%20farm.txt")) end,
 	DoubleClick = false,
-	Tooltip = "By Indexell."
+	Tooltip = "作者：Indexell。"
 }) 
 --]]
 Groupboxes.Halloween_Misc:AddToggle("SkipCutsenesHalloween", {
-	Text = "Skip Cutsenes", Default = false,
-	Tooltip = "Skip cutsenes."
+	Text = "跳过过场动画", Default = false,
+	Tooltip = "跳过过场动画。"
 })
 Groupboxes.Halloween_Misc:AddToggle("RemoveFogHalloween", {
-    Text = "Remove Extra Fog",
+    Text = "移除额外雾气",
     Default = false,
-    Tooltip = "Removes The extra fog."
+    Tooltip = "移除额外雾气。"
 })
 Groupboxes.Halloween_Misc:AddButton({
-	Text = "Bring Dropped Candy",
+	Text = "带回掉落糖果",
 	Func = function() BringDroppedItems() end,
 	DoubleClick = false,
-	Tooltip = "Brings all dropped Candy (use for the depot)."
+	Tooltip = "带回所有掉落糖果（用于投递处）。"
 })
 
 Groupboxes.Halloween_Misc:AddToggle("EnableDroppedItemsIntervalHalloween", {
-	Text = "Enable Interval",
+	Text = "启用定时带回",
 	Default = false,
-	Tooltip = "Automatically brings candy items at the selected interval."
+	Tooltip = "按所选间隔自动带回糖果物品。"
 })
 
 Groupboxes.Halloween_Misc:AddSlider("DroppedItemsIntervalHalloween", {
-	Text = "Interval",
+	Text = "间隔",
 	Default = 1,
 	Min = 0,
 	Max = 60,
 	Rounding = 1,
 	Compact = false,
-	Tooltip = "How often dropped items are brought."
+	Tooltip = "带回掉落物品的频率。"
 })
 
 Toggles.EnableDroppedItemsIntervalHalloween:OnChanged(function(enabled)
@@ -4539,16 +4539,16 @@ Toggles.RemoveFogHalloween:OnChanged(function(Value)
         end)
     end
 end)
--- hi
+-- 你好
 
-Groupboxes.Exploits_BypassRight = Tabs.Exploits:AddRightGroupbox("Bypass")
+Groupboxes.Exploits_BypassRight = Tabs.Exploits:AddRightGroupbox("绕过")
 Groupboxes.Exploits_BypassRight:AddToggle("DisableAnticheat", {
-	Text = "Anticheat Bypass", Default = false,
-	Tooltip = "Completely disables the anticheat, after interacting with a ladder."
+	Text = "绕过反作弊", Default = false,
+	Tooltip = "与梯子交互后完全禁用反作弊。"
 })
 Groupboxes.Exploits_BypassRight:AddToggle("VelocityManipulationToggle", {
-	Text = "Velocity Manipulation", Default = false,
-	Tooltip = "Moves your character forward slowly, mitigating the game's anti-noclip."
+	Text = "速度操控", Default = false,
+	Tooltip = "让角色缓慢向前移动，以减轻游戏的反穿墙检测。"
 })
 Toggles.DisableAnticheat:OnChanged(function(Value)
 	if Globals.AnticheatDisabled == true and not Value then
@@ -4557,33 +4557,33 @@ Toggles.DisableAnticheat:OnChanged(function(Value)
 	end
 end)
 Toggles.VelocityManipulationToggle:AddKeyPicker("VelocityManipulationKeybind", {
-	Text = "Velocity Manipulation", Default = "V",
+	Text = "速度操控", Default = "V",
 	Mode = Library.IsMobile and "Toggle" or "Hold", SyncToggleState = true
 })
 Groupboxes.Exploits_BypassRight:AddDropdown("VelocityManipulationMode", {
-	Values = {"Velocity", "Pivot"}, Text = "Manipulation Method",
+	Values = {"速度", "枢轴"}, Text = "操控方式",
 	Default = 1,
 })
 
 Groupboxes.Exploits_BypassRight:AddDivider()
 Groupboxes.Exploits_BypassRight:AddToggle("InfiniteItemsToggle", {
-	Text = "Infinite Items", Default = false,
-	Tooltip = "Allows certain items to be used without draining their uses.",
+	Text = "无限物品", Default = false,
+	Tooltip = "允许部分物品使用时不消耗次数。",
 	Disabled = not Functions.CheckCompatability({"fireproximityprompt"}),
 	DisabledTooltip = Globals.IncompatibleMessage
 })
 Groupboxes.Exploits_BypassRight:AddDropdown("InfiniteItemsList", {
-	Text = "Item List",
-	Values = { "Lockpicks", "Skeleton Key", "Shears", "Multitool" },
+	Text = "物品列表",
+	Values = { "撬锁器", "骷髅钥匙", "剪刀", "多功能工具" },
 	Multi = true, AllowNull = true,
 	Disabled = not Functions.CheckCompatability({"fireproximityprompt"}),
 	DisabledTooltip = Globals.IncompatibleMessage
 })
 
 Groupboxes.Exploits_BypassRight:AddToggle("InfCrucifix", {
-	Text = "Infinite Crucifix",
+	Text = "无限十字架",
 	Default = false,
-	Tooltip = "Risky! You can die or lose the Crucifix. Recommended to have low ping and stable fps.",
+	Tooltip = "有风险！你可能死亡或丢失十字架。建议保持低延迟和稳定帧率。",
 	Risky = Floor ~= "Ballz",
 })
 
@@ -4601,7 +4601,7 @@ local InfCrucifixDropTable = {
 
 
 Toggles.InfCrucifix:OnChanged(function(Value)
-	print("i allive")
+	print("我还活着")
 	local InfCrucifixRaycastParams = RaycastParams.new()
 	InfCrucifixRaycastParams.FilterType = Enum.RaycastFilterType.Blacklist
 
@@ -4681,11 +4681,11 @@ end)
 
 Groupboxes.Exploits_BypassRight:AddDivider()
 Groupboxes.Exploits_BypassRight:AddToggle("PositionSpoof", {
-	Text = "Position Spoof", Default = false,
-	Tooltip = "Makes your character appear underground on the server, protecting you from rush-like entities."
+	Text = "位置伪装", Default = false,
+	Tooltip = "让角色在服务器上显示为位于地下，以躲避 Rush 类实体。"
 })
 Groupboxes.Exploits_BypassRight:AddToggle("CrouchSpoof", {
-	Text = "Crouch Spoof", Default = false, Tooltip = "Makes the game think you are always crouching."
+	Text = "蹲伏伪装", Default = false, Tooltip = "让游戏认为你始终处于蹲伏状态。"
 })
 Toggles.PositionSpoof:OnChanged(function(Value)
 	if Floor ~= "Fools" and Floor ~= "OldHotel" then
@@ -4700,7 +4700,7 @@ Toggles.PositionSpoof:OnChanged(function(Value)
 	end
 end)
 Toggles.PositionSpoof:AddKeyPicker("PositionSpoof", {
-	Text = "Position Spoof", Default = "B", Mode = "Toggle", SyncToggleState = true
+	Text = "位置伪装", Default = "B", Mode = "Toggle", SyncToggleState = true
 })
 Toggles.CrouchSpoof:OnChanged(function(Value)
 	if RemotesFolder:FindFirstChild("Crouch") then
@@ -4708,17 +4708,17 @@ Toggles.CrouchSpoof:OnChanged(function(Value)
 	end
 end)
 
-Groupboxes.Exploits_Remove = Tabs.Exploits:AddRightGroupbox("Remove")
-Groupboxes.Exploits_Remove:AddToggle("RemoveScreech", { Text = "Remove Screech",  Default = false, Tooltip = "Prevents 'Screech' from spawning." })
-Groupboxes.Exploits_Remove:AddToggle("RemoveHalt",    { Text = "Remove Halt",     Default = false, Tooltip = "Prevents 'Halt' from spawning." })
-Groupboxes.Exploits_Remove:AddToggle("RemoveA90",     { Text = "Remove A-90",     Default = false, Tooltip = "Prevents 'A-90' from spawning." })
-Groupboxes.Exploits_Remove:AddToggle("RemoveDread",   { Text = "Remove Dread",    Default = false, Tooltip = "Prevents 'Dread' from spawning." })
-Groupboxes.Exploits_Remove:AddToggle("RemoveSurge", { Text = "Remove Surge", Default = false, Tooltip = "Prevents 'Surge' from spawning."})
+Groupboxes.Exploits_Remove = Tabs.Exploits:AddRightGroupbox("移除")
+Groupboxes.Exploits_Remove:AddToggle("RemoveScreech", { Text = "移除 Screech",  Default = false, Tooltip = "防止 Screech 生成。" })
+Groupboxes.Exploits_Remove:AddToggle("RemoveHalt",    { Text = "移除 Halt",     Default = false, Tooltip = "防止 Halt 生成。" })
+Groupboxes.Exploits_Remove:AddToggle("RemoveA90",     { Text = "移除 A-90",     Default = false, Tooltip = "防止 A-90 生成。" })
+Groupboxes.Exploits_Remove:AddToggle("RemoveDread",   { Text = "移除 Dread",    Default = false, Tooltip = "防止 Dread 生成。" })
+Groupboxes.Exploits_Remove:AddToggle("RemoveSurge", { Text = "移除 Surge", Default = false, Tooltip = "防止 Surge 生成。"})
 Groupboxes.Exploits_Remove:AddDivider()
-Groupboxes.Exploits_Remove:AddToggle("NoScreechDamage", { Text = "No Screech Damage", Default = false, Tooltip = "Prevents 'Screech' from hurting you." })
-Groupboxes.Exploits_Remove:AddToggle("NoHaltDamage",    { Text = "No Halt Damage",    Default = false, Tooltip = "Prevents 'Halt' from hurting you." })
-Groupboxes.Exploits_Remove:AddToggle("NoA90Damage",     { Text = "No A-90 Damage",    Default = false, Tooltip = "Prevents 'A-90' from hurting you." })
-Groupboxes.Exploits_Remove:AddToggle("NoSurgeDamage",   { Text = "No Surge Damage",   Default = false, Tooltip = "Prevents 'Surge' from hurting you." })
+Groupboxes.Exploits_Remove:AddToggle("NoScreechDamage", { Text = "免疫 Screech 伤害", Default = false, Tooltip = "防止 Screech 伤害你。" })
+Groupboxes.Exploits_Remove:AddToggle("NoHaltDamage",    { Text = "免疫 Halt 伤害",    Default = false, Tooltip = "防止 Halt 伤害你。" })
+Groupboxes.Exploits_Remove:AddToggle("NoA90Damage",     { Text = "免疫 A-90 伤害",    Default = false, Tooltip = "防止 A-90 伤害你。" })
+Groupboxes.Exploits_Remove:AddToggle("NoSurgeDamage",   { Text = "免疫 Surge 伤害",   Default = false, Tooltip = "防止 Surge 伤害你。" })
 
 Toggles.NoScreechDamage:OnChanged(function(Value)
 	if Value then
@@ -4801,12 +4801,12 @@ Toggles.RemoveSurge:OnChanged(function(Value)
 	end
 end)
 
-Groupboxes.Exploits_Audio = Tabs.Exploits:AddLeftGroupbox("Audio")
+Groupboxes.Exploits_Audio = Tabs.Exploits:AddLeftGroupbox("音频")
 Globals.JamMuffle = Services.SoundService:WaitForChild("Main"):FindFirstChild("Jamming") or Instance.new("EqualizerSoundEffect")
 
-Groupboxes.Exploits_Audio:AddToggle("RemoveFootstepSounds",    { Text = "Remove Footstep Sounds",    Default = false, Tooltip = "Removes the sounds when walking." })
-Groupboxes.Exploits_Audio:AddToggle("RemoveJamminMusic",       { Text = "Remove Jammin Music",       Default = false, Tooltip = "Removes the music and muffle effect from the 'Jammin' modifier." })
-Groupboxes.Exploits_Audio:AddToggle("RemoveInteractingSounds", { Text = "Remove Interacting Sounds", Default = false, Tooltip = "Removes the sounds when interacting with proximity prompts." })
+Groupboxes.Exploits_Audio:AddToggle("RemoveFootstepSounds",    { Text = "移除脚步声",    Default = false, Tooltip = "移除行走时的声音。" })
+Groupboxes.Exploits_Audio:AddToggle("RemoveJamminMusic",       { Text = "移除 Jammin 音乐",       Default = false, Tooltip = "移除 Jammin 修正器的音乐和闷音效果。" })
+Groupboxes.Exploits_Audio:AddToggle("RemoveInteractingSounds", { Text = "移除交互音效", Default = false, Tooltip = "移除与交互提示互动时的声音。" })
 
 Toggles.RemoveJamminMusic:OnChanged(function(Value)
 	local Jam = Globals.MainUI.Initiator.Main_Game.Health:FindFirstChild("Jam")
@@ -4823,40 +4823,40 @@ Toggles.RemoveInteractingSounds:OnChanged(function(Value)
 	Globals.MainUI.Initiator.Main_Game.Reminder.Caption.Volume = Value and 0 or 0.1
 end)
 
-Groupboxes.Visuals_LeftTab = Tabs.Visuals:AddLeftTabbox("Camera / Effects")
-Groupboxes.Visuals_Camera = Groupboxes.Visuals_LeftTab:AddTab("Camera")
-Groupboxes.Visuals_Camera:AddToggle("AmbientToggle", { Text = "Ambient", Default = false, Tooltip = "Changes the lighting color to the specified value." })
-Groupboxes.Visuals_Camera:AddSlider("FieldOfView", { Text = "Field of View", Min = 1, Max = 120, Default = 70, Rounding = 0 })
-Groupboxes.Visuals_Camera:AddToggle("FOVToggle", {    Text = "Custom FOV",    Default = false,    Tooltip = "Only applies the Field of View slider when enabled." })
-Toggles.FOVToggle:AddKeyPicker("FovToggle", {Text = "Custom Fov", Default = "O", Mode = "Toggle", SyncToggleState = true})
+Groupboxes.Visuals_LeftTab = Tabs.Visuals:AddLeftTabbox("摄像机 / 特效")
+Groupboxes.Visuals_Camera = Groupboxes.Visuals_LeftTab:AddTab("摄像机")
+Groupboxes.Visuals_Camera:AddToggle("AmbientToggle", { Text = "环境光", Default = false, Tooltip = "将灯光颜色改为指定值。" })
+Groupboxes.Visuals_Camera:AddSlider("FieldOfView", { Text = "视野范围", Min = 1, Max = 120, Default = 70, Rounding = 0 })
+Groupboxes.Visuals_Camera:AddToggle("FOVToggle", {    Text = "自定义视野",    Default = false,    Tooltip = "仅在启用后应用视野范围滑块。" })
+Toggles.FOVToggle:AddKeyPicker("FovToggle", {Text = "自定义视野", Default = "O", Mode = "Toggle", SyncToggleState = true})
 Groupboxes.Visuals_Camera:AddDivider()
 Groupboxes.Visuals_Camera:AddToggle("RemoveCameraShake", {
-	Text = "Remove Camera Shake", Default = false, Tooltip = "Prevents the camera from shaking.",
+	Text = "移除摄像机抖动", Default = false, Tooltip = "防止摄像机抖动。",
 	Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage
 })
 Groupboxes.Visuals_Camera:AddToggle("RemoveCameraBobbing", {
-	Text = "Remove Camera Bobbing", Default = false, Tooltip = "Prevents the camera from bobbing when moving.",
+	Text = "移除摄像机晃动", Default = false, Tooltip = "防止移动时摄像机晃动。",
 	Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage
 })
-Groupboxes.Visuals_Camera:AddToggle("RemoveCutscenes", { Text = "Remove Cutscenes", Default = false, Tooltip = "Removes all non-necessary cutscenes." })
-Groupboxes.Visuals_Camera:AddToggle("RemoveCameraFog", { Text = "Remove Fog", Default = false, Tooltip = "Removes all fog effects from the camera." })
+Groupboxes.Visuals_Camera:AddToggle("RemoveCutscenes", { Text = "移除过场动画", Default = false, Tooltip = "移除所有非必要过场动画。" })
+Groupboxes.Visuals_Camera:AddToggle("RemoveCameraFog", { Text = "移除雾气", Default = false, Tooltip = "移除摄像机的所有雾气效果。" })
 Groupboxes.Visuals_Camera:AddDivider()
-Groupboxes.Visuals_Camera:AddToggle("ThirdPersonToggle", { Text = "Third Person", Default = false, Tooltip = "Zooms out your camera, allowing you to see your character from behind." })
-Toggles.ThirdPersonToggle:AddKeyPicker("ThirdPersonKeybind", { Text = "Third Person", Default = "T", Mode = "Toggle", SyncToggleState = true })
-Groupboxes.Visuals_Camera:AddSlider("ThirdPersonOffsetX", { Text = "X Offset", Min = -10, Max = 10, Default = 1.5, Rounding = 1, Compact = true })
-Groupboxes.Visuals_Camera:AddSlider("ThirdPersonOffsetY", { Text = "Y Offset", Min = -10, Max = 10, Default = 1,   Rounding = 1, Compact = true })
-Groupboxes.Visuals_Camera:AddSlider("ThirdPersonOffsetZ", { Text = "Z Offset", Min = -10, Max = 10, Default = 5,   Rounding = 1, Compact = true })
-Groupboxes.Visuals_Camera:AddToggle("ThirdPersonWallCheck", { Text = "Wall Check", Default = false, Tooltip = "Prevents third person from going through walls." })
+Groupboxes.Visuals_Camera:AddToggle("ThirdPersonToggle", { Text = "第三人称", Default = false, Tooltip = "拉远摄像机，使你能从身后看到角色。" })
+Toggles.ThirdPersonToggle:AddKeyPicker("ThirdPersonKeybind", { Text = "第三人称", Default = "T", Mode = "Toggle", SyncToggleState = true })
+Groupboxes.Visuals_Camera:AddSlider("ThirdPersonOffsetX", { Text = "X 轴偏移", Min = -10, Max = 10, Default = 1.5, Rounding = 1, Compact = true })
+Groupboxes.Visuals_Camera:AddSlider("ThirdPersonOffsetY", { Text = "Y 轴偏移", Min = -10, Max = 10, Default = 1,   Rounding = 1, Compact = true })
+Groupboxes.Visuals_Camera:AddSlider("ThirdPersonOffsetZ", { Text = "Z 轴偏移", Min = -10, Max = 10, Default = 5,   Rounding = 1, Compact = true })
+Groupboxes.Visuals_Camera:AddToggle("ThirdPersonWallCheck", { Text = "墙体检测", Default = false, Tooltip = "防止第三人称视角穿过墙体。" })
 Groupboxes.Visuals_Camera:AddDivider()
 Groupboxes.Visuals_Camera:AddToggle("ViewmodelOffsetToggle", {
-	Text = "Viewmodel Offset", Default = false, Tooltip = "Changes the offset of your viewmodel while holding an item.",
+	Text = "手持模型偏移", Default = false, Tooltip = "持有物品时调整手持模型偏移。",
 	Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage
 })
-Groupboxes.Visuals_Camera:AddSlider("ViewmodelOffsetX", { Text = "X Offset", Min = -10, Max = 10, Default = 0, Rounding = 1, Compact = true, Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage })
-Groupboxes.Visuals_Camera:AddSlider("ViewmodelOffsetY", { Text = "Y Offset", Min = -10, Max = 10, Default = 0, Rounding = 1, Compact = true, Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage })
-Groupboxes.Visuals_Camera:AddSlider("ViewmodelOffsetZ", { Text = "Z Offset", Min = -10, Max = 10, Default = 0, Rounding = 1, Compact = true, Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage })
+Groupboxes.Visuals_Camera:AddSlider("ViewmodelOffsetX", { Text = "X 轴偏移", Min = -10, Max = 10, Default = 0, Rounding = 1, Compact = true, Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage })
+Groupboxes.Visuals_Camera:AddSlider("ViewmodelOffsetY", { Text = "Y 轴偏移", Min = -10, Max = 10, Default = 0, Rounding = 1, Compact = true, Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage })
+Groupboxes.Visuals_Camera:AddSlider("ViewmodelOffsetZ", { Text = "Z 轴偏移", Min = -10, Max = 10, Default = 0, Rounding = 1, Compact = true, Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage })
 
-Toggles.AmbientToggle:AddColorPicker("AmbientColor", { Text = "Ambient", Default = Color3.fromRGB(255, 255, 255), Transparency = 0 })
+Toggles.AmbientToggle:AddColorPicker("AmbientColor", { Text = "环境光", Default = Color3.fromRGB(255, 255, 255), Transparency = 0 })
 Toggles.AmbientToggle:OnChanged(function(Value)
 	local OldAmbient = CurrentRooms:FindFirstChild(tostring(LocalPlayer:GetAttribute("CurrentRoom"))):GetAttribute("Ambient")
 	Services.TweenService:Create(Services.Lighting, TweenInfo.new(0.2, Enum.EasingStyle.Exponential), {
@@ -4890,9 +4890,9 @@ Toggles.RemoveCutscenes:OnChanged(function(Value)
     end
 end)
 
-Groupboxes.Visuals_Effects = Groupboxes.Visuals_LeftTab:AddTab("Effects")
-Groupboxes.Visuals_Effects:AddToggle("TransparentHidingSpotsToggle", { Text = "Transparent Hiding Spots", Default = false, Tooltip = "Makes a hiding spot transparent when you enter it." })
-Groupboxes.Visuals_Effects:AddSlider("TransparentHidingSpotsSlider", { Text = "Transparency", Min = 0, Max = 1, Default = 0.5, Rounding = 2, Compact = true })
+Groupboxes.Visuals_Effects = Groupboxes.Visuals_LeftTab:AddTab("特效")
+Groupboxes.Visuals_Effects:AddToggle("TransparentHidingSpotsToggle", { Text = "藏身处透明化", Default = false, Tooltip = "进入藏身处后将其设为透明。" })
+Groupboxes.Visuals_Effects:AddSlider("TransparentHidingSpotsSlider", { Text = "透明度", Min = 0, Max = 1, Default = 0.5, Rounding = 2, Compact = true })
 
 local function ApplyHidingTransparency(Value, SliderValue)
 	for _, Object in Objects.HidingSpots do
@@ -4921,13 +4921,13 @@ Options.TransparentHidingSpotsSlider:OnChanged(function(Value)
 end)
 
 Groupboxes.Visuals_Effects:AddDivider()
-Groupboxes.Visuals_Effects:AddToggle("DisableGlitchJumpscare",   { Text = "Disable Glitch Jumpscare",   Default = false, Tooltip = "Disables the jumpscare from 'Glitch'" })
-Groupboxes.Visuals_Effects:AddToggle("DisableTimothyJumpscare",  { Text = "Disable Timothy Jumpscare",  Default = false, Tooltip = "Disables the jumpscare from 'Timothy'" })
-Groupboxes.Visuals_Effects:AddToggle("DisableVoidJumpscare",     { Text = "Disable Void Jumpscare",     Default = false, Tooltip = "Disables the jumpscare from 'Void'" })
+Groupboxes.Visuals_Effects:AddToggle("DisableGlitchJumpscare",   { Text = "禁用 Glitch 惊吓",   Default = false, Tooltip = "禁用 Glitch 的惊吓。" })
+Groupboxes.Visuals_Effects:AddToggle("DisableTimothyJumpscare",  { Text = "禁用 Timothy 惊吓",  Default = false, Tooltip = "禁用 Timothy 的惊吓。" })
+Groupboxes.Visuals_Effects:AddToggle("DisableVoidJumpscare",     { Text = "禁用 Void 惊吓",     Default = false, Tooltip = "禁用 Void 的惊吓。" })
 Groupboxes.Visuals_Effects:AddDivider()
-Groupboxes.Visuals_Effects:AddToggle("DisableHideVignette",      { Text = "Disable Hide Vignette",      Default = false, Tooltip = "Disables the hiding screen effect." })
-Groupboxes.Visuals_Effects:AddToggle("DisableFiredampEffect",    { Text = "Disable Firedamp Effect",    Default = false, Tooltip = "Disables the firedamp screen effect." })
-Groupboxes.Visuals_Effects:AddToggle("DisableEntityJumpscares",  { Text = "Disable Entity Jumpscares",  Default = false, Tooltip = "Disables jumpscares from entities like Rush and Ambush." })
+Groupboxes.Visuals_Effects:AddToggle("DisableHideVignette",      { Text = "禁用藏身处暗角",      Default = false, Tooltip = "禁用藏身处画面效果。" })
+Groupboxes.Visuals_Effects:AddToggle("DisableFiredampEffect",    { Text = "禁用瓦斯效果",    Default = false, Tooltip = "禁用瓦斯画面效果。" })
+Groupboxes.Visuals_Effects:AddToggle("DisableEntityJumpscares",  { Text = "禁用实体惊吓",  Default = false, Tooltip = "禁用 Rush、Ambush 等实体的惊吓。" })
 
 Toggles.DisableGlitchJumpscare:OnChanged(function(Value)
 	Modules.Glitch.Name = Value and "Glitch_Disabled" or "Glitch"
@@ -4969,46 +4969,46 @@ Toggles.DisableEntityJumpscares:OnChanged(function(Value)
 	end
 end)
 
-Groupboxes.Visuals_RightTab     = Tabs.Visuals:AddRightTabbox("Entities / Settings / Entity Nodes")
-Groupboxes.Visuals_Entities     = Groupboxes.Visuals_RightTab:AddTab("Entities")
-Groupboxes.Visuals_EntitySettings = Groupboxes.Visuals_RightTab:AddTab("Settings")
+Groupboxes.Visuals_RightTab     = Tabs.Visuals:AddRightTabbox("实体 / 设置 / 实体节点")
+Groupboxes.Visuals_Entities     = Groupboxes.Visuals_RightTab:AddTab("实体")
+Groupboxes.Visuals_EntitySettings = Groupboxes.Visuals_RightTab:AddTab("设置")
 
 Groupboxes.Visuals_Entities:AddDropdown("EntityList", {
-	Text = "Entity List",
+	Text = "实体列表",
 	Values = { "Rush","Bash","Scribbles","Teller","DronesStampede","Creak","Noise","Noise_TV","Balls","Portrait","CreakHalloween","Weaveling","Ambush","Eyes","Halt","Blitz","Lookman","Gloombat Swarm","A-60","A-120","Sally","Jeff the Killer","Groundskeeper","Monument","AR0xMBUSH","RNIUSHCG==" },
 	Multi = true, AllowNull = true
 })
-Groupboxes.Visuals_Entities:AddToggle("NotifyEntities",    { Text = "Notify Entities",    Default = false, Tooltip = "Sends a notification when an entity spawns." })
+Groupboxes.Visuals_Entities:AddToggle("NotifyEntities",    { Text = "通知实体",    Default = false, Tooltip = "实体生成时发送通知。" })
 Groupboxes.Visuals_Entities:AddDivider()
 Groupboxes.Visuals_Entities:AddToggle("ShowEntityPath", {
-    Text = "Show Entity Path",
+    Text = "显示实体路径",
     Default = false,
-    Tooltip = "Shows the path of entitys."
+    Tooltip = "显示实体路径。"
 })
 
 
 Groupboxes.Visuals_Entities:AddSlider("ShowEntityPathNodeTransparency", {
-    Text = "Node Transparency",
+    Text = "节点透明度",
     Default = 0,
     Min = 0,
     Max = 1,
     Rounding = 2,
     Compact = false,
-    Tooltip = "Transparency of the path nodes when shown"
+    Tooltip = "显示时路径节点的透明度。"
 })
 
 Groupboxes.Visuals_Entities:AddSlider("ShowEntityPathLineTransparency", {
-    Text = "Line Transparency",
+    Text = "路径线透明度",
     Default = 0.15,
     Min = 0,
     Max = 1,
     Rounding = 2,
     Compact = false,
-    Tooltip = "Transparency of the path lines"
+    Tooltip = "路径线的透明度。"
 })
 
 Groupboxes.Visuals_Entities:AddSlider("ShowEntityPathLineThickness", {
-    Text = "Line Thickness",
+    Text = "路径线粗细",
     Default = 0.3,
     Min = 0.08,
     Max = 1.2,
@@ -5196,16 +5196,16 @@ end
 table.sort(ItemsToNotify)
 
 Groupboxes.Visuals_Entities:AddDropdown("NotifyItemList", {
-	Text = "Item List",
+	Text = "物品列表",
 	Values = ItemsToNotify,
 	Multi = true, AllowNull = true
 })
-Groupboxes.Visuals_Entities:AddToggle("NotifyItemsToggle",    { Text = "Notify Items",    Default = false, Tooltip = "Sends a notification when an item spawns." })
-Groupboxes.Visuals_Entities:AddToggle("NotifyItemsShowDistance",    { Text = "Show Distance",    Default = false, Tooltip = "Shows how far away the item is in the notification." })
+Groupboxes.Visuals_Entities:AddToggle("NotifyItemsToggle",    { Text = "通知物品",    Default = false, Tooltip = "物品生成时发送通知。" })
+Groupboxes.Visuals_Entities:AddToggle("NotifyItemsShowDistance",    { Text = "显示距离",    Default = false, Tooltip = "在通知中显示物品距离。" })
 Groupboxes.Visuals_Entities:AddDivider()
-Groupboxes.Visuals_Entities:AddToggle("NotifyLibraryCode", { Text = "Notify Library Code", Default = false, Tooltip = "Automatically solves the code for the library padlock." })
-Groupboxes.Visuals_Entities:AddToggle("NotifyOxygen",      { Text = "Notify Oxygen Level", Default = false, Tooltip = "Shows how much oxygen you have remaining." })
-Groupboxes.Visuals_Entities:AddToggle("NotifyHasteTime",   { Text = "Notify Haste Time",   Default = false, Tooltip = "Shows how much time you have remaining before 'Haste' spawns." })
+Groupboxes.Visuals_Entities:AddToggle("NotifyLibraryCode", { Text = "通知图书馆密码", Default = false, Tooltip = "自动解出图书馆密码锁密码。" })
+Groupboxes.Visuals_Entities:AddToggle("NotifyOxygen",      { Text = "通知氧气量", Default = false, Tooltip = "显示剩余氧气量。" })
+Groupboxes.Visuals_Entities:AddToggle("NotifyHasteTime",   { Text = "通知 Haste 时间",   Default = false, Tooltip = "显示 Haste 生成前的剩余时间。" })
 
 Globals.LibraryCodeFound = false
 Toggles.NotifyLibraryCode:OnChanged(function(Value)
@@ -5213,26 +5213,26 @@ Toggles.NotifyLibraryCode:OnChanged(function(Value)
 		local Code = Functions.GetLibraryCode()
 		if Code and not Code:find("_") and not Globals.LibraryCodeFound and CurrentRooms:FindFirstChild("50") then
 			local Lock = Services.Workspace:FindFirstChild("Padlock", true)
-			Functions.Notify({ Title = "Padlock code found!", Body = "The code is: '" .. Code .. "'", Time = Toggles.NotifyKeepNotifications.Value and Lock or 15 })
+			Functions.Notify({ Title = "找到密码锁密码！", Body = "密码为：\"" .. Code .. "\"", Time = Toggles.NotifyKeepNotifications.Value and Lock or 15 })
 			Globals.LibraryCodeFound = true
 		end
 	end
 end)
 
-Groupboxes.Visuals_EntitySettings:AddToggle("EntityChatToggle", { Text = "Notify Chat", Default = false, Tooltip = "Sends a message in the chat when an entity spawns." })
-Groupboxes.Visuals_EntitySettings:AddInput("EntityChatMessage", { Text = "Message", Default = "spawned!", Numeric = false, Placeholder = "Message" })
+Groupboxes.Visuals_EntitySettings:AddToggle("EntityChatToggle", { Text = "通知聊天", Default = false, Tooltip = "实体生成时在聊天中发送消息。" })
+Groupboxes.Visuals_EntitySettings:AddInput("EntityChatMessage", { Text = "消息", Default = "已生成！", Numeric = false, Placeholder = "消息" })
 Groupboxes.Visuals_EntitySettings:AddDivider()
-Groupboxes.Visuals_EntitySettings:AddDropdown("NotifyStyle", { Text = "Notify Style", Values = { "Abysall", "Doors", "STX", "Library" }, Default = 1 })
-Groupboxes.Visuals_EntitySettings:AddSlider("NotifySoundVolume", { Text = "Sound Volume", Min = 0, Max = 10, Default = 3, Rounding = 1 })
-Groupboxes.Visuals_EntitySettings:AddToggle("NotifyPlaySound", { Text = "Play Sound", Default = true, Tooltip = "Makes notifications play an alert sound." })
-Groupboxes.Visuals_EntitySettings:AddToggle("NotifyKeepNotifications", { Text = "Keep Notifications", Default = false, Tooltip = "Certain notifications will stay on screen until they are no longer needed." })
-Groupboxes.Visuals_EntitySettings:AddButton({ Text = "Test Notification", DoubleClick = false, Tooltip = "Sends a test notifcation, so you can see how your settings look.", Func = function()
-	Functions.Notify({Title = "This is a test."})
+Groupboxes.Visuals_EntitySettings:AddDropdown("NotifyStyle", { Text = "通知样式", Values = { "Abysall", "Doors", "STX", "Library" }, Default = 1 })
+Groupboxes.Visuals_EntitySettings:AddSlider("NotifySoundVolume", { Text = "音量", Min = 0, Max = 10, Default = 3, Rounding = 1 })
+Groupboxes.Visuals_EntitySettings:AddToggle("NotifyPlaySound", { Text = "播放声音", Default = true, Tooltip = "让通知播放提示音。" })
+Groupboxes.Visuals_EntitySettings:AddToggle("NotifyKeepNotifications", { Text = "保留通知", Default = false, Tooltip = "部分通知会一直显示，直到不再需要。" })
+Groupboxes.Visuals_EntitySettings:AddButton({ Text = "测试通知", DoubleClick = false, Tooltip = "发送测试通知，查看当前设置效果。", Func = function()
+	Functions.Notify({Title = "这是测试通知。"})
 end})
 
-Groupboxes.Visuals_ESP          = Tabs.Visuals:AddRightTabbox("ESP/Settings")
+Groupboxes.Visuals_ESP          = Tabs.Visuals:AddRightTabbox("ESP / 设置")
 Groupboxes.Visuals_ESP_Toggles  = Groupboxes.Visuals_ESP:AddTab("ESP")
-Groupboxes.Visuals_ESP_Settings = Groupboxes.Visuals_ESP:AddTab("Settings")
+Groupboxes.Visuals_ESP_Settings = Groupboxes.Visuals_ESP:AddTab("设置")
 
 local function MakeESPToggle(ToggleKey, ColorKey, Text, Tooltip, ObjectsTable, LabelFunc, RoomBased)
 	Groupboxes.Visuals_ESP_Toggles:AddToggle(ToggleKey, { Text = Text, Default = false, Tooltip = Tooltip })
@@ -5256,31 +5256,31 @@ local function MakeESPToggle(ToggleKey, ColorKey, Text, Tooltip, ObjectsTable, L
 	end)
 end
 
-Groupboxes.Visuals_ESP_Toggles:AddToggle("ObjectiveESPToggle", { Text = "Objectives", Default = false, Tooltip = "Highlights all objects required to progress." })
-Toggles.ObjectiveESPToggle:AddColorPicker("ObjectiveESPColor", { Text = "Objectives", Default = Color3.fromRGB(0, 255, 0), Transparency = 0 })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("ObjectiveESPToggle", { Text = "目标", Default = false, Tooltip = "标记推进流程所需的所有物体。" })
+Toggles.ObjectiveESPToggle:AddColorPicker("ObjectiveESPColor", { Text = "目标", Default = Color3.fromRGB(0, 255, 0), Transparency = 0 })
 
 local ObjectiveLabels = {
-	["DepotHalloween"] 		   = "Candy Magic",
-	["StairwellLockpickDoor"]  = "Garage Door",
-	["Mirror"]				   = "Mirror",
-	["ShoppingCart"]		   = "Shopping Cart",
-	["StairwellFireAlarm"]     = "Fire Alarm",
-	["StairwellScrapper"]	   = "Scrapper",
-	["ArchivesPackageDeposit"] = "BoxDeposit",
-	["Cellar"] 				   = "Cellar",
-	["ArchivesFihTank"]        = "Fih Tank",
-	["KeyObtain"]              = "Door Key",
-	["ElectricalKeyObtain"]    = "Electrical Key",
-	["MinesGenerator"]         = "Generator",
-	["FuseObtain"]             = "Generator Fuse",
-	["LiveHintBook"]           = "Hint Book",
-	["LiveBreakerPolePickup"]  = "Fuse Breaker",
-	["LibraryHintPaper"]       = "Hint Paper",
-	["PickupItem"]             = "Hint Paper",
-	["CringlePresent"]         = "Present",
-	["LeverForGate"]           = "Gate Lever",
-	["MinesGateButton"]        = "Gate Button",
-	["GardenGateButton"]       = "Gate Button",
+	["DepotHalloween"] 		   = "糖果魔法",
+	["StairwellLockpickDoor"]  = "车库门",
+	["Mirror"]				   = "镜子",
+	["ShoppingCart"]		   = "购物车",
+	["StairwellFireAlarm"]     = "火警器",
+	["StairwellScrapper"]	   = "粉碎机",
+	["ArchivesPackageDeposit"] = "包裹投递处",
+	["Cellar"] 				   = "地窖",
+	["ArchivesFihTank"]        = "鱼缸",
+	["KeyObtain"]              = "房门钥匙",
+	["ElectricalKeyObtain"]    = "电气钥匙",
+	["MinesGenerator"]         = "发电机",
+	["FuseObtain"]             = "发电机保险丝",
+	["LiveHintBook"]           = "提示书",
+	["LiveBreakerPolePickup"]  = "保险丝断路器",
+	["LibraryHintPaper"]       = "提示纸",
+	["PickupItem"]             = "提示纸",
+	["CringlePresent"]         = "礼物",
+	["LeverForGate"]           = "闸门拉杆",
+	["MinesGateButton"]        = "闸门按钮",
+	["GardenGateButton"]       = "闸门按钮",
 }
 
 Toggles.ObjectiveESPToggle:OnChanged(function(Value)
@@ -5288,13 +5288,13 @@ Toggles.ObjectiveESPToggle:OnChanged(function(Value)
 		if Value then
 			local Label = ObjectiveLabels[Object.Name]
 			if Object.Name == "TimerLever" then
-				Label = "Time Lever [+" .. Object:GetAttribute("AddTime") .. "s]"
+				Label = "时间拉杆［+" .. Object:GetAttribute("AddTime") .. " 秒］"
 			elseif Object.Name == "MinesAnchor" then
-				Label = "Anchor [" .. Object:WaitForChild("Sign").TextLabel.Text .. "]"
+				Label = "锚点［" .. Object:WaitForChild("Sign").TextLabel.Text .. "］"
 			elseif Object.Name == "WaterPump" then
-				Functions.AddESP({ Object = Object.Wheel, Text = "Water Pump", Color = Options.ObjectiveESPColor.Value }, true)
+				Functions.AddESP({ Object = Object.Wheel, Text = "水泵", Color = Options.ObjectiveESPColor.Value }, true)
 			elseif Object.Name == "VineGuillotine" then
-				Functions.AddESP({ Object = Object.Lever, Text = "Vine Lever", Color = Options.ObjectiveESPColor.Value }, true)
+				Functions.AddESP({ Object = Object.Lever, Text = "藤蔓拉杆", Color = Options.ObjectiveESPColor.Value }, true)
 			end
 			if Label then
 				Functions.AddESP({ Object = Object, Text = Label, Color = Options.ObjectiveESPColor.Value }, true)
@@ -5310,42 +5310,42 @@ Options.ObjectiveESPColor:OnChanged(function(Value)
 	end
 end)
 
-Groupboxes.Visuals_ESP_Toggles:AddToggle("DoorESPToggle",       { Text = "Doors",        Default = false, Tooltip = "Highlights the next door." })
-Groupboxes.Visuals_ESP_Toggles:AddToggle("HidingSpotESPToggle", { Text = "Hiding Spots", Default = false, Tooltip = "Highlights places where you can hide from entities" })
-Groupboxes.Visuals_ESP_Toggles:AddToggle("PlayerESPToggle",     { Text = "Players",      Default = false, Tooltip = "Highlights other players." })
-Groupboxes.Visuals_ESP_Toggles:AddToggle("ChestESPToggle",      { Text = "Chests",       Default = false, Tooltip = "Highlights objects that can contain loot." })
-Groupboxes.Visuals_ESP_Toggles:AddToggle("ItemESPToggle",       { Text = "Items",        Default = false, Tooltip = "Highlights all collectable items/consumables." })
-Groupboxes.Visuals_ESP_Toggles:AddToggle("CurrencyESPToggle",   { Text = "Currency",     Default = false, Tooltip = "Highlights all currency that spawns." })
-Groupboxes.Visuals_ESP_Toggles:AddToggle("LadderESPToggle",     { Text = "Ladders",      Default = false, Tooltip = "Highlights ladders that can be used to disable the anticheat." })
-Groupboxes.Visuals_ESP_Toggles:AddToggle("MiscESPToggle",       { Text = "Misc",         Default = false, Tooltip = "Highlights miscellaneous objects that can be used to disable the anticheat." })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("DoorESPToggle",       { Text = "房门",        Default = false, Tooltip = "标记下一扇房门。" })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("HidingSpotESPToggle", { Text = "藏身处", Default = false, Tooltip = "标记可以躲避实体的地方。" })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("PlayerESPToggle",     { Text = "玩家",      Default = false, Tooltip = "标记其他玩家。" })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("ChestESPToggle",      { Text = "箱子",       Default = false, Tooltip = "标记可能包含战利品的物体。" })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("ItemESPToggle",       { Text = "物品",        Default = false, Tooltip = "标记所有可收集物品和消耗品。" })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("CurrencyESPToggle",   { Text = "货币",     Default = false, Tooltip = "标记所有生成的货币。" })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("LadderESPToggle",     { Text = "梯子",      Default = false, Tooltip = "标记可用于禁用反作弊的梯子。" })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("MiscESPToggle",       { Text = "杂项",         Default = false, Tooltip = "标记可用于禁用反作弊的杂项物体。" })
 Groupboxes.Visuals_ESP_Toggles:AddDivider()
 Groupboxes.Visuals_ESP_Toggles:AddDropdown("EntityESPOptions",     { 
-	Text = "Entity List",
+	Text = "实体列表",
 	Values = { "Rush","Bash","Scribbles","Teller","DronesStampede","Creak","Noise","Noise_TV","Balls","Portrait","CreakHalloween","Weaveling","Ambush","Eyes","Dupe","Figure","Blitz","Lookman","Snare","Giggle","Gloombat Eggs","Grumble","A-60","A-120","Sally","Jeff the Killer","Groundskeeper","Mandrake Hole","Monument","Bramble","AR0xMBUSH","RNIUSHCG==" },
 	Multi = true,
 	AllowNull = true
 })
-Groupboxes.Visuals_ESP_Toggles:AddToggle("EntityESPToggle",     { Text = "Entities",      Default = false, Tooltip = "Highlights all entities that spawn." })
+Groupboxes.Visuals_ESP_Toggles:AddToggle("EntityESPToggle",     { Text = "实体",      Default = false, Tooltip = "标记所有生成的实体。" })
 
-Toggles.DoorESPToggle:AddColorPicker("DoorESPColor",           { Text = "Doors",        Default = Color3.fromRGB(0, 200, 255),  Transparency = 0 })
-Toggles.HidingSpotESPToggle:AddColorPicker("HidingSpotESPColor", { Text = "Hiding Spots", Default = Color3.fromRGB(255, 170, 0),  Transparency = 0 })
-Toggles.PlayerESPToggle:AddColorPicker("PlayerESPColor",       { Text = "Players",      Default = Color3.fromRGB(255, 255, 255), Transparency = 0 })
-Toggles.ChestESPToggle:AddColorPicker("ChestESPColor",         { Text = "Chests",       Default = Color3.fromRGB(255, 255, 0),   Transparency = 0 })
-Toggles.ItemESPToggle:AddColorPicker("ItemESPColor",           { Text = "Items",        Default = Color3.fromRGB(170, 0, 255),   Transparency = 0 })
-Toggles.CurrencyESPToggle:AddColorPicker("CurrencyESPColor",   { Text = "Currency",     Default = Color3.fromRGB(255, 255, 0),   Transparency = 0 })
-Toggles.LadderESPToggle:AddColorPicker("LadderESPColor",       { Text = "Ladders",      Default = Color3.fromRGB(3, 67, 71), Transparency = 0 })
-Toggles.MiscESPToggle:AddColorPicker("MiscESPColor",           { Text = "Misc",         Default = Color3.fromRGB(255, 255, 255), Transparency = 0 })
-Toggles.EntityESPToggle:AddColorPicker("EntityESPColor",       { Text = "Entities",     Default = Color3.fromRGB(255, 0, 0),     Transparency = 0 })
+Toggles.DoorESPToggle:AddColorPicker("DoorESPColor",           { Text = "房门",        Default = Color3.fromRGB(0, 200, 255),  Transparency = 0 })
+Toggles.HidingSpotESPToggle:AddColorPicker("HidingSpotESPColor", { Text = "藏身处", Default = Color3.fromRGB(255, 170, 0),  Transparency = 0 })
+Toggles.PlayerESPToggle:AddColorPicker("PlayerESPColor",       { Text = "玩家",      Default = Color3.fromRGB(255, 255, 255), Transparency = 0 })
+Toggles.ChestESPToggle:AddColorPicker("ChestESPColor",         { Text = "箱子",       Default = Color3.fromRGB(255, 255, 0),   Transparency = 0 })
+Toggles.ItemESPToggle:AddColorPicker("ItemESPColor",           { Text = "物品",        Default = Color3.fromRGB(170, 0, 255),   Transparency = 0 })
+Toggles.CurrencyESPToggle:AddColorPicker("CurrencyESPColor",   { Text = "货币",     Default = Color3.fromRGB(255, 255, 0),   Transparency = 0 })
+Toggles.LadderESPToggle:AddColorPicker("LadderESPColor",       { Text = "梯子",      Default = Color3.fromRGB(3, 67, 71), Transparency = 0 })
+Toggles.MiscESPToggle:AddColorPicker("MiscESPColor",           { Text = "杂项",         Default = Color3.fromRGB(255, 255, 255), Transparency = 0 })
+Toggles.EntityESPToggle:AddColorPicker("EntityESPColor",       { Text = "实体",     Default = Color3.fromRGB(255, 0, 0),     Transparency = 0 })
 
 local HidingSpotLabels = {
-	Wardrobe = "Closet", ["Backdoor_Wardrobe"] = "Closet", Toolshed = "Closet",
-	RetroWardrobe = "Closet", ["Wardrobe-FOOLS26"] = "Closet",
-	Locker_Large = "Locker", Rooms_Locker = "Hiding_Spot", Rooms_Locker_Fridge = "Locker",
-	Bed = "Bed", Double_Bed = "Double Bed", CircularVent = "Vent", Dumpster = "Dumpster"
+	Wardrobe = "藏身处", ["Backdoor_Wardrobe"] = "藏身处", Toolshed = "藏身处",
+	RetroWardrobe = "藏身处", ["Wardrobe-FOOLS26"] = "藏身处",
+	Locker_Large = "储物柜", Rooms_Locker = "藏身处", Rooms_Locker_Fridge = "储物柜",
+	Bed = "床", Double_Bed = "双人床", CircularVent = "通风口", Dumpster = "垃圾箱"
 }
 local ChestLabels = {
 	ChestBox = true, ChestBoxLocked = true, Toolbox = true, Toolbox_Locked = true,
-	Chest_Vine = "Vine Chest", Toolshed_Small = "Toolshed", Locker_Small_Locked = "Locked Item Locker", MouseHole = "Mouse"
+	Chest_Vine = "藤蔓箱子", Toolshed_Small = "工具棚", Locker_Small_Locked = "上锁物品柜", MouseHole = "老鼠"
 }
 local EntityESPLabels = {
 	JeffTheKiller = "Jeff the Killer", GiggleCeiling = "Giggle",
@@ -5361,7 +5361,7 @@ local NodeEntities = {
 
 Toggles.DoorESPToggle:OnChanged(function(Value)
 	for _, Object in Objects.Doors do
-		if Value then Functions.AddESP({ Object = Object, Text = "Door " .. Functions.GetDoorNumber(Object), Color = Options.DoorESPColor.Value }, true)
+		if Value then Functions.AddESP({ Object = Object, Text = "房门 " .. Functions.GetDoorNumber(Object), Color = Options.DoorESPColor.Value }, true)
 		else Functions.RemoveESP(Object) end
 	end
 end)
@@ -5405,9 +5405,9 @@ Toggles.ChestESPToggle:OnChanged(function(Value)
 		if Value then
 			local Label
 			if Object.Name == "ChestBox" or Object.Name == "ChestBoxLocked" then
-				Label = Object:GetAttribute("Locked") and "Locked Chest" or "Chest"
+				Label = Object:GetAttribute("Locked") and "上锁箱子" or "箱子"
 			elseif Object.Name == "Toolbox" or Object.Name == "Toolbox_Locked" then
-				Label = Object:GetAttribute("Locked") and "Locked Toolbox" or "Toolbox"
+				Label = Object:GetAttribute("Locked") and "上锁工具箱" or "工具箱"
 			elseif ChestLabels[Object.Name] and ChestLabels[Object.Name] ~= true then
 				Label = ChestLabels[Object.Name]
 			end
@@ -5425,7 +5425,7 @@ end)
 Toggles.ItemESPToggle:OnChanged(function(Value)
 	for _, Object in Objects.Items do
 		if Value then
-			local Label = ItemNames[Object.Name] or (Object.Name == "Green_Herb" and "Green Herb")
+			local Label = ItemNames[Object.Name] or (Object.Name == "Green_Herb" and "绿色草药")
 			if Label then
 				Functions.AddESP({ Object = Object, Text = Label, Color = Options.ItemESPColor.Value }, Object:GetAttribute("ParentRoom") ~= nil)
 			end
@@ -5443,9 +5443,9 @@ Toggles.CurrencyESPToggle:OnChanged(function(Value)
 		if Value then
 			local Label
 			if Object.Name == "GoldPile" and Object:GetAttribute("GoldValue") then
-				Label = "Gold Pile [" .. Object:GetAttribute("GoldValue") .. "]"
+				Label = "金币堆［" .. Object:GetAttribute("GoldValue") .. "］"
 			elseif Object.Name == "StardustPickup" then
-				Label = "Stardust Pile"
+				Label = "星尘堆"
 			end
 			if Label then Functions.AddESP({ Object = Object, Text = Label, Color = Options.CurrencyESPColor.Value }, true) end
 		else
@@ -5495,7 +5495,7 @@ end)
 
 Toggles.LadderESPToggle:OnChanged(function(Value)
 	for _, Object in Objects.Ladders do
-		if Value then Functions.AddESP({ Object = Object, Text = "Ladder", Color = Options.LadderESPColor.Value }, true)
+		if Value then Functions.AddESP({ Object = Object, Text = "梯子", Color = Options.LadderESPColor.Value }, true)
 		else Functions.RemoveESP(Object) end
 	end
 end)
@@ -5508,13 +5508,13 @@ Toggles.MiscESPToggle:OnChanged(function(Value)
 		if Value then
 			local Label = Object.Name
 			if Object.Name == "StairwellLockpickDoor" or Object.Name == "StiarwellLockpickDoor" then
-				Label = "Garage Door"
+				Label = "车库门"
 			elseif Object.Name == "StairwellFireAlarm" then
-				Label = "Fire Alarm"
+				Label = "火警器"
 			elseif Object.Name == "ShoppingCart" then
-				Label = "Shopping Cart"
+				Label = "购物车"
 			elseif Object.Name == "ArchivesFihTank" or Object.Name == "ArchivesFishTank" then
-				Label = "Fish Tank"
+				Label = "鱼缸"
 			end
 			Functions.AddESP({ Object = Object, Text = Label, Color = Options.MiscESPColor.Value }, true)
 		else
@@ -5526,28 +5526,28 @@ Options.MiscESPColor:OnChanged(function(Value)
 	for _, Object in Objects.Misc do Abysall.ESPLibrary:UpdateObjectColor(Object, Value) end
 end)
 
-Groupboxes.Visuals_ESP_Settings:AddToggle("ESPRainbow",     { Text = "Rainbow Effect", Default = false, Tooltip = "Makes the esp objects change colour like a rainbow." })
-Groupboxes.Visuals_ESP_Settings:AddToggle("ESPShowDistance",{ Text = "Show Distance",  Default = true,  Tooltip = "Shows how far away your character is from the object." })
+Groupboxes.Visuals_ESP_Settings:AddToggle("ESPRainbow",     { Text = "彩虹效果", Default = false, Tooltip = "让 ESP 物体像彩虹一样变色。" })
+Groupboxes.Visuals_ESP_Settings:AddToggle("ESPShowDistance",{ Text = "显示距离",  Default = true,  Tooltip = "显示角色与物体的距离。" })
 Groupboxes.Visuals_ESP_Settings:AddDivider()
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPFillTransparency",        { Text = "Fill Transparency",         Min = 0, Max = 1, Default = 0.75, Rounding = 2, Compact = true })
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPOutlineTransparency",     { Text = "Outline Transparency",      Min = 0, Max = 1, Default = 0,    Rounding = 2, Compact = true })
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPTextTransparency",        { Text = "Text Transparency",         Min = 0, Max = 1, Default = 0,    Rounding = 2, Compact = true })
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPTextOutlineTransparency", { Text = "Text Outline Transparency", Min = 0, Max = 1, Default = 0,    Rounding = 2, Compact = true })
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPFadeTime",                { Text = "Fade Time",                 Min = 0, Max = 1, Default = 0.25, Rounding = 2, Compact = true })
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPRenderLimit",             { Text = "Render Limit",              Min = 30, Max = 240, Default = 240, Rounding = 0, Compact = true })
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPTextSize",                { Text = "Text Size",                 Min = 12, Max = 24, Default = 20, Rounding = 0, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPFillTransparency",        { Text = "填充透明度",         Min = 0, Max = 1, Default = 0.75, Rounding = 2, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPOutlineTransparency",     { Text = "轮廓透明度",      Min = 0, Max = 1, Default = 0,    Rounding = 2, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPTextTransparency",        { Text = "文字透明度",         Min = 0, Max = 1, Default = 0,    Rounding = 2, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPTextOutlineTransparency", { Text = "文字轮廓透明度", Min = 0, Max = 1, Default = 0,    Rounding = 2, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPFadeTime",                { Text = "淡出时间",                 Min = 0, Max = 1, Default = 0.25, Rounding = 2, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPRenderLimit",             { Text = "渲染上限",              Min = 30, Max = 240, Default = 240, Rounding = 0, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPTextSize",                { Text = "文字大小",                 Min = 12, Max = 24, Default = 20, Rounding = 0, Compact = true })
 Groupboxes.Visuals_ESP_Settings:AddDropdown("ESPTextFont", {
-	Text = "Text Font",
+	Text = "文字字体",
 	Values = { "Legacy","Arial","ArialBold","SourceSans","SourceSansBold","SourceSansLight","SourceSansItalic","Bodoni","Garamond","Cartoon","Code","Highway","SciFi","Arcade","Fantasy","Antique","SourceSansSemibold","Gotham","GothamMedium","GothamBold","GothamBlack","AmaticSC","Bangers","Creepster","DenkOne","Fondamento","FredokaOne","GrenzeGotisch","IndieFlower","JosefinSans","Jura","Kalam","LuckiestGuy","Merriweather","Michroma","Nunito","Oswald","PatrickHand","PermanentMarker","Roboto","RobotoCondensed","RobotoMono","Sarpanch","SpecialElite","TitilliumWeb","Ubuntu","BuilderSans","BuilderSansMedium","BuilderSansBold","BuilderSansExtraBold","Arimo","ArimoBold" },
 	Default = 12
 })
 Groupboxes.Visuals_ESP_Settings:AddDivider()
-Groupboxes.Visuals_ESP_Settings:AddDropdown("ESPTracersOrigin",  { Text = "Tracer Origin", Values = { "Bottom","Center","Top","Mouse" }, Default = 1 })
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPTracerThickness",  { Text = "Tracer Thickness", Min = 0.5, Max = 2, Default = 0.75, Rounding = 2, Compact = true })
-Groupboxes.Visuals_ESP_Settings:AddToggle("ESPTracersToggle",    { Text = "Enable Tracers", Default = false, Tooltip = "Draws a line to highlighted objects." })
+Groupboxes.Visuals_ESP_Settings:AddDropdown("ESPTracersOrigin",  { Text = "轨迹线起点", Values = { "Bottom","Center","Top","Mouse" }, Default = 1 })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPTracerThickness",  { Text = "轨迹线粗细", Min = 0.5, Max = 2, Default = 0.75, Rounding = 2, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddToggle("ESPTracersToggle",    { Text = "启用轨迹线", Default = false, Tooltip = "向标记物体绘制连线。" })
 Groupboxes.Visuals_ESP_Settings:AddDivider()
-Groupboxes.Visuals_ESP_Settings:AddSlider("ESPArrowsRadius",     { Text = "Arrow Radius", Min = 100, Max = 500, Default = 250, Rounding = 0, Compact = true })
-Groupboxes.Visuals_ESP_Settings:AddToggle("ESPArrowsToggle",     { Text = "Enable Arrows", Default = false, Tooltip = "Shows arrow that point to off-screen objects." })
+Groupboxes.Visuals_ESP_Settings:AddSlider("ESPArrowsRadius",     { Text = "箭头半径", Min = 100, Max = 500, Default = 250, Rounding = 0, Compact = true })
+Groupboxes.Visuals_ESP_Settings:AddToggle("ESPArrowsToggle",     { Text = "启用箭头", Default = false, Tooltip = "显示指向屏幕外物体的箭头。" })
 
 Abysall.ESPLibrary:SetRainbow(false)
 Abysall.ESPLibrary:SetShowDistance(true)
@@ -5584,15 +5584,15 @@ Options.ESPArrowsRadius:OnChanged(function(V)    Abysall.ESPLibrary:SetArrowRadi
 
 Tabs.Floors:UpdateWarningBox({
 	Visible = true,
-	Title = "Compatability/Risk Warning",
-	Text = "Features highlighted in red are risky / dont work in the current floor.",
+	Title = "兼容性 / 风险提示",
+	Text = "红色标注的功能存在风险，或在当前楼层无法使用。",
 })
-Groupboxes.Floors_Automation = Tabs.Floors:AddRightGroupbox("Automation")
+Groupboxes.Floors_Automation = Tabs.Floors:AddRightGroupbox("自动化")
 
 Groupboxes.Floors_Automation:AddToggle("SkipSeekMines", {
-	Text = "Skip Seek (Mines)",
+	Text = "跳过 Seek（矿井）",
 	Default = false,
-	Tooltip = "Skips the entire Seek sections.",
+	Tooltip = "跳过全部 Seek 区段。",
 	Risky = Floor ~= "Mines"
 })
 
@@ -5739,24 +5739,24 @@ Toggles.SkipSeekMines:OnChanged(function(Value)
 end)
 
 Groupboxes.Floors_Automation:AddToggle("AutoSteerMinecart", {
-	Text = "Auto Steer Minecart", Default = false, Tooltip = "Automatically completes the minecart chase.",
+	Text = "自动操控矿车", Default = false, Tooltip = "自动完成矿车追逐。",
 	Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage
 })
 Groupboxes.Floors_Automation:AddSlider("AutoSteerMinecartTurnDistance", {
-	Text = "Turn Distance", Min = 20, Max = 40, Default = 30, Rounding = 0,
+	Text = "转向距离", Min = 20, Max = 40, Default = 30, Rounding = 0,
 	Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage
 })
 Groupboxes.Floors_Automation:AddSlider("AutoSteerMinecartDuckDistance", {
-	Text = "Crouch Distance", Min = 20, Max = 40, Default = 30, Rounding = 0,
+	Text = "蹲伏距离", Min = 20, Max = 40, Default = 30, Rounding = 0,
 	Disabled = not Functions.CheckCompatability({"require"}), DisabledTooltip = Globals.IncompatibleMessage
 })
 Groupboxes.Floors_Automation:AddDivider()
-Groupboxes.Floors_Automation:AddToggle("RoomsAutoWalk",             { Text = "Auto Rooms",       Default = false, Tooltip = "Automatically moves and hides from entities in The Rooms." })
-Groupboxes.Floors_Automation:AddSlider("RoomsAutoWalkPathfindTimeout", { Text = "Pathfind Timeout", Min = 0.5, Max = 3, Default = 1, Rounding = 1 })
-Groupboxes.Floors_Automation:AddToggle("RoomsAutoWalkIgnoreA60",    { Text = "Ignore A-60",      Default = false, Tooltip = "Continues to walk if entity 'A-60' is present, enables position spoof automatically." })
-Groupboxes.Floors_Automation:AddToggle("RoomsAutoWalkShowPathToggle", { Text = "Show Path",       Default = false, Tooltip = "Shows the current path of rooms auto-walk." })
+Groupboxes.Floors_Automation:AddToggle("RoomsAutoWalk",             { Text = "自动房间",       Default = false, Tooltip = "在房间中自动移动并躲避实体。" })
+Groupboxes.Floors_Automation:AddSlider("RoomsAutoWalkPathfindTimeout", { Text = "寻路超时", Min = 0.5, Max = 3, Default = 1, Rounding = 1 })
+Groupboxes.Floors_Automation:AddToggle("RoomsAutoWalkIgnoreA60",    { Text = "忽略 A-60",      Default = false, Tooltip = "存在 A-60 时继续行走，并自动启用位置伪装。" })
+Groupboxes.Floors_Automation:AddToggle("RoomsAutoWalkShowPathToggle", { Text = "显示路径",       Default = false, Tooltip = "显示自动房间行走的当前路径。" })
 Groupboxes.Floors_Automation:AddToggle("RoomsAutoWalkSpoofFootsteps", {
-    Text = "Spoof Footsteps", Default = false, Tooltip = "Makes it appear as if your character is walking normally.",
+    Text = "伪造脚步声", Default = false, Tooltip = "让角色看起来像在正常行走。",
     Disabled = not Functions.CheckCompatability({"hookmetamethod", "newcclosure", "getnamecallmethod"}), DisabledTooltip = Globals.IncompatibleMessage
 })
 
@@ -5765,7 +5765,7 @@ Toggles.RoomsAutoWalk:OnChanged(function()
 		if Object.Name == "PathNode" then Object:Destroy() end
 	end
 end)
-Toggles.RoomsAutoWalkShowPathToggle:AddColorPicker("RoomsAutoWalkShowPathColor", { Text = "Path", Default = Color3.fromRGB(0, 255, 0), Transparency = 0 })
+Toggles.RoomsAutoWalkShowPathToggle:AddColorPicker("RoomsAutoWalkShowPathColor", { Text = "路径", Default = Color3.fromRGB(0, 255, 0), Transparency = 0 })
 Toggles.RoomsAutoWalkShowPathToggle:OnChanged(function(Value)
 	for _, Object in Globals.RoomsNodesFolder:GetChildren() do
 		if Object.Name == "PathNode" then Object.Transparency = Value and 0.5 or 1 end
@@ -5844,7 +5844,7 @@ Connections.RoomsAutoWalkHandler = Services.RunService.Heartbeat:Connect(functio
 		RemotesFolder.CamLock:FireServer()
 		Character:SetAttribute("Hiding", false)
 	end
-	-- DontGroup
+	-- 不要分组
 	local CurrentRoom = CurrentRooms[tostring(LatestRoom.Value)]
 	if CurrentRoom:FindFirstChild("Door") then
 		CurrentRoom.Door.Door.CanCollide = false
@@ -5999,13 +5999,13 @@ Connections.RoomsHandler = CurrentRooms.ChildAdded:Connect(function(Room)
 	end
 end)
 
-Groupboxes.Floors_Completion = Tabs.Floors:AddRightGroupbox("Completion")
+Groupboxes.Floors_Completion = Tabs.Floors:AddRightGroupbox("完成")
 Groupboxes.Floors_Completion:AddButton({
-    Text = "Auto Complete Dam Seek",
-    Tooltip = "Automatically teleports to and interacts with each water pump.",
+    Text = "自动完成水坝 Seek",
+    Tooltip = "自动传送到每个水泵并与其交互。",
     Func = function()
         if LatestRoom.Value < 100 or Floor ~= "Mines" then
-            Functions.Notify({Title = "You must be in Room 200 to do this."})
+            Functions.Notify({Title = "你必须位于 200 号房才能执行此操作。"})
             return
         end
 
@@ -6052,7 +6052,7 @@ Groupboxes.Floors_Completion:AddButton({
             end
         end
 
-        Functions.Notify({Title = "Attempting to complete the valves.", Body = "Please wait."})
+        Functions.Notify({Title = "正在尝试完成阀门。", Body = "请稍候。"})
         while task.wait(0.1) do
             local Pump = GetNextPump()
             if Pump then
@@ -6061,13 +6061,13 @@ Groupboxes.Floors_Completion:AddButton({
                 break
             end
         end
-        Functions.Notify({Title = "Successfully completed the valves."})
+        Functions.Notify({Title = "阀门完成成功。"})
     end
 })
 
 Groupboxes.Floors_Completion:AddButton({
-    Text = "Auto Complete Cringle",
-    Tooltip = "Instantly completes the quest.",
+    Text = "自动完成 Cringle",
+    Tooltip = "立即完成任务。",
     Func = function()
         local TouchPart = CurrentRooms:FindFirstChild("RippleExitDoor", true)
         if TouchPart then
@@ -6076,12 +6076,12 @@ Groupboxes.Floors_Completion:AddButton({
     end
 })
 
-Groupboxes.Floors_Visuals = Tabs.Floors:AddLeftGroupbox("Visuals")
+Groupboxes.Floors_Visuals = Tabs.Floors:AddLeftGroupbox("视觉")
 Groupboxes.Floors_Visuals:AddToggle("ShowSeekPathToggle", {
-	Text = "Show Seek Path", Default = false, Tooltip = "Shows you the correct path in seek chases.",
+	Text = "显示 Seek 路径", Default = false, Tooltip = "在 Seek 追逐中显示正确路径。",
 	Risky = Floor ~= "Mines"
 })
-Toggles.ShowSeekPathToggle:AddColorPicker("ShowSeekPathColor", { Text = "Seek Path", Default = Color3.fromRGB(0, 255, 0), Transparency = 0 })
+Toggles.ShowSeekPathToggle:AddColorPicker("ShowSeekPathColor", { Text = "Seek 路径", Default = Color3.fromRGB(0, 255, 0), Transparency = 0 })
 
 local function UpdateBeamVisibility(BeamTable, ColorKey, Visible)
 	local Vis = Visible and 0 or 1
@@ -6097,36 +6097,36 @@ Toggles.ShowSeekPathToggle:OnChanged(function(V)  UpdateBeamVisibility(Objects.S
 Options.ShowSeekPathColor:OnChanged(function(V)   UpdateBeamColor(Objects.SeekHighlights, V) end)
 
 Groupboxes.Floors_Visuals:AddToggle("ShowEyestalkPathToggle", {
-	Text = "Show Eyestalk Path", Default = false, Tooltip = "Shows you the correct path in the eyestalk chase.",
+	Text = "显示眼柄路径", Default = false, Tooltip = "在眼柄追逐中显示正确路径。",
 	Risky = Floor ~= "Garden"
 })
-Toggles.ShowEyestalkPathToggle:AddColorPicker("ShowEyestalkPathColor", { Text = "Eyestalk Path", Default = Color3.fromRGB(0, 255, 0), Transparency = 0 })
+Toggles.ShowEyestalkPathToggle:AddColorPicker("ShowEyestalkPathColor", { Text = "眼柄路径", Default = Color3.fromRGB(0, 255, 0), Transparency = 0 })
 Toggles.ShowEyestalkPathToggle:OnChanged(function(V) UpdateBeamVisibility(Objects.EyestalkHighlights, "ShowEyestalkPathColor", V) end)
 Options.ShowEyestalkPathColor:OnChanged(function(V)  UpdateBeamColor(Objects.EyestalkHighlights, V) end)
 
-Groupboxes.Floors_Bypass = Tabs.Floors:AddLeftGroupbox("Bypass")
+Groupboxes.Floors_Bypass = Tabs.Floors:AddLeftGroupbox("绕过")
 Groupboxes.Floors_Bypass:AddToggle("RemoveSeekTrigger", {
-	Text = "Delete Seek Trigger", Default = false, Tooltip = "Diables the 'Seek' chase trigger.",
+	Text = "删除 Seek 触发器", Default = false, Tooltip = "禁用 Seek 追逐触发器。",
 	Risky = not (Floor == "Fools" or Floor == "OldHotel"),
 	Disabled = not Functions.CheckCompatability({"firetouchinterest"}), DisabledTooltip = Globals.IncompatibleMessage
 })
 Groupboxes.Floors_Bypass:AddToggle("RemoveFigure", {
-	Text = "Delete Figure", Default = false, Tooltip = "Completely removes the entity 'Figure' (doesn't always work).",
+	Text = "删除 Figure", Default = false, Tooltip = "完全移除 Figure 实体（不一定有效）。",
 	Risky = not (Floor == "Fools" or Floor == "OldHotel" or Floor == "Mines"),
 	Disabled = not Functions.CheckCompatability({"isnetworkowner"}), DisabledTooltip = Globals.IncompatibleMessage
 })
 Groupboxes.Floors_Bypass:AddToggle("AutoRevive", {
-	Text = "Infinite Revives", Default = false, Tooltip = "Automatically revives after dying, with unlimited respawns.",
+	Text = "无限复活", Default = false, Tooltip = "死亡后自动复活，并提供无限复活次数。",
 	Risky = not (Floor == "Fools" or Floor == "OldHotel")
 })
 Groupboxes.Floors_Bypass:AddToggle("FigureGodmode", {
-	Text = "Figure Godmode", Default = false, Tooltip = "Prevents 'Figure' from hurting you.",
+	Text = "Figure 无敌", Default = false, Tooltip = "防止 Figure 伤害你。",
 	Risky = not (Floor == "Fools" or Floor == "OldHotel")
 })
 Groupboxes.Floors_Bypass:AddDivider()
-Groupboxes.Floors_Bypass:AddToggle("RemoveBasementGate",  { Text = "Remove Basement Gate",   Default = false, Tooltip = "Removes the gate from basement rooms.",            Risky = not (Floor == "Fools" or Floor == "OldHotel") })
-Groupboxes.Floors_Bypass:AddToggle("RemovePaintingsDoor", { Text = "Remove Paintings Door",  Default = false, Tooltip = "Removes the fireplace doors from painting rooms.", Risky = not (Floor == "Fools" or Floor == "OldHotel") })
-Groupboxes.Floors_Bypass:AddToggle("RemoveSkeletonDoor",  { Text = "Remove Skeleton Door",   Default = false, Tooltip = "Removes the skeleton door from the infirmary.",    Risky = Floor ~= "Fools" })
+Groupboxes.Floors_Bypass:AddToggle("RemoveBasementGate",  { Text = "移除地下室闸门",   Default = false, Tooltip = "移除地下室房间的闸门。",            Risky = not (Floor == "Fools" or Floor == "OldHotel") })
+Groupboxes.Floors_Bypass:AddToggle("RemovePaintingsDoor", { Text = "移除画室房门",  Default = false, Tooltip = "移除画室中的壁炉门。", Risky = not (Floor == "Fools" or Floor == "OldHotel") })
+Groupboxes.Floors_Bypass:AddToggle("RemoveSkeletonDoor",  { Text = "移除骷髅门",   Default = false, Tooltip = "移除医务室的骷髅门。",    Risky = Floor ~= "Fools" })
 
 local ObstructionNames = { ThingToOpen = "RemoveBasementGate", MovingDoor = "RemovePaintingsDoor", Wax_Door = "RemoveSkeletonDoor" }
 for ObjName, ToggleName in ObstructionNames do
@@ -6139,27 +6139,27 @@ for ObjName, ToggleName in ObstructionNames do
 	end)
 end
 
-Groupboxes.Floors_Farming = Tabs.Floors:AddLeftGroupbox("Farming")
+Groupboxes.Floors_Farming = Tabs.Floors:AddLeftGroupbox("刷取")
 Groupboxes.Floors_Farming:AddToggle("KnobFarm", {
-    Text = "Knob Farm",
+    Text = "刷取旋钮",
     Default = false,
-    Tooltip = "Automatically gains knobs for you, dies and revives repeatedly.",
+    Tooltip = "自动获取旋钮，并反复死亡与复活。",
 	Risky = Floor ~= "Ballz",
 })
 
 Groupboxes.Floors_Farming:AddButton({
-    Text = "Start Knob Farm",
-    Tooltip = "Starts farming knobs, click this when you have enough gold.",
+    Text = "开始刷取旋钮",
+    Tooltip = "开始刷取旋钮，拥有足够金币后点击。",
     Func = function()
 		if LatestRoom.Value ~= 0 then
-			Functions.Notify({Title = "You must be in Room 0 to use this."})
+			Functions.Notify({Title = "你必须位于 0 号房才能使用此功能。"})
 			return
 		end
 
 		if LocalPlayer.PlayerGui:FindFirstChild("TopbarUI") then 
 			local GoldCount = LocalPlayer.PlayerGui.TopbarUI.Topbar.StatsTopbarHandler.StatModules.Gold.GoldVal
 			if GoldCount.Value <= 0 then
-				Functions.Notify({Title = "You must have gold to do this."})
+				Functions.Notify({Title = "你必须拥有金币才能执行此操作。"})
 				return
 			end
 		end
@@ -6170,25 +6170,25 @@ Groupboxes.Floors_Farming:AddButton({
 
 Groupboxes.Floors_Farming:AddDivider()
 Groupboxes.Floors_Farming:AddButton({
-	Text = "Start Death Farm",
+	Text = "开始死亡刷取",
 	DoubleClick = true,
-	Tooltip = "Automatically farms deaths, joining new runs.",
+	Tooltip = "自动刷取死亡，并加入新一局。",
 	Func = function()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/bocaj111004/Abysall/refs/heads/main/Scripts/DeathFarm.luau"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Scripts/DeathFarm.luau"))()
 	end,
 
 	Disabled = not Functions.CheckCompatability({"fireproximityprompt", "firesignal"}),
 	DisabledTooltip = Globals.ImcompatibleMessage
 })
 Groupboxes.Floors_Farming:AddButton({
-	Text = "Copy Death Farm Loadstring",
+	Text = "复制死亡刷取加载字符串",
 	DoubleClick = false,
-	Tooltip = "Copies the death farm loadstring to your clipboard.",
+	Tooltip = "将死亡刷取加载字符串复制到剪贴板。",
 	Func = function()
 		toclipboard([==[
-			loadstring(game:HttpGet("https://raw.githubusercontent.com/bocaj111004/Abysall/refs/heads/main/Scripts/DeathFarm.luau"))()
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Scripts/DeathFarm.luau"))()
 		]==])
-		Library:Notify("Loadstring has been copied to your clipboard.")
+		Library:Notify("加载字符串已复制到剪贴板。")
 	end,
 
 	Disabled = not Functions.CheckCompatability({"fireproximityprompt", "firesignal"}),
@@ -6197,7 +6197,7 @@ Groupboxes.Floors_Farming:AddButton({
 
 Toggles.KnobFarm:OnChanged(function(Value)
     if Value then
-        Functions.Notify({Title = "Please collect some gold to earn knobs.", Body = "Click 'Start Knob Farm' when you're ready."})
+        Functions.Notify({Title = "请收集一些金币来获取旋钮。", Body = "准备好后点击“开始刷取旋钮”。"})
 	else
 		Globals.KnobFarmStarted = false
     end
@@ -6403,7 +6403,7 @@ Functions.HandleCharacter = function(NewCharacter)
 	Modules.Dread           = UIModules:FindFirstChild("Dread")
 	Modules.SpiderJumpscare = UIModules.SpiderJumpscare
 
-	if Toggles.RemoveScreech.Value    then Modules.Screech.Name = "Screech_Disabled" print ("screech gone") end
+	if Toggles.RemoveScreech.Value    then Modules.Screech.Name = "Screech_Disabled" print ("Screech 已移除") end
 	if Toggles.RemoveA90.Value and Modules.A90   then Modules.A90.Name = "A90_Disabled" end
 	if Toggles.RemoveDread.Value and Modules.Dread then Modules.Dread.Name = "Dread_Disabled" end
 	if Toggles.DisableTimothyJumpscare.Value then Modules.SpiderJumpscare.Name = "SpiderJumpscare_Disabled" end
@@ -6462,7 +6462,7 @@ Functions.HandleCharacter = function(NewCharacter)
 			local Code = Functions.GetLibraryCode()
 			if Code and not Code:find("_") and not Globals.LibraryCodeFound then
 				local Lock = Services.Workspace:FindFirstChild("Padlock", true)
-				Functions.Notify({ Title = "Padlock code found!", Body = "The code is: '" .. Code .. "'", Time = Toggles.NotifyKeepNotifications.Value and Lock or 15 })
+				Functions.Notify({ Title = "找到密码锁密码！", Body = "密码为：\"" .. Code .. "\"", Time = Toggles.NotifyKeepNotifications.Value and Lock or 15 })
 				Globals.LibraryCodeFound = true
 			end
 		end
@@ -6473,7 +6473,7 @@ Functions.HandleCharacter = function(NewCharacter)
 			local Code = Functions.GetLibraryCode()
 			if Code and not Code:find("_") and not Globals.LibraryCodeFound then
 				local Lock = Services.Workspace:FindFirstChild("Padlock", true)
-				Functions.Notify({ Title = "Padlock code found!", Body = "The code is: '" .. Code .. "'", Time = Toggles.NotifyKeepNotifications.Value and Lock or 15 })
+				Functions.Notify({ Title = "找到密码锁密码！", Body = "密码为：\"" .. Code .. "\"", Time = Toggles.NotifyKeepNotifications.Value and Lock or 15 })
 				Globals.LibraryCodeFound = true
 			end
 		end
@@ -6516,7 +6516,7 @@ Functions.HandleCharacter = function(NewCharacter)
 		if Character:GetAttribute("Climbing") == true and Toggles.DisableAnticheat.Value and not Globals.AnticheatDisabled then
 			task.wait(0.25)
 			Character:SetAttribute("Climbing", false)
-			Functions.Notify({ Title = "Successfully disabled the anticheat.", Body = "It will be re-enabled after a cutscene or halt room." })
+			Functions.Notify({ Title = "反作弊已成功禁用。", Body = "过场动画或 Halt 房间后会重新启用。" })
 			Globals.AnticheatDisabled = true
 		end
 	end)
@@ -6524,7 +6524,7 @@ Functions.HandleCharacter = function(NewCharacter)
 	Connections.AnticheatEnableDetector1 = RemotesFolder:WaitForChild("Cutscene").OnClientEvent:Connect(function(CutsceneName)
 		if Globals.AnticheatDisabled and not CutsceneName:find("SewerSeek") then
 			Globals.AnticheatDisabled = false
-			Functions.Notify({ Title = "The anticheat has been re-enabled.", Body = "Interact with a ladder to disable it again." })
+			Functions.Notify({ Title = "反作弊已重新启用。", Body = "与梯子交互即可再次禁用。" })
 		end
 	end)
 
@@ -6532,7 +6532,7 @@ Functions.HandleCharacter = function(NewCharacter)
 		if ModuleName == "Void" or ModuleName == "Glitch" then
 			if Globals.AnticheatDisabled then
 				Globals.AnticheatDisabled = false
-				Functions.Notify({ Title = "The anticheat has been re-enabled.", Body = "Interact with a ladder to disable it again." })
+				Functions.Notify({ Title = "反作弊已重新启用。", Body = "与梯子交互即可再次禁用。" })
 			end
 			LocalPlayer:SetAttribute("CurrentRoom", LatestRoom.Value)
 		end
@@ -6725,11 +6725,11 @@ Functions.HandleCharacter = function(NewCharacter)
 		end
 
 		if Globals.SelfKilled and Globals.MainUI:FindFirstChild("Statistics") then
-			Globals.MainUI.Statistics.Death.Text = "Died to Abysall Hub"
+			Globals.MainUI.Statistics.Death.Text = "死于 Abysall Hub"
 		end
 
 		if Globals.Deathing and Globals.MainUI:FindFirstChild("Statistics") then
-			Globals.MainUI.Statistics.Death.Text = "Died to Verity"
+			Globals.MainUI.Statistics.Death.Text = "死于 Verity"
 		end
 
 		local MainFrame = Globals.MainUI:FindFirstChild("MainFrame")
@@ -6795,14 +6795,14 @@ Functions.HandleCharacter = function(NewCharacter)
 		CollisionClone.CollisionGroup = Collision.CollisionGroup
 		CollisionClone.Position = RootPart.Position + Vector3.new(0, Toggles.PositionSpoof.Value and 1.75 or 0.18, 0)
 
-		if Toggles.VelocityManipulationToggle.Value and Options.VelocityManipulationMode.Value == "Velocity" then
+		if Toggles.VelocityManipulationToggle.Value and Options.VelocityManipulationMode.Value == "速度" then
 			Globals.ManipulateBody.Parent = RootPart
 			Globals.ManipulateBody.Velocity = RootPart.CFrame.LookVector * 2.25
 		else
 			Globals.ManipulateBody.Parent = nil
 		end
 
-		if Toggles.VelocityManipulationToggle.Value and Options.VelocityManipulationMode.Value == "Pivot" and Floor ~= "Fools" and Floor ~= "OldHotel" then
+		if Toggles.VelocityManipulationToggle.Value and Options.VelocityManipulationMode.Value == "枢轴" and Floor ~= "Fools" and Floor ~= "OldHotel" then
 			Character:PivotTo(Camera:GetPivot() * CFrame.new(0, 0, 2560))
 		end
 
@@ -6866,7 +6866,7 @@ Functions.HandleCharacter = function(NewCharacter)
 			local Entity = Globals.SpectateEntity
 
 			local CamPosition
-			if Options.SpecateEntityMode.Value == "Player to Entity" then
+			if Options.SpecateEntityMode.Value == "玩家跟随实体" then
 				CamPosition = CFrame.lookAt(Character.Head.Position, Entity.PrimaryPart.Position)
 			else
 				CamPosition = CFrame.lookAt(Entity.PrimaryPart.Position, Character.Head.Position)
@@ -6977,7 +6977,7 @@ Functions.HandleObject = function(Object)
 		task.spawn(function()
 			task.wait(0.5)
 			if Object.Parent then
-				if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Door Key", Color = Options.ObjectiveESPColor.Value }, true) end
+				if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "房门钥匙", Color = Options.ObjectiveESPColor.Value }, true) end
 				table.insert(Objects.Objectives, Object)
 			end
 		end)
@@ -6985,7 +6985,7 @@ Functions.HandleObject = function(Object)
 		task.spawn(function()
 			task.wait(0.5)
 			if Object.Parent then
-				if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Electrical Key", Color = Options.ObjectiveESPColor.Value }, true) end
+				if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "电气钥匙", Color = Options.ObjectiveESPColor.Value }, true) end
 				table.insert(Objects.Objectives, Object)
 			end
 		end)
@@ -6994,7 +6994,7 @@ Functions.HandleObject = function(Object)
 			task.wait(0.5)
 			if Object.Parent then
 				Object:SetAttribute("AddTime", Object.TakeTimer.TextLabel.Text == "01:00" and 60 or 30)
-				if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Time Lever [+" .. Object:GetAttribute("AddTime") .. "s]", Color = Options.ObjectiveESPColor.Value }, true) end
+				if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "时间拉杆［+" .. Object:GetAttribute("AddTime") .. " 秒］", Color = Options.ObjectiveESPColor.Value }, true) end
 				Object:WaitForChild("Main").SoundToPlay.Played:Once(function()
 					Functions.RemoveESP(Object)
 					Functions.BlacklistESP(Object)
@@ -7003,37 +7003,37 @@ Functions.HandleObject = function(Object)
 			end
 		end)
 	elseif Name == "DepotHalloween" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Candy Magic", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "糖果魔法", Color = Options.ObjectiveESPColor.Value }, true) end
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "StairwellLockpickDoor" then
-		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Garage Door", Color = Options.MiscESPColor.Value }, true) end
+		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "车库门", Color = Options.MiscESPColor.Value }, true) end
 		table.insert(Objects.Misc, Object)
 	elseif Name == "Mirror" then
-		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Mirror", Color = Options.MiscESPColor.Value }, true) end
+		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "镜子", Color = Options.MiscESPColor.Value }, true) end
 		table.insert(Objects.Misc, Object)
 	elseif Name == "StairwellFireAlarm" then
-		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Fire Alarm", Color = Options.MiscESPColor.Value }, true) end
+		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "火警器", Color = Options.MiscESPColor.Value }, true) end
 		table.insert(Objects.Misc, Object)
 	elseif Name == "ShoppingCart" then
-		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Shopping Cart", Color = Options.MiscESPColor.Value }, true) end
+		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "购物车", Color = Options.MiscESPColor.Value }, true) end
 		table.insert(Objects.Misc, Object)
 	elseif Name == "StairwellScrapper" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Scrapper", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "粉碎机", Color = Options.ObjectiveESPColor.Value }, true) end
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "ArchivesPackageDeposit" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Package Deposit", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "包裹投递处", Color = Options.ObjectiveESPColor.Value }, true) end
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "Cellar" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Cellar", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "地窖", Color = Options.ObjectiveESPColor.Value }, true) end
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "ArchivesFihTank" then
-		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Fih Tank", Color = Options.MiscESPColor.Value }, true) end
+		if Toggles.MiscESPToggle.Value then Functions.AddESP({ Object = Object, Text = "鱼缸", Color = Options.MiscESPColor.Value }, true) end
 		table.insert(Objects.Misc, Object)
 	elseif Name == "LiveHintBook" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Hint Book", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "提示书", Color = Options.ObjectiveESPColor.Value }, true) end
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "LiveBreakerPolePickup" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Fuse Breaker", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "保险丝断路器", Color = Options.ObjectiveESPColor.Value }, true) end
 		for _, Child in Object:GetChildren() do
 			if Child.Name == "ActivateEventPrompt" and (Child.MaxActivationDistance == 5 or Child:GetAttribute("MaxActivationDistance_Old") == 5) then
 				Child:Destroy()
@@ -7041,17 +7041,17 @@ Functions.HandleObject = function(Object)
 		end
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "LibraryHintPaper" or Name == "PickupItem" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Hint Paper", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "提示纸", Color = Options.ObjectiveESPColor.Value }, true) end
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "MinesAnchor" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Anchor [" .. Object:WaitForChild("Sign").TextLabel.Text .. "]", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "锚点［" .. Object:WaitForChild("Sign").TextLabel.Text .. "］", Color = Options.ObjectiveESPColor.Value }, true) end
 		Object:GetAttributeChangedSignal("Activated"):Once(function()
 			Functions.RemoveESP(Object)
 			Functions.BlacklistESP(Object)
 		end)
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "WaterPump" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object:WaitForChild("Wheel"), Text = "Water Pump", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object:WaitForChild("Wheel"), Text = "水泵", Color = Options.ObjectiveESPColor.Value }, true) end
 		Object:WaitForChild("Wheel").Sound.Played:Once(function()
 			Object:SetAttribute("Abysall_Completed", true)
 
@@ -7060,31 +7060,31 @@ Functions.HandleObject = function(Object)
 		end)
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "CringlePresent" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Present", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "礼物", Color = Options.ObjectiveESPColor.Value }, true) end
 		Object:WaitForChild("ToolProp").Highlight:Destroy()
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "LeverForGate" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Gate Lever", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "闸门拉杆", Color = Options.ObjectiveESPColor.Value }, true) end
 		Object:WaitForChild("Main").SoundToPlay.Played:Once(function()
 			Functions.RemoveESP(Object)
 			Functions.BlacklistESP(Object)
 		end)
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "VineGuillotine" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object.Lever, Text = "Vine Lever", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object.Lever, Text = "藤蔓拉杆", Color = Options.ObjectiveESPColor.Value }, true) end
 		Object.Lever:WaitForChild("ActivateEventPrompt"):GetAttributeChangedSignal("Interactions"):Once(function()
 			Functions.RemoveESP(Object)
 			Functions.BlacklistESP(Object)
 		end)
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "MandrakeLive" then
-		if Toggles.ObjectiveESPToggle.Value and Options.EntityESPOptions.Value["Mandrake Hole"] then Functions.AddESP({ Object = Object.Hole, Text = "Mandrake Hole", Color = Options.EntityESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value and Options.EntityESPOptions.Value["Mandrake Hole"] then Functions.AddESP({ Object = Object.Hole, Text = "曼德拉草洞", Color = Options.EntityESPColor.Value }, true) end
 		table.insert(Objects.Entities, Object.Hole)
 	elseif Name == "MinesGenerator" then
 		task.spawn(function()
 			task.wait(0.75)
 			if Object.Parent then
-				if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Generator", Color = Options.ObjectiveESPColor.Value }, true) end
+				if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "发电机", Color = Options.ObjectiveESPColor.Value }, true) end
 				Object:WaitForChild("Lever").Sound.Played:Once(function()
 					Functions.RemoveESP(Object)
 					Functions.BlacklistESP(Object)
@@ -7093,28 +7093,28 @@ Functions.HandleObject = function(Object)
 			end
 		end)
 	elseif Name == "FuseObtain" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Generator Fuse", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "发电机保险丝", Color = Options.ObjectiveESPColor.Value }, true) end
 		Object:WaitForChild("Hitbox").FuseModel:GetPropertyChangedSignal("LocalTransparencyModifier"):Once(function()
 			Functions.RemoveESP(Object)
 			Functions.BlacklistESP(Object)
 		end)
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "MinesGateButton" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Gate Button", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "闸门按钮", Color = Options.ObjectiveESPColor.Value }, true) end
 		Object.Parent:WaitForChild("MinesGate").Main.SoundOpen.Played:Once(function()
 			Functions.RemoveESP(Object)
 			Functions.BlacklistESP(Object)
 		end)
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "GardenGateButton" then
-		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Gate Button", Color = Options.ObjectiveESPColor.Value }, true) end
+		if Toggles.ObjectiveESPToggle.Value then Functions.AddESP({ Object = Object, Text = "闸门按钮", Color = Options.ObjectiveESPColor.Value }, true) end
 		Object.Parent:WaitForChild("GardenGate").Collision.Sound.Played:Once(function()
 			Functions.RemoveESP(Object)
 			Functions.BlacklistESP(Object)
 		end)
 		table.insert(Objects.Objectives, Object)
 	elseif Name == "Ladder" then
-		if Toggles.LadderESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Ladder", Color = Options.LadderESPColor.Value }, true) end
+		if Toggles.LadderESPToggle.Value then Functions.AddESP({ Object = Object, Text = "梯子", Color = Options.LadderESPColor.Value }, true) end
 		table.insert(Objects.Ladders, Object)
 	elseif Name == "Door" and Object.Parent and tonumber(Object.Parent.Name) then
 		local DoorParts = {}
@@ -7143,7 +7143,7 @@ Functions.HandleObject = function(Object)
 				W.Part0 = HP W.Part1 = DoorPart W.Enabled = true
 			end
 			table.insert(Objects.Doors, HighlightModel)
-			if Toggles.DoorESPToggle.Value then Functions.AddESP({ Object = HighlightModel, Text = "Door " .. Functions.GetDoorNumber(Object), Color = Options.DoorESPColor.Value }, true) end
+			if Toggles.DoorESPToggle.Value then Functions.AddESP({ Object = HighlightModel, Text = "房门 " .. Functions.GetDoorNumber(Object), Color = Options.DoorESPColor.Value }, true) end
 		else
 			local Root = Object:WaitForChild("Door", 9e9)
 			local HP = Instance.new("Part", Object)
@@ -7158,7 +7158,7 @@ Functions.HandleObject = function(Object)
 			W.Part0 = HP W.Part1 = Root W.Enabled = true
 			Instance.new("Humanoid", Object).Name = "HighlightHumanoid"
 			table.insert(Objects.Doors, HP)
-			if Toggles.DoorESPToggle.Value then Functions.AddESP({ Object = HP, Text = "Door " .. Functions.GetDoorNumber(Object), Color = Options.DoorESPColor.Value }, true) end
+			if Toggles.DoorESPToggle.Value then Functions.AddESP({ Object = HP, Text = "房门 " .. Functions.GetDoorNumber(Object), Color = Options.DoorESPColor.Value }, true) end
 		end
 
 		local LastDoorFire = tick()
@@ -7321,7 +7321,7 @@ Functions.HandleObject = function(Object)
 	elseif Name == "DuckBoard" then
 		table.insert(Objects.SeekDuckBoards, Object)
 	elseif HidingSpotLabels[Name] or string.find(string.lower(Name), "hidingspot") then
-		local Label = HidingSpotLabels[Name] or (string.find(string.lower(Name), "hidingspot") and "Hiding Spot" or nil)
+		local Label = HidingSpotLabels[Name] or (string.find(string.lower(Name), "hidingspot") and "藏身处" or nil)
 		if Label and Toggles.HidingSpotESPToggle.Value then Functions.AddESP({ Object = Object, Text = Label, Color = Options.HidingSpotESPColor.Value }, true) end
 		Functions.HandleHidingTransparency(Object)
 		table.insert(Objects.HidingSpots, Object)
@@ -7354,22 +7354,22 @@ Functions.HandleObject = function(Object)
 		end
 		table.insert(Objects.Obstructions, Object)
 	elseif Name == "ChestBox" or Name == "ChestBoxLocked" then
-		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = Object:GetAttribute("Locked") and "Locked Chest" or "Chest", Color = Options.ChestESPColor.Value }, true) end
+		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = Object:GetAttribute("Locked") and "上锁箱子" or "箱子", Color = Options.ChestESPColor.Value }, true) end
 		table.insert(Objects.Chests, Object)
 	elseif Name == "Toolbox" or Name == "Toolbox_Locked" then
-		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = Object:GetAttribute("Locked") and "Locked Toolbox" or "Toolbox", Color = Options.ChestESPColor.Value }, true) end
+		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = Object:GetAttribute("Locked") and "上锁工具箱" or "工具箱", Color = Options.ChestESPColor.Value }, true) end
 		table.insert(Objects.Chests, Object)
 	elseif Name == "Chest_Vine" then
-		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Vine Chest", Color = Options.ChestESPColor.Value }, true) end
+		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = "藤蔓箱子", Color = Options.ChestESPColor.Value }, true) end
 		table.insert(Objects.Chests, Object)
 	elseif Name == "Toolshed_Small" then
-		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Toolshed", Color = Options.ChestESPColor.Value }, true) end
+		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = "工具棚", Color = Options.ChestESPColor.Value }, true) end
 		table.insert(Objects.Chests, Object)
 	elseif Name == "Locker_Small_Locked" then
-		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Locked Item Locker", Color = Options.ChestESPColor.Value }, true) end
+		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = "上锁物品柜", Color = Options.ChestESPColor.Value }, true) end
 		table.insert(Objects.Chests, Object)
 	elseif Name == "MouseHole" then
-		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Mouse", Color = Options.ChestESPColor.Value }, true) end
+		if Toggles.ChestESPToggle.Value then Functions.AddESP({ Object = Object, Text = "老鼠", Color = Options.ChestESPColor.Value }, true) end
 		table.insert(Objects.Chests, Object)
 	elseif ItemNames[Name] and Object:FindFirstChild("ModulePrompt") then
 		if Toggles.ItemESPToggle.Value then Functions.AddESP({ Object = Object, Text = ItemNames[Name], Color = Options.ItemESPColor.Value }, Object:GetAttribute("ParentRoom") ~= nil) end
@@ -7382,21 +7382,21 @@ Functions.HandleObject = function(Object)
 
 		if Toggles.NotifyItemsToggle.Value and Options.NotifyItemList.Value[ItemNames[Name]] and Object.Parent.Name ~= "Drops" then
 			if Toggles.NotifyItemsShowDistance.Value then
-				Functions.Notify({ Title = "Item '" .. ItemNames[Name] .. "' has spawned.", Body = "It is '" .. math.round(LocalPlayer:DistanceFromCharacter(Object.PrimaryPart.Position)) .. "' studs away from you." })
+				Functions.Notify({ Title = "物品\"" .. ItemNames[Name] .. "\"已生成。", Body = "距离你约 " .. math.round(LocalPlayer:DistanceFromCharacter(Object.PrimaryPart.Position)) .. " 格。" })
 			else
-				Functions.Notify({ Title = "Item '" .. ItemNames[Name] .. "' has spawned."})
+				Functions.Notify({ Title = "物品\"" .. ItemNames[Name] .. "\"已生成。"})
 			end
 		end
 
 		table.insert(Objects.Items, Object)
 	elseif Name == "Green_Herb" then
-		if Toggles.ItemESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Green Herb", Color = Options.ItemESPColor.Value }, true) end
+		if Toggles.ItemESPToggle.Value then Functions.AddESP({ Object = Object, Text = "绿色草药", Color = Options.ItemESPColor.Value }, true) end
 		table.insert(Objects.Items, Object)
 	elseif Name == "GoldPile" and Object:GetAttribute("GoldValue") then
-		if Toggles.CurrencyESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Gold Pile [" .. Object:GetAttribute("GoldValue") .. "]", Color = Options.CurrencyESPColor.Value }, true) end
+		if Toggles.CurrencyESPToggle.Value then Functions.AddESP({ Object = Object, Text = "金币堆［" .. Object:GetAttribute("GoldValue") .. "］", Color = Options.CurrencyESPColor.Value }, true) end
 		table.insert(Objects.Currency, Object)
 	elseif Name == "StardustPickup" then
-		if Toggles.CurrencyESPToggle.Value then Functions.AddESP({ Object = Object, Text = "Stardust Pile", Color = Options.CurrencyESPColor.Value }, true) end
+		if Toggles.CurrencyESPToggle.Value then Functions.AddESP({ Object = Object, Text = "星尘堆", Color = Options.CurrencyESPColor.Value }, true) end
 		table.insert(Objects.Currency, Object)
 	elseif Name == "GiggleCeiling" then
 		if Toggles.EntityESPToggle.Value and Options.EntityESPOptions.Value["Giggle"] then Functions.AddESP({ Object = Object, Text = "Giggle", Color = Options.EntityESPColor.Value }, true) end
@@ -7414,7 +7414,7 @@ Functions.HandleObject = function(Object)
 		end)
 
 		if Toggles.EntityESPToggle.Value and Options.EntityESPOptions.Value["Gloombat Eggs"] then
-			Functions.AddESP({ Object = Object, Text = "Gloombat Eggs", Color = Options.EntityESPColor.Value })
+			Functions.AddESP({ Object = Object, Text = "Gloombat 蛋", Color = Options.EntityESPColor.Value })
 		end
 
 		table.insert(Connections, Connection)
@@ -7490,15 +7490,15 @@ Functions.HandleObject = function(Object)
 		table.insert(Objects.SeekObstructions, Object)
 	elseif Object:GetAttribute("RawName") and Object:GetAttribute("RawName"):find("Halt") or Object:GetAttribute("Shade") == true then
 		if Toggles.NotifyEntities.Value and Options.EntityList.Value["Halt"] then
-			Functions.Notify({ Title = "Entity 'Halt' will spawn in the next room.", Image = EntityIcons["Halt"] })
-			if Toggles.EntityChatToggle.Value then Functions.SendChat("Halt next room!") end
+			Functions.Notify({ Title = "实体 'Halt' 将在下一房间出现。", Image = EntityIcons["Halt"] })
+			if Toggles.EntityChatToggle.Value then Functions.SendChat("下一房间会出现 Halt！") end
 		end
 		local HaltLogConn
 		HaltLogConn = Services.LogService.MessageOut:Connect(function(Message)
 			if Message == "client teleporting" then
 				if Globals.AnticheatDisabled then
 					Globals.AnticheatDisabled = false
-					Functions.Notify({ Title = "The anticheat has been re-enabled.", Body = "Interact with a ladder to disable it again." })
+					Functions.Notify({ Title = "反作弊已重新启用。", Body = "与梯子交互即可再次禁用。" })
 				end
 				HaltLogConn:Disconnect()
 			end
@@ -7571,13 +7571,13 @@ Functions.HandleObject = function(Object)
 		table.insert(Objects.Obstructions, Object)
 	elseif Name == "ElevatorBreaker" then
 		if Toggles.AutoBreakerBox.Value and not Globals.BreakerBoxNotified then
-			Functions.Notify({ Title = "Interact with the breaker box.", Body = "It will be automatically solved." })
+			Functions.Notify({ Title = "请与断路器交互。", Body = "它会被自动解开。" })
 			Globals.BreakerBoxNotified = true
 		end
 		Connections.BreakerConnection = Object:WaitForChild("SurfaceGui").Frame.Code:GetPropertyChangedSignal("Text"):Connect(function()
 			if Toggles.AutoBreakerBox.Value then
 				if not Globals.BreakerBoxStartNotified and (Floor == "Fools" or Floor == "OldHotel") then
-					Functions.Notify({ Title = "Attempting to solve the breaker box.", Body = "Please wait." })
+					Functions.Notify({ Title = "正在尝试解开断路器。", Body = "请稍候。" })
 					Globals.BreakerBoxStartNotified = true
 				end
 				RemotesFolder.EBF:FireServer()
@@ -7587,7 +7587,7 @@ Functions.HandleObject = function(Object)
 	elseif Name == "ElevatorCar" then
 		local ElevConn = Object.DescendantAdded:Connect(function(Desc)
 			if Toggles.AutoBreakerBox.Value and Desc.Name == "TouchInterest" and not Globals.BreakerBoxFinishedNotified then
-				Functions.Notify({ Title = "Successfully solved the breaker box.", Body = "Try going to the elevator!" })
+				Functions.Notify({ Title = "断路器解开成功。", Body = "试着前往电梯！" })
 				Globals.BreakerBoxFinishedNotified = true
 			end
 		end)
@@ -7687,7 +7687,7 @@ Connections.PromptAnimationFixer1 = Services.ProximityPromptService.PromptButton
 		or (Object.Parent and Object.Parent:GetAttribute("Locked") == true)
 		or (Object.Parent and Object.Parent.Parent and Object.Parent.Parent.Name == "Locker_Small_Locked" and Object.Name == "ActivateEventPrompt")
 	if IsLockPrompt then
-		if Options.AutoInteractIgnoreList.Value["Locks"] then return end
+		if Options.AutoInteractIgnoreList.Value["锁"] then return end
 		local KeyItems = { "Key","GeneratorFuse","KeyBackdoor","KeyElectrical","KeyIron","Lockpick","SkeletonKey","Shears","Multitool" }
 		local OffhandKeyItems = { "Key","GeneratorFuse","KeyElectrical","KeyIron" }
 		local HasKey = false
@@ -7942,7 +7942,7 @@ Functions.TriggerPrompt = function(Prompt)
 		or (Prompt.Parent and Prompt.Parent.Parent and Prompt.Parent.Parent.Name == "Locker_Small_Locked" and Prompt.Name == "ActivateEventPrompt")
 
 	if IsLockPrompt then
-		if Options.AutoInteractIgnoreList.Value["Locks"] then return end
+		if Options.AutoInteractIgnoreList.Value["锁"] then return end
 		local KeyItems = { "Key","GeneratorFuse","KeyBackdoor","KeyElectrical","KeyIron","Lockpick","SkeletonKey","Shears","Multitool" }
 		local OffhandKeyItems = { "Key","GeneratorFuse","KeyElectrical","KeyIron" }
 		local HasKey = false
@@ -7956,13 +7956,13 @@ Functions.TriggerPrompt = function(Prompt)
 	if Prompt.Parent.Name == "Lock1" and not Functions.HasItem("Lockpick", true) and not Functions.HasItem("Multitool", true) or Prompt.Parent.Name == "Lock2" and not Functions.HasItem("Lockpick", true) and not Functions.HasItem("Multitool", true) then return end
 	if Functions.HasItem("Shears", true) and IsLockPrompt and Prompt.Parent.Name ~= "CuttableVines" and Prompt.Parent.Name ~= "Chest_Vine" and Prompt.Parent.Name ~= "Cellar" then return end
 
-	if Prompt.Parent.Name == "GlitchCube" and Options.AutoInteractIgnoreList.Value["Glitch Fragments"] then return end
+	if Prompt.Parent.Name == "GlitchCube" and Options.AutoInteractIgnoreList.Value["故障碎片"] then return end
 
 	if (Prompt.Parent.Name == "KeyObtain" and (Functions.HasItem("Key") or Functions.HasItem("KeyBackdoor")))
 		or (Prompt.Parent.Name == "ElectricalKeyObtain" and Functions.HasItem("KeyElectrical"))
 	then return end
 
-	if Prompt:IsDescendantOf(Drops) and Options.AutoInteractIgnoreList.Value["Dropped Items"] then return end
+	if Prompt:IsDescendantOf(Drops) and Options.AutoInteractIgnoreList.Value["掉落物品"] then return end
 	if Prompt.Parent.Name == "TrackLever" then return end
 	if Prompt.Name == "ActivateEventPrompt" and (Prompt.ActionText == "Close"
 		or Prompt.Parent.Name == "ElevatorBreaker"
@@ -7971,10 +7971,10 @@ Functions.TriggerPrompt = function(Prompt)
 	if Prompt.Name == "ActivateEventPrompt" and (Prompt.Parent.Name == "Padlock" or Prompt.Parent.Name == "MinesAnchor") then return end
 	if Prompt.Parent.Name == "LeverForGate" and Prompt:GetAttribute("Interactions") then return end
 	if Prompt.Parent.Parent and (Prompt.Parent.Parent.Name == "DoorFake" or Prompt.Parent.Parent.Name == "FakeDoor") then return end
-	if Prompt.Parent:GetAttribute("JeffShop") and Options.AutoInteractIgnoreList.Value["Jeff Items"] then return end
+	if Prompt.Parent:GetAttribute("JeffShop") and Options.AutoInteractIgnoreList.Value["Jeff 物品"] then return end
 	if Prompt:GetAttribute("AutoInteractIgnore") then return end
-	if Prompt.Name == "PushPrompt" and Options.AutoInteractIgnoreList.Value["Minecarts"] then return end
-	if (Prompt.Parent.Name == "GoldPile" or Prompt.Parent.Name == "StardustPickup") and Options.AutoInteractIgnoreList.Value["Currency"] then return end
+	if Prompt.Name == "PushPrompt" and Options.AutoInteractIgnoreList.Value["矿车"] then return end
+	if (Prompt.Parent.Name == "GoldPile" or Prompt.Parent.Name == "StardustPickup") and Options.AutoInteractIgnoreList.Value["货币"] then return end
 
 	if Prompt.Parent.Name == "Bandage" then
 		local BPack = Functions.HasItem("BandagePack")
@@ -8074,7 +8074,7 @@ Connections.InfiniteItemsHandler = Services.ProximityPromptService.PromptTrigger
 		or (Object.Parent and Object.Parent:GetAttribute("Locked") == true)
 		or (Object.Parent and Object.Parent.Parent and Object.Parent.Parent.Name == "Locker_Small_Locked" and Object.Name == "ActivateEventPrompt")
 	if IsLockPrompt then
-		if Options.AutoInteractIgnoreList.Value["Locks"] then return end
+		if Options.AutoInteractIgnoreList.Value["锁"] then return end
 		local KeyItems = { "Key","GeneratorFuse","KeyBackdoor","KeyElectrical","KeyIron","Lockpick","SkeletonKey","Shears","Multitool" }
 		local OffhandKeyItems = { "Key","GeneratorFuse","KeyElectrical","KeyIron" }
 		local HasKey = false
@@ -8412,4 +8412,4 @@ end)
 
 while not Globals.MainUI do task.wait() end
 Abysall.Interface.ApplySettingsTab(Window)
-Functions.Notify({ Title = "Successfully loaded in " .. math.floor((tick() - LoadStart) * 1000) / 1000 .. " seconds." , Body = "Press '" .. tostring(Options.MenuKeybind.Value) .. "' to toggle the UI."})
+Functions.Notify({ Title = "加载完成，用时 " .. math.floor((tick() - LoadStart) * 1000) / 1000 .. " 秒。" , Body = "按\"" .. tostring(Options.MenuKeybind.Value) .. "\"切换界面。"})

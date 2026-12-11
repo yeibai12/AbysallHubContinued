@@ -2,7 +2,7 @@ while not game:IsLoaded() do
 	task.wait(1)
 end
 
-print("Abysall Hub death farm for DOORS, created by FireBacon (bocaj111004)")
+print("Abysall Hub DOORS 死亡刷取脚本，作者：FireBacon（bocaj111004）")
 print("dsc.gg/abysallhub")
 
 local Services = setmetatable({}, {
@@ -13,7 +13,7 @@ local Services = setmetatable({}, {
 
 local QueueTeleport = queue_on_teleport or queueonteleport
 local TeleportCode = [==[
-	loadstring(game:HttpGet("https://raw.githubusercontent.com/bocaj111004/Abysall/refs/heads/main/Scripts/DeathFarm.luau"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Scripts/DeathFarm.luau"))()
 ]==]
 
 local LocalPlayer = Services.Players.LocalPlayer
@@ -30,7 +30,7 @@ local function SendCaption(Text)
 end
 
 if game.PlaceId == 6516141723 then
-	SendCaption("Joining a run...")
+	SendCaption("正在加入新一局……")
 	QueueTeleport(TeleportCode)
 	RemotesFolder.CreateElevator:FireServer({
 		Mods = {},
@@ -54,9 +54,9 @@ if GameData and GameData.Floor.Value ~= "Hotel" then
 		end
 
 		local QueueTeleport = queue_on_teleport or queueonteleport
-		QueueTeleport([=[loadstring(game:HttpGet("https://raw.githubusercontent.com/bocaj111004/Abysall/refs/heads/main/Scripts/DeathFarm.luau"))()]=])
+		QueueTeleport([=[loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Scripts/DeathFarm.luau"))()]=])
 
-		SendCaption("Joining a run...")
+		SendCaption("正在加入新一局……")
 		RemotesFolder.CreateElevator:FireServer({
 			Mods = {},
 			Settings = {},
@@ -82,9 +82,9 @@ if game.PlaceId ~= 6839171747 then
 		end
 
 		local QueueTeleport = queue_on_teleport or queueonteleport
-		QueueTeleport([=[loadstring(game:HttpGet("https://raw.githubusercontent.com/bocaj111004/Abysall/refs/heads/main/Scripts/DeathFarm.luau"))()]=])
+		QueueTeleport([=[loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Scripts/DeathFarm.luau"))()]=])
 
-		SendCaption("Joining a run...")
+		SendCaption("正在加入新一局……")
 		RemotesFolder.CreateElevator:FireServer({
 			Mods = {},
 			Settings = {},
@@ -99,7 +99,7 @@ if game.PlaceId ~= 6839171747 then
 end
 
 if #CurrentRooms:GetChildren() > 1 or LocalPlayer.Character then
-	SendCaption("Run has already started, joining a new run for best experience...")
+	SendCaption("本局已经开始，正在加入新一局以获得最佳体验……")
 	QueueTeleport(TeleportCode)
 	RemotesFolder.PlayAgain:FireServer()
 	return
@@ -150,7 +150,7 @@ for Index, Object in pairs(CurrentRooms["0"].Assets:GetChildren()) do
 	end
 end
 
-SendCaption("Getting the key...")
+SendCaption("正在获取钥匙……")
 local Door = CurrentRooms["0"]:FindFirstChild("Door")
 Door.Lock.CanCollide = false
 WalkPosition(Door.Lock.Position)
@@ -159,7 +159,7 @@ local Key = CurrentRooms["0"]:FindFirstChild("KeyObtain", true)
 WalkPosition(Key.Hitbox.Position)
 fireproximityprompt(Key:FindFirstChild("ModulePrompt", true))
 
-SendCaption("Got the key, opening the door...")
+SendCaption("已获得钥匙，正在开门……")
 local Door = CurrentRooms["0"]:FindFirstChild("Door")
 Door.Lock.CanCollide = false
 WalkPosition(Door.Lock.Position)
@@ -172,12 +172,12 @@ end
 if replicatesignal then
 	replicatesignal(LocalPlayer.Kill)
 else
-	SendCaption("Please wait around 20 seconds to die")
+	SendCaption("请等待约 20 秒后死亡。")
 	RemotesFolder.Underwater:FireServer(true)
 end
 
 LocalPlayer:GetAttributeChangedSignal("Alive"):Wait()
-SendCaption("Player has died, joining a new run...")
+SendCaption("角色已死亡，正在加入新一局……")
 
 RemotesFolder.PlayAgain:FireServer()
 QueueTeleport(TeleportCode)

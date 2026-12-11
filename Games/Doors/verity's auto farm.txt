@@ -9,12 +9,12 @@ local Properties = {
 		Parent = cloneref(game:GetService("CoreGui"))
 	},
 	button = {
-		Name = "Button that buttons the button",
+		Name = "糖果刷取按钮",
 		BackgroundColor3 = Color3.fromRGB(255, 106, 0),
 		Position = UDim2.new(0.127, 0,0.671, 0),
 		Size = UDim2.new(0.137, 0,0.078, 0),
 		AnchorPoint = Vector2.new(0.5,0.5),
-		Text = "Waiting..",
+		Text = "等待……",
 		TextColor3 = Color3.fromRGB(255, 170, 0),
 		TextScaled = true,
 		FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json",Enum.FontWeight.Bold,Enum.FontStyle.Normal)
@@ -26,7 +26,7 @@ local Properties = {
 
 local InfoMSG = Instance.new("Hint",workspace)
 
-InfoMSG.Text = "Loading Candy Farm.."
+InfoMSG.Text = "正在加载糖果刷取……"
 
 local function useProperties(d,v)
 	local Info = Properties[v]
@@ -47,7 +47,7 @@ useProperties(ratiothing,"ratio")
 
 local Enabled = false
 local CandyTotalValue = 0
-local Status = "Reach door 2 first"
+local Status = "请先到达 2 号房"
 
 local Temp = Instance.new("ProximityPrompt")
 local success, result = pcall(function()
@@ -57,8 +57,8 @@ Temp:Destroy()
 
 if not success then
 	UI:Destroy()
-	InfoMSG.Text = identifyexecutor().." does not support 'fireproximityprompt'!"
-	warn("Failed to load Candy Farm (fireproximityprompt not supported):",result)
+	InfoMSG.Text = identifyexecutor().." 不支持 fireproximityprompt！"
+	warn("糖果刷取加载失败（不支持 fireproximityprompt）：",result)
 	game.Debris:AddItem(InfoMSG,3.5)
 	return
 end
@@ -76,21 +76,21 @@ end)
 
 task.spawn(function()
 	while task.wait() do
-		InfoMSG.Text = "CandyFarm | Val: "..tostring(CandyTotalValue).." | S: "..Status.." | room: "..tostring(game.Players.LocalPlayer:GetAttribute("CurrentRoom"))
+		InfoMSG.Text = "糖果刷取｜数值："..tostring(CandyTotalValue).."｜状态："..Status.."｜房间："..tostring(game.Players.LocalPlayer:GetAttribute("CurrentRoom"))
 	end
 end)
 
 repeat task.wait() until game.Players.LocalPlayer:GetAttribute("CurrentRoom") == 2
 
-Status = "none"
-Button.Text = "Farm: off"
+Status = "空闲"
+Button.Text = "刷取：关闭"
 
 local function initiateFarm()
 	Enabled = not Enabled
-	Status = "none"
-	
-	Button.Text = "Farm: "..(Enabled and "on" or "off")
-	
+Status = "空闲"
+
+	Button.Text = "刷取："..(Enabled and "开启" or "关闭")
+
 	if Enabled then
 		local dontbring = false
 		task.spawn(function()
@@ -112,7 +112,7 @@ local function initiateFarm()
 		end)
 		task.spawn(function()
 			while Enabled do
-				Status = "searching"
+				Status = "搜索中"
 				local Room = workspace.CurrentRooms:FindFirstChild(tostring(game.Players.LocalPlayer:GetAttribute("CurrentRoom")))
 				if not Room then
 					task.wait()
@@ -130,7 +130,7 @@ local function initiateFarm()
 				if Room:FindFirstChild("SalvageItems") then
 					local Items = Room:FindFirstChild("SalvageItems")
 					if #Items:GetChildren() > 0 then
-						Status = "getting items"
+						Status = "获取物品中"
 						for _, d in pairs(Items:GetChildren()) do
 							repeat
 								game.Players.LocalPlayer.Character:PivotTo(d.Main.CFrame)
@@ -166,9 +166,9 @@ local function initiateFarm()
 									found += 1
 								end
 							end
-							Status = "selling/grinding items"
+							Status = "出售／粉碎物品中"
 							if found == 0 or not Enabled then
-								Status = "searching"
+								Status = "搜索中"
 								break
 							end
 						end
@@ -177,20 +177,20 @@ local function initiateFarm()
 				end
 				if Room:FindFirstChild("HalloweenTerminal",true) and not Room:FindFirstChild("HalloweenTerminal",true):GetAttribute("ok") then
 					local Terminal = Room:FindFirstChild("HalloweenTerminal",true)
-					Status = "doing terminal"
+					Status = "操作终端中"
 					repeat
 						game.Players.LocalPlayer.Character:PivotTo(Terminal.PrimaryPart.CFrame)
 						fireproximityprompt(Terminal.Attachment.ActivateEventPrompt)
 						task.wait()
 					until game.Players.LocalPlayer.Character:GetAttribute("InMinigame") == "HalloweenPerkTerminal"
 					Room:FindFirstChild("HalloweenTerminal",true):SetAttribute("ok",true)
-					Status = "searching"
+					Status = "搜索中"
 				end
 				game.Players.LocalPlayer.Character:PivotTo(Room.Door:WaitForChild("Door").CFrame)
 				if Room >= 50 then
 					UI:Destroy()
 					Enabled = false
-					Status = "none"
+					Status = "空闲"
 					break
 				end
 				task.wait()
