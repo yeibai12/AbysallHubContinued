@@ -5,6 +5,17 @@ local Library = Abysall.Interface.Library
 local SaveManager = Abysall.Interface.SaveManager
 local ThemeManager = Abysall.Interface.ThemeManager
 
+if not Abysall.Localization then
+    local BaseUrl = "https://raw.githubusercontent.com/yeibai12/AbysallHubContinued/main/"
+    Abysall.Localization = loadstring(game:HttpGet(BaseUrl .. "Components/Localization.luau"))()
+end
+
+do
+    local BaseUrl = "https://raw.githubusercontent.com/yeibai12/AbysallHubContinued/main/"
+    Abysall.Interface.ApplyInfoTab = loadstring(game:HttpGet(BaseUrl .. "Components/InfoTab.luau"))()
+    Abysall.Interface.ApplySettingsTab = loadstring(game:HttpGet(BaseUrl .. "Components/SettingsTab.luau"))()
+end
+
 local Toggles = Library.Toggles
 local Options = Library.Options
 
@@ -547,4 +558,5 @@ Library:OnUnload(function()
 end)
 
 Abysall.Interface.ApplySettingsTab(Window)
+Abysall.Localization.ApplyWindow(Window)
 Functions.Notify({ Title = "加载完成，用时 " .. math.floor((tick() - LoadStart) * 1000) / 1000 .. " 秒。" , Body = "按\"" .. tostring(Options.MenuKeybind.Value) .. "\"切换界面。"})

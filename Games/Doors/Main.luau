@@ -15,7 +15,7 @@ getgenv().Abysall = {
 }
 
 
-local BaseUrl = "https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/"
+local BaseUrl = "https://raw.githubusercontent.com/yeibai12/AbysallHubContinued/main/"
 loadstring(game:HttpGet(BaseUrl .. "Components/Status.luau"))(BaseUrl)
 
 if shared.Runningnofine then
@@ -82,6 +82,17 @@ end
 
 Abysall.Interface = loadstring(game:HttpGet(
     BaseUrl .. "Components/Interface.luau"
+))()
+
+Abysall.Localization = loadstring(game:HttpGet(
+    BaseUrl .. "Components/Localization.luau"
+))()
+
+Abysall.Interface.ApplyInfoTab = loadstring(game:HttpGet(
+    BaseUrl .. "Components/InfoTab.luau"
+))()
+Abysall.Interface.ApplySettingsTab = loadstring(game:HttpGet(
+    BaseUrl .. "Components/SettingsTab.luau"
 ))()
 
 Abysall.Analytics = loadstring(game:HttpGet(
@@ -672,7 +683,7 @@ Globals.DoorsNotify = function(NotifyOptions)
 	end)
 end
 
-Globals.STX = loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Components/STX.luau"))()
+Globals.STX = loadstring(game:HttpGet(BaseUrl .. "Components/STX.luau"))()
 Functions.Notify = function(Settings)
 	local HiddenContainer = GetHiddenContainer()
 
@@ -4453,7 +4464,7 @@ Groupboxes.Halloween_Misc = Tabs.Halloween:AddLeftGroupbox("功能 / 反制")
 --[[
  Groupboxes.Halloween_Misc:AddButton({
 	Text = "刷取糖果",
-	Func = function() loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Games/Doors/verity's%20auto%20farm.txt")) end,
+	Func = function() loadstring(game:HttpGet(BaseUrl .. "Games/Doors/verity's%20auto%20farm.txt")) end,
 	DoubleClick = false,
 	Tooltip = "作者：Indexell。"
 }) 
@@ -6174,7 +6185,7 @@ Groupboxes.Floors_Farming:AddButton({
 	DoubleClick = true,
 	Tooltip = "自动刷取死亡，并加入新一局。",
 	Func = function()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Scripts/DeathFarm.luau"))()
+		loadstring(game:HttpGet(BaseUrl .. "Scripts/DeathFarm.luau"))()
 	end,
 
 	Disabled = not Functions.CheckCompatability({"fireproximityprompt", "firesignal"}),
@@ -6185,8 +6196,8 @@ Groupboxes.Floors_Farming:AddButton({
 	DoubleClick = false,
 	Tooltip = "将死亡刷取加载字符串复制到剪贴板。",
 	Func = function()
-		toclipboard([==[
-			loadstring(game:HttpGet("https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Scripts/DeathFarm.luau"))()
+			toclipboard([==[
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/yeibai12/AbysallHubContinued/main/Scripts/DeathFarm.luau"))()
 		]==])
 		Library:Notify("加载字符串已复制到剪贴板。")
 	end,
@@ -8412,4 +8423,5 @@ end)
 
 while not Globals.MainUI do task.wait() end
 Abysall.Interface.ApplySettingsTab(Window)
+Abysall.Localization.ApplyWindow(Window)
 Functions.Notify({ Title = "加载完成，用时 " .. math.floor((tick() - LoadStart) * 1000) / 1000 .. " 秒。" , Body = "按\"" .. tostring(Options.MenuKeybind.Value) .. "\"切换界面。"})
